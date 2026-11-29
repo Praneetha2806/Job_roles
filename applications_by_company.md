@@ -891,8 +891,8 @@
   - Applied: 2026-10-15 via LinkedIn — Status: Applied
 
 ## Cleartelligence (1)
-- **Unknown role**
-  - Applied: 2026-11-25 via Greenhouse — Status: Applied
+- **Technical Business Analyst**
+  - Applied: 2026-11-25 via Greenhouse — Status: Rejected (updated 2026-11-29)
 
 ## Clera (1)
 - **Founding AI Engineer, Agents**
@@ -902,6 +902,10 @@
 - **Data Analyst** — Job ID: 4486178519
   - Applied: 2026-11-02 via LinkedIn — Status: Rejected (updated 2026-11-05)
   - Job: Washington DC-Baltimore Area
+
+## CodeRabbit (1)
+- **Unknown role**
+  - Applied: 2026-11-28 via Ashby — Status: Applied
 
 ## Codoxo (1)
 - **Data Scientist I – Production Analytics**
@@ -1121,9 +1125,11 @@
 - **Audio Engineer**
   - Applied: 2026-11-21 via Ashby — Status: Applied
 
-## David Protein (1)
+## David Protein (2)
 - **Data Engineer**
   - Applied: 2026-11-02 via Workable — Status: Applied
+- **Data Engineer**
+  - Applied: 2026-11-28 via Workable — Status: Applied
 
 ## DaVita Kidney Care (2)
 - **Home Strategy and Operations Analyst** — Job ID: R0480977
@@ -1741,7 +1747,7 @@
 ## Guidehouse (2)
 - **Data Scientist**
   - Applied: 2026-10-21 via Workday — Status: Applied
-- **Data Analyst**
+- **Data Analyst** — Job ID: 45770
   - Applied: 2026-11-27 via Workday — Status: Applied
   - Job: Mechanicsburg, PA
 
@@ -3492,8 +3498,8 @@
 ## SpaceXSI (2)
 - **Unknown role**
   - Applied: 2026-10-23 via Greenhouse — Status: Applied
-- **Unknown role**
-  - Applied: 2026-11-27 via Greenhouse — Status: Applied
+- **Data Visualization Engineer**
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-11-28)
 
 ## Spade (1)
 - **Data Scientist**
