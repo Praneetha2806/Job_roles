@@ -250,8 +250,8 @@
 
 ## AlphaSights (1)
 - **Analyst, Surveys**
-  - Applied: 2026-11-16 via Greenhouse — Status: Next Round (updated 2026-11-16)
-  - Next step: Take the Strategy and Analytics Quiz (10 questions, 30 minutes) at https://www.flexiquiz.com/SC/N/bc46db2e-f61a-4ac8-8c32-e0418354b8ec (due 2026-11-23)
+  - Applied: 2026-11-16 via Greenhouse — Status: Rejected (updated 2026-11-30)
+  - Next step: Take the Strategy and Analytics Quiz (10 questions, 30 minutes) at https://www.flexiquiz.com/SC/N/bc46db2e-f61a-4ac8-8c32-e0418354b8ec
   - Skills: analytics, quantitative, algebra, problem solving, logic
 
 ## ALTEN Technology USA (1)
@@ -518,7 +518,7 @@
   - Applied: 2026-11-03 via LinkedIn — Status: Applied
   - Job: North Carolina, United States
 - **Data Engineer**
-  - Applied: 2026-11-26 via LinkedIn — Status: Applied
+  - Applied: 2026-11-26 via LinkedIn — Status: Rejected (updated 2026-11-29)
   - Job: California, United States
 
 ## Belk (1)
@@ -1203,7 +1203,7 @@
 
 ## Direct Supply (1)
 - **Finance Data & Systems Analyst**
-  - Applied: 2026-11-26 via Workday — Status: Applied
+  - Applied: 2026-11-26 via Workday — Status: Rejected (updated 2026-11-30)
 
 ## Directors Investment Group (2)
 - **Unknown role**
@@ -2538,7 +2538,7 @@
 - **Data Analyst IV**
   - Applied: 2026-10-16 via Dice — Status: Applied
 - **Data Analyst - Autonomous Fleet Operations**
-  - Applied: 2026-11-26 via LinkedIn — Status: Applied
+  - Applied: 2026-11-26 via LinkedIn — Status: Rejected (updated 2026-11-29)
   - Job: Foster City, CA
 
 ## Motrex LLC (1)
@@ -2867,7 +2867,7 @@
 
 ## Patrianna (1)
 - **BI Payment & Fraud Analyst**
-  - Applied: 2026-11-21 via Ashby — Status: Applied
+  - Applied: 2026-11-21 via Ashby — Status: Rejected (updated 2026-11-30)
 
 ## Pattern (1)
 - **RevOps Data Analyst**
@@ -2995,7 +2995,7 @@
 
 ## Prior Labs (1)
 - **Developer Relations Engineer**
-  - Applied: 2026-11-25 via Ashby — Status: Applied
+  - Applied: 2026-11-25 via Ashby — Status: Rejected (updated 2026-11-30)
 
 ## Prominds Business Consulting Inc (1)
 - **Technical Data Analyst**
@@ -3499,7 +3499,7 @@
 - **Unknown role**
   - Applied: 2026-10-23 via Greenhouse — Status: Applied
 - **Data Visualization Engineer**
-  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-11-28)
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-11-29)
 
 ## Spade (1)
 - **Data Scientist**
