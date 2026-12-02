@@ -230,9 +230,11 @@
 - **Senior Business Applications Analyst**
   - Applied: 2026-11-24 via Greenhouse — Status: Applied
 
-## Align Communications (1)
+## Align Communications (2)
 - **Data Center Project Associate**
   - Applied: 2026-11-04 via Greenhouse — Status: Rejected (updated 2026-11-06)
+- **Project Manager (Data Center)**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
 
 ## Alignment Health (1)
 - **Data Analyst** — Job ID: R2793
@@ -250,8 +252,8 @@
 
 ## AlphaSights (1)
 - **Analyst, Surveys**
-  - Applied: 2026-11-16 via Greenhouse — Status: Rejected (updated 2026-11-30)
-  - Next step: Take the Strategy and Analytics Quiz (10 questions, 30 minutes) at https://www.flexiquiz.com/SC/N/bc46db2e-f61a-4ac8-8c32-e0418354b8ec
+  - Applied: 2026-11-16 via Greenhouse — Status: Next Round (updated 2026-12-01)
+  - Next step: Submit your quiz. If you have not received the quiz, please check your spam or junk mail folder. If you still do not see the email, or if you believe this notification to be an error, please reply to this email. (due 2026-12-08)
   - Skills: analytics, quantitative, algebra, problem solving, logic
 
 ## ALTEN Technology USA (1)
@@ -315,9 +317,17 @@
   - Applied: 2026-11-17 via LinkedIn — Status: Applied
   - Job: New York City Metropolitan Area
 
+## Andrew Morgan (1)
+- **Alteryx Data Analytics Consultant**
+  - Applied: 2026-12-01 — Status: Applied
+
 ## Androscoggin Bank (1)
 - **Unknown role**
   - Applied: 2026-11-24 via UltiPro — Status: Applied
+
+## Anteriad (1)
+- **Marketing Data Insights Lead**
+  - Applied: 2026-12-01 via Greenhouse — Status: Applied
 
 ## Anthropic (1)
 - **Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance**
@@ -382,8 +392,8 @@
 
 ## Arrow Senior Living (1)
 - **Data Analyst**
-  - Applied: 2026-11-25 via Jobvite — Status: Applied
-  - Job: Full-time
+  - Applied: 2026-11-25 via Jobvite — Status: Rejected (updated 2026-11-30)
+  - Job: Full-time, Arrow Senior Living-Home Office
 
 ## Artefact North America (1)
 - **Jr, AI and Data Consulting**
@@ -454,7 +464,7 @@
 
 ## AvePoint (1)
 - **AvePoint Amazing**
-  - Applied: 2026-11-27 via Greenhouse — Status: Applied
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-12-01)
 
 ## Avis Budget Group (1)
 - **Financial Analyst**
@@ -479,6 +489,10 @@
 ## Axon (1)
 - **Senior Machine Learning Scientist**
   - Applied: 2026-10-26 — Status: Rejected (updated 2026-10-27)
+
+## Backblaze (1)
+- **Solutions Engineer**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
 
 ## BACloudSystems (1)
 - **Entry-Level Business Analyst** — Job ID: 4490495931
@@ -518,7 +532,7 @@
   - Applied: 2026-11-03 via LinkedIn — Status: Applied
   - Job: North Carolina, United States
 - **Data Engineer**
-  - Applied: 2026-11-26 via LinkedIn — Status: Rejected (updated 2026-11-29)
+  - Applied: 2026-11-26 via LinkedIn — Status: Rejected (updated 2026-11-30)
   - Job: California, United States
 
 ## Belk (1)
@@ -549,7 +563,7 @@
 - **Unknown role**
   - Applied: 2026-11-21 via Greenhouse — Status: Applied
 - **Bioinformatics Associate, Prenatal**
-  - Applied: 2026-11-21 via Ashby — Status: Applied
+  - Applied: 2026-11-21 via Ashby — Status: Rejected (updated 2026-11-30)
 
 ## Biovid Corp (1)
 - **Data Scientist – Advanced Analytics**
@@ -614,12 +628,16 @@
 - **Operations Research Analyst** — Job ID: R0252538
   - Applied: 2026-11-02 via Workday — Status: Applied
 - **Health Data Scientist** — Job ID: R0252701
-  - Applied: 2026-11-27 via Workday — Status: Applied
+  - Applied: 2026-11-27 via Workday — Status: Rejected (updated 2026-12-01)
 
 ## Bose Corporation (1)
 - **Data Analytics Engineer Co-op**
   - Applied: 2026-11-02 — Status: Applied
   - Job: Internship
+
+## Box (1)
+- **Associate Value Engineer**
+  - Applied: 2026-11-30 — Status: Applied
 
 ## Braintree Technology Solutions (1)
 - **Data Analyst**
@@ -675,6 +693,10 @@
 - **Data Scientist** — Job ID: 4476458035
   - Applied: 2026-10-13 via LinkedIn — Status: Applied
 
+## Brunswick Group (1)
+- **Perception Intelligence Analyst**
+  - Applied: 2026-12-01 via Greenhouse — Status: Rejected (updated 2026-12-01)
+
 ## ButcherBox (1)
 - **Data Scientist I**
   - Applied: 2026-10-28 via Greenhouse — Status: Rejected (updated 2026-10-28)
@@ -716,6 +738,10 @@
   - Applied: 2026-10-16 via ZipRecruiter — Status: Applied
 - **Data Analyst, Asset Data**
   - Applied: 2026-10-16 via Tailor — Status: Applied
+
+## Cantina (1)
+- **Business Analyst, Infrastructure & Pricing Strategy**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
 
 ## Cantor Fitzgerald/BGC (1)
 - **Data Analyst** — Job ID: 250437
@@ -764,8 +790,8 @@
   - Job: United States
 
 ## Celonis (1)
-- **Unknown role**
-  - Applied: 2026-11-27 via Greenhouse — Status: Applied
+- **Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program**
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-11-30)
 
 ## Cengage Group (1)
 - **Unknown role**
@@ -892,7 +918,7 @@
 
 ## Cleartelligence (1)
 - **Technical Business Analyst**
-  - Applied: 2026-11-25 via Greenhouse — Status: Rejected (updated 2026-11-29)
+  - Applied: 2026-11-25 via Greenhouse — Status: Rejected (updated 2026-11-30)
 
 ## Clera (1)
 - **Founding AI Engineer, Agents**
@@ -1270,6 +1296,10 @@
 - **Data Scientist, Growth**
   - Applied: 2026-11-24 via Ashby — Status: Applied
 
+## East Missouri Action Agency, Inc. (1)
+- **EMAA Data and Systems Analyst** — Job ID: 202
+  - Applied: 2026-12-01 — Status: Applied
+
 ## East Texas A&M University (1)
 - **Data & Assessment Analyst** — Job ID: R-098350
   - Applied: 2026-10-27 via Workday — Status: Applied
@@ -1325,7 +1355,7 @@
 - **Data Analyst**
   - Applied: 2026-10-29 via Workable — Status: Rejected (updated 2026-11-02)
 
-## Emonics LLC (11)
+## Emonics LLC (12)
 - **Entry-Level Data Scientist** — Job ID: 4478408753
   - Applied: 2026-10-14 via LinkedIn — Status: Applied
 - **Data Analyst Entry-Level** — Job ID: 4478403947
@@ -1355,6 +1385,9 @@
 - **Data Science Associate** — Job ID: 4494020480
   - Applied: 2026-11-23 via LinkedIn — Status: Applied
   - Job: Worcester County, MA
+- **Data Analyst Entry-Level**
+  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Job: Cleveland, OH
 
 ## Employvision Inc. (1)
 - **Fraud Analyst** — Job ID: 4479133942
@@ -1452,6 +1485,11 @@
   - Applied: 2026-10-29 via LinkedIn — Status: Applied
   - Job: Houston, TX
 
+## Eventual (1)
+- **Engineer: Special Projects**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
+  - Job: On-site, SF's Mission District
+
 ## EvenUp (1)
 - **Data Migration Specialist**
   - Applied: 2026-11-21 via Ashby — Status: Rejected (updated 2026-11-24)
@@ -1471,6 +1509,11 @@
 ## EverQuote (1)
 - **Data Scientist**
   - Applied: 2026-10-23 via Greenhouse — Status: Applied
+
+## Executive Integrity | B Corp® (1)
+- **Data Analyst**
+  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Job: Atlanta, GA
 
 ## Eximius (1)
 - **Business Intelligence Analyst**
@@ -1524,11 +1567,12 @@
 
 ## FASHIONPHILE (1)
 - **Associate Data Scientist**
-  - Applied: 2026-11-20 via Jobvite — Status: Applied
+  - Applied: 2026-11-20 via Jobvite — Status: Rejected (updated 2026-11-30)
 
 ## FDM Group (1)
 - **Data & Analytics Practice**
-  - Applied: 2026-11-27 via Workday — Status: Applied
+  - Applied: 2026-11-27 via Workday — Status: Next Round (updated 2026-12-01)
+  - Next step: virtual interview
 
 ## Federal Hearings And Appeals (1)
 - **Data Analyst**
@@ -1557,7 +1601,7 @@
 - **Materials Analyst** — Job ID: WD232649
   - Applied: 2026-11-26 via Workday — Status: Applied
 - **ERP Business Systems Analyst** — Job ID: WD231059
-  - Applied: 2026-11-27 via Workday — Status: Applied
+  - Applied: 2026-11-27 via Workday — Status: Rejected (updated 2026-12-02)
 
 ## Floor & Decor (2)
 - **Unknown role**
@@ -1732,6 +1776,10 @@
 - **Sr. Associate, Business Intelligence** — Job ID: 116360
   - Applied: 2026-11-16 — Status: Applied
 
+## Gratia (1)
+- **Operations Analyst (Claims)**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
+
 ## Greenshades (1)
 - **Unknown role**
   - Applied: 2026-10-21 via applytojob.com — Status: Applied
@@ -1789,11 +1837,13 @@
 - **Unknown role**
   - Applied: 2026-10-16 via Greenhouse — Status: Applied
 
-## HealthCheck360 (2)
+## HealthCheck360 (3)
 - **Unknown role**
   - Applied: 2026-11-20 via Greenhouse — Status: Applied
 - **Unknown role**
   - Applied: 2026-11-25 via Greenhouse — Status: Applied
+- **Unknown role**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
 
 ## Hidden (1)
 - **Unknown role**
@@ -1851,6 +1901,10 @@
   - Applied: 2026-10-30 via LinkedIn — Status: Applied
   - Job: New York, United States
 
+## HUD (1)
+- **Research Engineer, Simulation**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
+
 ## Humble Robotics (1)
 - **Autonomy Engineer, Data**
   - Applied: 2026-11-26 via Lever — Status: Applied
@@ -1906,6 +1960,10 @@
   - Applied: 2026-11-13 via LinkedIn — Status: Applied
   - Job: Normal, IL
 
+## IG | tasty (1)
+- **Unknown role**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
+
 ## INA Solution (1)
 - **Entry Level IT Help Desk Support Analyst** — Job ID: 4476019729
   - Applied: 2026-10-12 via LinkedIn — Status: Applied
@@ -1919,6 +1977,10 @@
   - Applied: 2026-10-20 via LinkedIn — Status: Applied
 - **Data Scientist**
   - Applied: 2026-10-20 — Status: Applied
+
+## Industrial Electric Mfg. (1)
+- **Analytics Engineer**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
 
 ## Infinitive (1)
 - **Consultant, Data Engineer**
@@ -1936,9 +1998,11 @@
 - **Unknown role** — Job ID: 26-03292
   - Applied: 2026-10-20 — Status: Applied
 
-## Infor (1)
+## Infor (2)
 - **Business Analyst**
   - Applied: 2026-11-16 — Status: Applied
+- **Business Analyst**
+  - Applied: 2026-12-01 via Pinpoint — Status: Applied
 
 ## INFT Solutions inc (1)
 - **Sr Data Analyst**
@@ -1958,6 +2022,11 @@
 ## Innova Solutions, Inc. (1)
 - **Cyber Security Analyst II**
   - Applied: 2026-10-14 via Dice — Status: Applied
+
+## Innovative Object Solutions, Inc. (1)
+- **Data Analyst** — Job ID: 4496240604
+  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Job: Washington DC-Baltimore Area
 
 ## Insight Global (6)
 - **SQL Data Analyst** — Job ID: 4477553718
@@ -2002,9 +2071,11 @@
 - **Drilling Data Scientist**
   - Applied: 2026-10-16 via LinkedIn — Status: Applied
 
-## Intelliswift (1)
+## Intelliswift (2)
 - **Unknown role** — Job ID: 26-04838
   - Applied: 2026-11-04 — Status: Applied
+- **Unknown role** — Job ID: 21-03513
+  - Applied: 2026-12-01 — Status: Applied
 
 ## Interchecks (1)
 - **Unknown role**
@@ -2213,11 +2284,14 @@
 - **Decision Science Analyst** — Job ID: 4478469140
   - Applied: 2026-10-15 via LinkedIn — Status: Applied
 
-## Koddi (2)
+## Koddi (3)
 - **Associate Technical Program Analyst**
   - Applied: 2026-11-24 — Status: Applied
 - **Associate Program Analyst**
   - Applied: 2026-11-24 — Status: Applied
+  - Job: Internship
+- **Associate Digital Marketing Analyst**
+  - Applied: 2026-11-30 — Status: Applied
   - Job: Internship
 
 ## Kpler (1)
@@ -2232,6 +2306,11 @@
 - **RCM Data Analyst I - Hybrid** — Job ID: 2638586
   - Applied: 2026-11-18 via Workday — Status: Applied
   - Job: Hybrid
+
+## Lammers Media (1)
+- **Website Designer**
+  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Job: Lincoln, NE
 
 ## Lantern (1)
 - **Data Engineer II**
@@ -2538,7 +2617,7 @@
 - **Data Analyst IV**
   - Applied: 2026-10-16 via Dice — Status: Applied
 - **Data Analyst - Autonomous Fleet Operations**
-  - Applied: 2026-11-26 via LinkedIn — Status: Rejected (updated 2026-11-29)
+  - Applied: 2026-11-26 via LinkedIn — Status: Rejected (updated 2026-11-30)
   - Job: Foster City, CA
 
 ## Motrex LLC (1)
@@ -2587,7 +2666,7 @@
 - **Analyst, Sports Inventory**
   - Applied: 2026-11-04 via SmartRecruiters — Status: Applied
 - **Associate, Release Planning**
-  - Applied: 2026-11-05 via SmartRecruiters — Status: Applied
+  - Applied: 2026-11-05 via SmartRecruiters — Status: Rejected (updated 2026-12-01)
 
 ## nCino (1)
 - **Technical Data Support Engineer**
@@ -2733,6 +2812,10 @@
   - Applied: 2026-10-29 via LinkedIn — Status: Applied
   - Job: El Segundo, CA
 
+## Office of Human Resources (1)
+- **Data and Information Specialist** — Job ID: N177-2627
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+
 ## Oldcastle Infrastructure (1)
 - **Financial Analyst**
   - Applied: 2026-11-19 via Company Careers Page — Status: Applied
@@ -2782,6 +2865,10 @@
 ## OpenLoop Health (1)
 - **Data Analyst II**
   - Applied: 2026-10-20 via Ashby — Status: Rejected (updated 2026-10-21)
+
+## Operational Surveyors, Inc. (1)
+- **Unknown role**
+  - Applied: 2026-12-01 via ExactHire — Status: Applied
 
 ## Optimal Care (1)
 - **Analytics Specialist**
@@ -2839,6 +2926,11 @@
 - **Scientist**
   - Applied: 2026-10-26 via Workday — Status: Applied
 
+## Palmer Group (1)
+- **Unknown role**
+  - Applied: 2026-12-01 — Status: Next Round (updated 2026-12-01)
+  - Next step: Confirm whether open to relocation for the right opportunity
+
 ## Panelmatic (1)
 - **AI & Automation Engineer** — Job ID: 6292371
   - Applied: 2026-11-25 via Workable — Status: Applied
@@ -2864,6 +2956,10 @@
 ## Partner Engineering Test Company (1)
 - **Data Analyst** — Job ID: 4459096987
   - Applied: 2026-10-12 via LinkedIn — Status: Applied
+
+## Path Robotics (1)
+- **Software Support Engineer, Sensing & Robotics**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
 
 ## Patrianna (1)
 - **BI Payment & Fraud Analyst**
@@ -2920,6 +3016,10 @@
 - **Junior Business Analyst**
   - Applied: 2026-11-03 via LinkedIn — Status: Applied
   - Job: California, United States
+
+## Periodic Labs (1)
+- **Controls Engineer**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
 
 ## Pfizer (2)
 - **Unknown role**
@@ -3037,7 +3137,8 @@
 
 ## Public Storage (1)
 - **Data Scientist II** — Job ID: 89c6063c-ba76-4872-b378-5de2e2067fcc
-  - Applied: 2026-11-03 via SmartRecruiters — Status: Applied
+  - Applied: 2026-11-03 via SmartRecruiters — Status: Rejected (updated 2026-11-30)
+  - Job: Burbank, CA, USA
 
 ## PURE Insurance (1)
 - **Analyst, Product Analytics**
@@ -3219,6 +3320,10 @@
 - **Senior Data Scientist**
   - Applied: 2026-10-28 via Rippling — Status: Rejected (updated 2026-11-04)
 
+## Resultant (1)
+- **Junior Data Engineer - Databricks**
+  - Applied: 2026-12-01 via SmartRecruiters — Status: Applied
+
 ## Resurgent Capital Services (1)
 - **Data Scientist II**
   - Applied: 2026-10-30 via LinkedIn — Status: Rejected (updated 2026-11-02)
@@ -3260,8 +3365,8 @@
   - Job: Ohio, United States
 
 ## Risepoint (1)
-- **Unknown role**
-  - Applied: 2026-11-02 via Workday — Status: Applied
+- **Analytics Engineering Co-Op**
+  - Applied: 2026-11-02 via Workday — Status: Rejected (updated 2026-12-01)
 
 ## Rivago Infotech Inc (1)
 - **Data Scientist**
@@ -3306,6 +3411,10 @@
 - **TrainAI Community**
   - Applied: 2026-11-21 via Lever — Status: Applied
 
+## RxSense (1)
+- **Business Pricing Analyst**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
+
 ## RZR Global Inc. (1)
 - **Analyst- SF**
   - Applied: 2026-11-23 via Greenhouse — Status: Applied
@@ -3347,7 +3456,7 @@
 
 ## Scutum North America (1)
 - **Sales Operations Data Analyst**
-  - Applied: 2026-11-26 via Workable — Status: Applied
+  - Applied: 2026-11-26 via Workable — Status: Rejected (updated 2026-12-01)
 
 ## SDG Group (1)
 - **Unknown role**
@@ -3456,9 +3565,11 @@
 - **Unknown role**
   - Applied: 2026-11-06 via Workday — Status: Applied
 
-## Snowflake (1)
+## Snowflake (2)
 - **Business Intelligence Analyst**
   - Applied: 2026-11-03 via Ashby — Status: Applied
+- **Software Engineer — Engineering Systems, Continuous Integration**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
 
 ## Sompo (1)
 - **Junior IT Finance Analyst**
@@ -3489,7 +3600,7 @@
 - **Data Engineer, Application Software**
   - Applied: 2026-11-25 — Status: Applied
 - **Database Administrator**
-  - Applied: 2026-11-26 via Company Careers Page — Status: Applied
+  - Applied: 2026-11-26 via Company Careers Page — Status: Rejected (updated 2026-12-01)
 
 ## SpaceXAI (1)
 - **Unknown role**
@@ -3499,7 +3610,7 @@
 - **Unknown role**
   - Applied: 2026-10-23 via Greenhouse — Status: Applied
 - **Data Visualization Engineer**
-  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-11-29)
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-11-30)
 
 ## Spade (1)
 - **Data Scientist**
@@ -3508,6 +3619,10 @@
 ## Sparksoft Corporation (1)
 - **Unknown role**
   - Applied: 2026-11-25 via Greenhouse — Status: Applied
+
+## Sparta (1)
+- **Pricing Analyst**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
 
 ## Specialty Dental Brands (1)
 - **Unknown role**
@@ -3531,6 +3646,10 @@
   - Applied: 2026-10-16 via ZipRecruiter — Status: Applied
 - **Unknown role**
   - Applied: 2026-10-16 via Greenhouse — Status: Applied
+
+## Sprezzatura Management Consulting (1)
+- **Unknown role**
+  - Applied: 2026-12-01 via ADP — Status: Applied
 
 ## StackAdapt (1)
 - **Machine Learning Engineer**
@@ -3566,9 +3685,11 @@
 - **Data Analyst**
   - Applied: 2026-10-16 via Dice — Status: Applied
 
-## Stedi (1)
+## Stedi (2)
 - **Unknown role**
   - Applied: 2026-11-25 via Ashby — Status: Applied
+- **Unknown role**
+  - Applied: 2026-11-30 via Ashby — Status: Applied
 
 ## SteerBridge (2)
 - **Data Analyst**
@@ -3709,6 +3830,10 @@
 - **Data Scientist**
   - Applied: 2026-10-23 via Ashby — Status: Applied
 
+## tastytrade (1)
+- **Unknown role**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
+
 ## TDW (1)
 - **Data Analyst Trainee**
   - Applied: 2026-11-03 via Workday — Status: Applied
@@ -3744,6 +3869,11 @@
 ## Tempus (1)
 - **Sr. Data Scientist, Outcomes Research**
   - Applied: 2026-10-27 via Workday — Status: Applied
+
+## Temu (1)
+- **Data Engineer**
+  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Job: United States
 
 ## Tenaska (1)
 - **Digital Infrastructure Analyst**
@@ -3793,9 +3923,11 @@
   - Job: On-site, Contract, Fort Worth, TX, $26-25
   - Skills: Excel data and reporting skills, Analytical skills, Strong communication skills
 
-## The Geneva Foundation (1)
+## The Geneva Foundation (2)
 - **Data Analyst**
   - Applied: 2026-11-03 via Workday — Status: Applied
+- **Data Analyst**
+  - Applied: 2026-12-01 via Workday — Status: Applied
 
 ## The Home Depot (1)
 - **Associate Data Scientist - Generative BI** — Job ID: Req192214
@@ -3832,6 +3964,12 @@
 - **Data Engineer**
   - Applied: 2026-10-22 via Rippling — Status: Rejected (updated 2026-11-05)
 
+## TherapyNotes.com (1)
+- **Business Intelligence Developer** — Job ID: 6306740
+  - Applied: 2026-12-01 via Workable — Status: Applied
+  - Job: 70000
+  - Skills: PowerBI, Power Query, Data Modeling, SQL
+
 ## Thermo Fisher Scientific (1)
 - **Data Engineer** — Job ID: R-01372756
   - Applied: 2026-10-23 via Workday — Status: Rejected (updated 2026-10-27)
@@ -3844,6 +3982,10 @@
 - **Data Analyst I**
   - Applied: 2026-10-21 via Workable — Status: Rejected (updated 2026-10-21)
 
+## Thrive (1)
+- **Incident Response Analyst** — Job ID: 6295651
+  - Applied: 2026-12-01 via Workable — Status: Applied
+
 ## Till (1)
 - **Unknown role**
   - Applied: 2026-11-03 — Status: Applied
@@ -3855,6 +3997,10 @@
 ## Toast (1)
 - **Data Scientist II**
   - Applied: 2026-10-28 via Greenhouse — Status: Rejected (updated 2026-11-13)
+
+## Together AI (1)
+- **Unknown role**
+  - Applied: 2026-11-30 via Greenhouse — Status: Applied
 
 ## TOPS Products (1)
 - **Content and Data Analyst**
@@ -3871,6 +4017,11 @@
   - Applied: 2026-07-30 via Workday — Status: Applied
 - **Marketing Data Analyst**
   - Applied: 2026-08-01 via Workday — Status: Applied
+
+## Trinity Industries, Inc. (1)
+- **Market Analyst** — Job ID: 4496667246
+  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Job: Dallas, TX
 
 ## TripleLift (1)
 - **Senior Data Scientist**
@@ -3903,6 +4054,10 @@
 - **Data Scientist II**
   - Applied: 2026-11-04 via Workday — Status: Applied
 
+## TTC Global (1)
+- **Unknown role**
+  - Applied: 2026-11-30 — Status: Applied
+
 ## Tubi (1)
 - **Data Scientist**
   - Applied: 2026-10-23 via Greenhouse — Status: Rejected (updated 2026-10-26)
@@ -3916,8 +4071,8 @@
   - Job: Manhattan, NY
 
 ## Twitch (1)
-- **Unknown role**
-  - Applied: 2026-11-25 — Status: Applied
+- **Data Scientist**
+  - Applied: 2026-11-25 — Status: Rejected (updated 2026-12-01)
 
 ## Tyler Technologies (3)
 - **Product Analyst, AI Solutions**
@@ -3989,7 +4144,7 @@
 - **Data Analyst**
   - Applied: 2026-11-04 via Workday — Status: Rejected (updated 2026-11-27)
 
-## Unknown (105)
+## Unknown (116)
 - **Unknown role** — Job ID: 26-25953
   - Applied: 2026-10-12 — Status: Applied
 - **Jr Data Quality Engineer**
@@ -4233,6 +4388,28 @@
   - Job: On-site
 - **Data Research Analyst**
   - Applied: 2026-11-27 via Indeed — Status: Applied
+- **Programs Impact Analyst**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Senior CRM Business Analyst/Solution Lead**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Claims Analyst**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Institutional Research & Data Analysis Specialist**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Manufacturing Cost & Data Savings Analyst**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Incident Response Analyst**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Data Analyst**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **EMAA Data and Systems Analyst**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Business Systems Analyst Senior**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **All-Source Targeting & Advanced Analytics Analyst (CWMD)**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Business Intelligence Developer**
+  - Applied: 2026-12-01 via Indeed — Status: Applied
 
 ## Unlearn (1)
 - **Clinical Data Scientist**
@@ -4280,6 +4457,11 @@
 ## Vantive (1)
 - **Data Scientist - Sciences**
   - Applied: 2026-10-26 via Workday — Status: Rejected (updated 2026-11-10)
+
+## Varmoda (1)
+- **Junior Data Scientist** — Job ID: 26-01652
+  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Job: Oklahoma City, OK
 
 ## Varonis (1)
 - **Applied Data Scientist**
@@ -4348,11 +4530,13 @@
   - Job: Dallas, TX
   - Skills: SQL, Python, PySpark, Azure Data Factory, Databricks
 
-## Vitalant (2)
+## Vitalant (3)
 - **Unknown role**
   - Applied: 2026-11-13 via Workday — Status: Applied
 - **Clinical Systems Analyst**
   - Applied: 2026-11-19 via Workday — Status: Applied
+- **Clinical Systems Analyst**
+  - Applied: 2026-12-01 via Workday — Status: Applied
 
 ## VTechys LLC (1)
 - **Data Analyst**
@@ -4536,6 +4720,10 @@
 ## Zeromatter (1)
 - **ML Applications Engineer**
   - Applied: 2026-11-25 via Ashby — Status: Applied
+
+## ZEUS SOLUTIONS INC (1)
+- **Data Analyst**
+  - Applied: 2026-12-01 via CareerPlug — Status: Applied
 
 ## ZipStaff Inc. (1)
 - **Senior Data Analyst**
