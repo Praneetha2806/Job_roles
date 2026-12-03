@@ -291,6 +291,10 @@
 - **Digital Marketing Analyst**
   - Applied: 2026-11-12 via Workday — Status: Rejected (updated 2026-11-12)
 
+## Ameriprise Financial (1)
+- **Senior Research Associate - Investment Research Group** — Job ID: R26_4200
+  - Applied: 2026-12-03 via Workday — Status: Applied
+
 ## Ampcus (2)
 - **Unknown role** — Job ID: 25-33264
   - Applied: 2026-10-30 — Status: Applied
@@ -923,7 +927,7 @@
 
 ## Choice Hotels (1)
 - **Senior Audience Segmentation and Data Analyst**
-  - Applied: 2026-11-23 via Workday — Status: Applied
+  - Applied: 2026-11-23 via Workday — Status: Rejected (updated 2026-12-03)
 
 ## CI Financial (1)
 - **Portfolio Reporting Specialist**
