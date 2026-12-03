@@ -787,6 +787,7 @@ HIRING_PLATFORM_DOMAINS = {
     "dayforcehcm.com", "ceridian.com", "freshteam.com", "personio.de", "comeet.co",
     "hrmdirect.com", "gosnaphop.com", "wellfound.com", "joinhandshake.com", "builtin.com",
     "careerbuilder.com", "monster.com", "simplyhired.com", "otta.com", "welcometothejungle.com",
+    "paradox.ai", "curately.ai", "pinpoint.email", "talent.com", "hiringthing.com", "clearcompany.com",
 }
 
 URL_SHORTENERS = {"bit.ly", "tinyurl.com", "goo.gl", "ow.ly", "is.gd", "rebrand.ly", "cutt.ly", "shorturl.at", "rb.gy"}
