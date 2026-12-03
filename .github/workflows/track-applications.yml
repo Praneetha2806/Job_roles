@@ -17,6 +17,11 @@ on:
         description: "Optional: type RESET to delete all tracked applications and start fresh (e.g. after copying this repo)."
         required: false
         default: ""
+      check_all_earlier:
+        description: "Run the job-safety check on all earlier applications in this run (otherwise 300 per run)."
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -65,6 +70,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           START_DATE: ${{ inputs.start_date }}
           RESET_DATA: ${{ inputs.reset }}
+          CHECK_ALL_EARLIER: ${{ inputs.check_all_earlier }}
           # Optional: email a summary on days with updates.
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}

@@ -65,6 +65,9 @@
   .bar-cell { display: flex; align-items: center; gap: 8px; min-width: 7rem; }
   .bar-track { flex: 1; height: 8px; background: var(--grid); border-radius: 4px; overflow: hidden; }
   .bar-fill { height: 100%; background: var(--accent); border-radius: 4px; }
+  .risk-High { color: var(--bad); } .risk-Medium { color: var(--warn); }
+  .reasons { margin: 0; padding-left: 1.1em; font-size: .85rem; }
+  .dup-dates { font-size: .85rem; color: var(--muted); }
   .pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .75rem; font-weight: 600; border: 1px solid currentColor; white-space: nowrap; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: .85rem; font-variant-numeric: tabular-nums; }
@@ -115,6 +118,19 @@
       </table>
     </div>
     <p class="empty" id="action-empty" hidden>Nothing open right now.</p>
+  </section>
+
+  <section class="card" id="safety">
+    <h2>Check before you reply</h2>
+    <p class="note">Emails with signs of a fake job or recruitment scam, highest risk first. This doesn't prove a job is fake or real: verify the company on its own website or LinkedIn before sharing personal details. Real employers never ask you to pay, buy equipment or deposit a check.</p>
+    <p class="note" id="safety-coverage"></p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Application</th><th>Risk</th><th>Why</th><th class="opt">Sender</th><th class="opt">Status</th></tr></thead>
+        <tbody id="safety-body"></tbody>
+      </table>
+    </div>
+    <p class="empty" id="safety-empty" hidden>No warning signs found in the emails checked so far.</p>
   </section>
 
   <h2 class="section-title">How your search is going</h2>
@@ -202,6 +218,19 @@
     </div>
   </section>
 
+  <section class="card" id="duplicates">
+    <h2>Possible duplicate applications</h2>
+    <p class="note">Jobs you seem to have applied to more than once: same company, and the same job ID or the same role title. Different job IDs are treated as different jobs. Some are one application recorded twice (for example LinkedIn and the company both confirming it).</p>
+    <p class="note" id="dup-summary"></p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Company</th><th>Role</th><th class="num">Times</th><th>Applied on</th><th class="opt">Status</th></tr></thead>
+        <tbody id="dup-body"></tbody>
+      </table>
+    </div>
+    <p class="empty" id="dup-empty" hidden>No duplicate applications found.</p>
+  </section>
+
   <section class="card" id="rejections">
     <h2>Rejections so far</h2>
     <p class="note" id="avg-days">Newest first.</p>
@@ -252,6 +281,10 @@ const clean = (r) => {
     next_step_due: (r.next_step_due || '').slice(0, 10),
     work_mode: (r.work_mode || '').trim(),
     employment_type: (r.employment_type || '').trim(),
+    sender: (r.sender || '').trim(),
+    risk_level: (r.risk_level || '').trim(),
+    risk_reasons: (r.risk_reasons || '').trim(),
+    duplicate_group: (r.duplicate_group || '').trim(),
   };
   row.replied = row.status !== 'Applied';
   // Older rows have no first_response_date; their latest status date is the best stand-in.
@@ -567,6 +600,50 @@ function stepCell(text) {
   return td;
 }
 
+function drawSafety(rows) {
+  const order = {High: 0, Medium: 1};
+  const risky = rows.filter((r) => r.risk_level === 'High' || r.risk_level === 'Medium')
+    .sort((a, b) => order[a.risk_level] - order[b.risk_level] || d3.descending(a.status_updated, b.status_updated));
+  const checked = rows.filter((r) => r.risk_level).length;
+  $('safety-coverage').textContent = `${fmt(checked)} of ${fmt(rows.length)} applications checked so far: `
+    + `${fmt(rows.filter((r) => r.risk_level === 'High').length)} high risk, `
+    + `${fmt(rows.filter((r) => r.risk_level === 'Medium').length)} medium risk.`;
+  const tbody = $('safety-body');
+  tbody.replaceChildren();
+  $('safety-empty').hidden = risky.length > 0;
+  for (const r of risky) {
+    const tr = document.createElement('tr');
+    const level = document.createElement('td');
+    level.append(Object.assign(document.createElement('span'), {className: `pill risk-${r.risk_level}`, textContent: r.risk_level}));
+    const why = document.createElement('td');
+    const ul = Object.assign(document.createElement('ul'), {className: 'reasons'});
+    r.risk_reasons.split('; ').filter(Boolean).forEach((reason) => ul.append(Object.assign(document.createElement('li'), {textContent: reason})));
+    why.append(ul);
+    tr.append(cell(label(r)), level, why, cell(r.sender, 'opt'), cell(r.status, 'opt'));
+    tbody.append(tr);
+  }
+}
+
+function drawDuplicates(rows) {
+  const groups = d3.groups(rows.filter((r) => r.duplicate_group), (r) => r.duplicate_group)
+    .map(([, g]) => g.sort((a, b) => d3.ascending(a.date_applied, b.date_applied)))
+    .sort((a, b) => b.length - a.length || d3.descending(a[a.length - 1].date_applied, b[b.length - 1].date_applied));
+  const extra = d3.sum(groups, (g) => g.length - 1);
+  $('dup-summary').textContent = groups.length
+    ? `${fmt(groups.length)} jobs applied to more than once, ${fmt(extra)} extra applications in total.`
+    : '';
+  const tbody = $('dup-body');
+  tbody.replaceChildren();
+  $('dup-empty').hidden = groups.length > 0;
+  for (const g of groups) {
+    const tr = document.createElement('tr');
+    const dates = g.map((r) => dayLabel(r.date_applied) + (r.platform ? ` (${r.platform})` : '')).join(', ');
+    const statuses = [...new Set(g.map((r) => r.status))].join(', ');
+    tr.append(cell(g[0].company), cell(g[0].role || '—'), cell(fmt(g.length), 'num'), cell(dates, 'dup-dates'), cell(statuses, 'opt'));
+    tbody.append(tr);
+  }
+}
+
 function drawRejections(rows) {
   const rejected = rows.filter((r) => r.status === 'Rejected').sort((a, b) => d3.descending(a.status_updated, b.status_updated));
   const rb = $('rejections-body');
@@ -611,6 +688,8 @@ async function load() {
   drawBreakdown('role-body', rows, (r) => roleType(r.role));
   drawCompanies();
   drawRejections(rows);
+  drawSafety(rows);
+  drawDuplicates(rows);
   const drawCharts = () => { drawAging(rows); drawWeekly(rows); drawMatrix(daily); };
   drawCharts();
   let resizeTimer;
