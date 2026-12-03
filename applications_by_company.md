@@ -5,19 +5,6 @@
   - Applied: 2026-10-21 via Company Careers Page — Status: Rejected (updated 2026-11-05)
   - Job: 2K Vegas
 
-## a company (3)
-- **Python Statistical Data Engineer**
-  - Applied: 2026-10-29 — Status: Next Round (updated 2026-11-03)
-  - Next step: Candidates will analyze a millions-of-records dataset containing missing values, outliers, inconsistencies, distribution shifts, correlated variables, and anomalous groups.
-  - Skills: Python, Seaborn
-- **Account Manager**
-  - Applied: 2026-11-13 via Calendly — Status: Next Round (updated 2026-11-18)
-  - Next step: Meeting link for our call: https://us06web.zoom.us/j/2409092210 (due 2026-11-16)
-  - Job: Remote
-- **Warehouse Mgmt. Systems (WMS) Analyst II**
-  - Applied: 2026-11-21 via talentreef — Status: Next Round (updated 2026-11-21)
-  - Next step: See the email from a company for details.
-
 ## A Greater Hope (2)
 - **Unknown role**
   - Applied: 2026-11-18 via Paylocity — Status: Applied
@@ -4280,7 +4267,7 @@
 - **Data Analyst**
   - Applied: 2026-11-04 via Workday — Status: Rejected (updated 2026-11-27)
 
-## Unknown (116)
+## Unknown (113)
 - **Unknown role** — Job ID: 26-25953
   - Applied: 2026-10-12 — Status: Applied
 - **Jr Data Quality Engineer**
@@ -4365,10 +4352,6 @@
   - Applied: 2026-11-15 via Calendly — Status: Next Round (updated 2026-11-15)
   - Next step: Zoom details for interview tomorrow at 12:00pm (Pacific Time - US & Canada) (due 2026-11-16)
   - Job: Remote
-- **Remote Account Manager**
-  - Applied: 2026-11-16 — Status: Next Round (updated 2026-11-16)
-  - Next step: Zoom details for interview tomorrow at 12:00pm (Pacific Time - US & Canada) (due 2026-11-16)
-  - Job: Remote
 - **Account Manager**
   - Applied: 2026-11-16 via Calendly — Status: Next Round (updated 2026-11-16)
   - Next step: Meeting link for our call: https://us06web.zoom.us/j/2409092210 (due 2026-11-16)
@@ -4389,13 +4372,6 @@
   - Applied: 2026-11-16 via Indeed — Status: Applied
 - **Data Scientist – Advanced Analytics & Healthcare Research**
   - Applied: 2026-11-16 via Indeed — Status: Applied
-- **Remote Account Manager**
-  - Applied: 2026-11-17 — Status: Next Round (updated 2026-11-17)
-  - Next step: Zoom details for interview tomorrow at 12:00pm (Pacific Time - US & Canada) (due 2026-11-17)
-  - Job: Remote
-- **Account Manager**
-  - Applied: 2026-11-17 — Status: Next Round (updated 2026-11-17)
-  - Next step: Meeting link for our call: https://us06web.zoom.us/j/2409092210 (due 2026-11-16)
 - **Engineering Leader**
   - Applied: 2026-11-17 via Indeed — Status: Applied
 - **Research & Development Technician**
