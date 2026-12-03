@@ -142,6 +142,51 @@ empty and every run is a commit you can look back through:
    summary lists each next round the same way, with the date received and
    the deadline.
 
+### Is this job real? (job-safety check)
+
+No check can prove a job is real or fake, but fake job offers and
+recruitment scams have well-known warning signs. Every email the tracker
+records is checked for them, and each application gets a **risk level**
+(Low, Medium or High) with the reasons:
+
+| Warning sign | Points |
+|---|---|
+| Asks you to buy equipment, deposit a check, pay a fee, or use gift cards, crypto or money-transfer apps | 3 |
+| Sent from a personal address (gmail.com, outlook.com, …) instead of a company one | 2 |
+| Asks for your SSN, bank details or a copy of your ID | 2 |
+| Wants to talk or interview on Telegram, WhatsApp, Signal or by text chat | 2 |
+| Each warning sign Gemini spots (e.g. an offer with no interview, pay far above normal, pressure to act now), up to 2 | 2 |
+| The sender's domain matches neither the company nor a known hiring system (Workday, Greenhouse, LinkedIn, …) | 1 |
+| Shortened links or a Google Form | 1 |
+| An interview or offer for a company you have no application on record with | 1 |
+
+4 or more points is **High**, 2–3 is **Medium**. Medium usually means
+"verify first" (for example a staffing recruiter writing from Gmail), not
+"fake". High-risk and medium-risk applications are listed in the summary
+email under **Check before replying**, next-round and offer emails for them
+start with a warning, and the dashboard lists them under **Check before you
+reply**. Before replying to one, look the company up yourself (its own
+website or LinkedIn page, not links in the email). Real employers never ask
+you to pay, buy equipment or deposit a check.
+
+Applications recorded before this check existed are checked by re-reading
+the email they came from, 300 per run (no Gemini quota is used), or all at
+once with **Run workflow → check_all_earlier**. Those use the code checks
+only, not Gemini.
+
+### Duplicate applications
+
+Each run links applications that look like applying twice to the same job:
+same company, and the same job ID, or (when the job IDs don't say
+otherwise) the same role title give or take word order and abbreviations.
+Different job IDs at one company are treated as different jobs. The
+dashboard's **Possible duplicate applications** card lists each group with
+its dates and platforms, the summary email shows the number of such jobs,
+and when you re-apply to a job the summary says **"You already applied for
+this on <date>"**. A second confirmation for the same job within 3 days
+(e.g. LinkedIn and the company both confirming) is merged into one
+application instead.
+
 ### When a company replies to an earlier application
 
 Nothing to do on your side. The next daily run finds the reply, Gemini
@@ -174,8 +219,11 @@ To change the keywords, edit `CONFIRMATION_PHRASES`, `REJECTION_PHRASES`,
 | `location` | Job location, when mentioned |
 | `employment_type` | `Full-time`, `Part-time`, `Contract`, `Internship` or `Temporary`, when mentioned |
 | `salary` | Pay or range as written in the email, when mentioned |
+| `sender` | Email address the application's emails came from |
+| `risk_level`, `risk_reasons` | Job-safety check: `Low`, `Medium` or `High`, and the warning signs found |
+| `duplicate_group` | The same value on every application that looks like the same job applied to more than once; blank otherwise |
 
-The last seven columns were added later, so applications logged before then
+The columns from `next_step_type` onwards were added later, so applications logged before then
 have them blank; they fill in for new emails.
 
 ## Dashboard
@@ -184,6 +232,8 @@ have them blank; they fill in for new emails.
 
 - **Totals:** applications, reply rate, next rounds, offers, rejections, and
   applications with no reply after 2 weeks.
+- **Check before you reply:** applications with signs of a fake job, highest
+  risk first, with the reasons and the sender.
 - **Needs your attention:** open next rounds and offers, soonest deadline
   first, with the step type, due date (highlighted when 3 days or less) and
   the link.
@@ -197,7 +247,8 @@ have them blank; they fill in for new emails.
 - **What gets replies:** reply rate and next rounds by platform and by role
   type (role titles grouped by keywords such as "Data Engineer" or
   "Analyst"), plus work mode and employment type when emails mention them.
-- **All applications:** by company (sortable and searchable), and every
+- **All applications:** by company (sortable and searchable), possible
+  duplicate applications with their dates and platforms, and every
   rejection with days from applying.
 
 The **Publish dashboard** workflow republishes it after every tracker run,
@@ -303,10 +354,14 @@ first day you want tracked; otherwise it looks back 7 days.
   | Gemini unavailable | Gemini was busy or out of daily quota; the rest is retried next run |
   | Time limit reached | It stopped after 40 minutes; the next run continues |
   | Skipped emails | Emails it couldn't process, with the reason; the rest were recorded |
+  | Checked earlier applications | How many older applications got the job-safety check this run |
+  | Job safety and duplicates | Totals of high- and medium-risk applications and of possible duplicate applications |
   | Gmail sign-in failed / Missing secrets / Tracker crashed | The run stopped; see Troubleshooting |
 - **Re-scan from an earlier date:** **Run workflow** with **start_date** set
   (e.g. `2026-10-01`). Emails already processed are skipped, so nothing is
   counted twice.
+- **Check all older applications now:** **Run workflow** with
+  **check_all_earlier** ticked (otherwise 300 are checked per run).
 - **Start over:** **Run workflow** with **reset** set to `RESET`. This deletes
   every tracked application; the old data stays in the `data` branch's
   history.

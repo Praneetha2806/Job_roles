@@ -96,6 +96,11 @@ CSV_HEADERS = [
     "location",
     "employment_type",
     "salary",
+    # Job-safety check and duplicate detection (see "Job safety" below).
+    "sender",
+    "risk_level",
+    "risk_reasons",
+    "duplicate_group",
 ]
 
 STATUS_APPLIED = "Applied"
@@ -253,6 +258,13 @@ Also extract, only when the email states them:
 - next_step_type (only for "next_step"): "Assessment" (test, coding challenge, \
 recorded/video screening), "Survey" (questionnaire, form, work-authorization or EEO \
 questions), "Interview" (call or interview to attend or schedule), or "Other".
+- scam_signals: short phrases for any warning signs of a fake job or recruitment scam \
+that the email actually shows, for example: asks for money or fees, asks you to buy \
+equipment or deposit a check, asks for SSN or bank details before a formal offer, \
+interview only by chat app (Telegram, WhatsApp, Signal), an offer without any interview, \
+pay far above normal for the role, vague company details, pressure to act immediately, \
+recruiter using a personal email address. An empty list when there are none; do not \
+flag normal hiring emails.
 - next_step_due (only for "next_step"): the deadline to complete it, or the date of a \
 scheduled interview, as YYYY-MM-DD. Work out relative deadlines ("within 4 days", \
 "by Friday") from the date received.
@@ -276,7 +288,8 @@ The object's exact shape:
   "work_mode": "Remote" | "Hybrid" | "On-site" | null,
   "location": "string or null",
   "employment_type": "Full-time" | "Part-time" | "Contract" | "Internship" | "Temporary" | null,
-  "salary": "string or null"
+  "salary": "string or null",
+  "scam_signals": ["string", ...]
 }}
 """
 
@@ -380,6 +393,17 @@ def _extract_plain_text(payload: dict) -> str:
     return ""
 
 
+def _all_text(payload: dict) -> str:
+    """Every text/plain and text/html part, decoded and joined, for the
+    job-safety checks (links often live only in the HTML part)."""
+    out = []
+    if payload.get("mimeType") in ("text/plain", "text/html") and payload.get("body", {}).get("data"):
+        out.append(base64.urlsafe_b64decode(payload["body"]["data"]).decode("utf-8", errors="ignore"))
+    for part in payload.get("parts", []) or []:
+        out.append(_all_text(part))
+    return "\n".join(x for x in out if x)
+
+
 def fetch_message_summary(service, msg_id: str):
     msg = _execute_with_retry(
         service.users().messages().get(userId="me", id=msg_id, format="full")
@@ -396,6 +420,7 @@ def fetch_message_summary(service, msg_id: str):
         "sender": headers.get("From", ""),
         "subject": headers.get("Subject", ""),
         "snippet": body_text,
+        "full_text": _all_text(msg["payload"])[:50000] or body_text,
         "internal_date": datetime.fromtimestamp(internal_date_ms / 1000, tz=timezone.utc),
     }
 
@@ -663,6 +688,18 @@ def _is_same_step(row: dict, step_type: str, details: str, due: str) -> bool:
 
 
 def record_email(rows: list[dict], email: dict, extracted: dict) -> tuple[str, dict]:
+    """Apply one classified email to rows, and run the job-safety check on it."""
+    action, row = _record_email(rows, email, extracted)
+    no_application = action == "added" and row["status"] != STATUS_APPLIED
+    points, reasons = assess_risk(
+        email, row["company"] or _value(extracted, "company"),
+        extracted.get("scam_signals") or [], no_application_on_record=no_application,
+    )
+    apply_risk(row, points, reasons, _sender_address(email.get("sender", "")))
+    return action, row
+
+
+def _record_email(rows: list[dict], email: dict, extracted: dict) -> tuple[str, dict]:
     """Apply one classified email to rows.
     Returns ("added" | "updated" | "duplicate" | "repeat", row); a duplicate
     confirmation or a repeat of an open next step is not news."""
@@ -720,6 +757,216 @@ def record_email(rows: list[dict], email: dict, extracted: dict) -> tuple[str, d
     return "added", row
 
 
+# ---------------------------------------------------------------------------
+# Job safety: warning signs of fake jobs and recruitment scams
+# ---------------------------------------------------------------------------
+# No check can prove a job is real. These flag the common signs of fake job
+# offers so you can verify the company before sharing details or money.
+
+FREE_EMAIL_DOMAINS = {
+    "gmail.com", "googlemail.com", "yahoo.com", "ymail.com", "outlook.com", "hotmail.com",
+    "live.com", "msn.com", "aol.com", "icloud.com", "me.com", "mac.com", "protonmail.com",
+    "proton.me", "gmx.com", "gmx.net", "mail.com", "yandex.com", "yandex.ru", "zoho.com",
+    "zohomail.com", "qq.com", "163.com", "rediffmail.com", "inbox.com",
+}
+
+# Job boards and hiring systems that send email on a company's behalf.
+HIRING_PLATFORM_DOMAINS = {
+    "greenhouse.io", "greenhouse-mail.io", "lever.co", "myworkday.com", "myworkdayjobs.com",
+    "myworkdaysite.com", "workday.com", "icims.com", "smartrecruiters.com", "ashbyhq.com",
+    "workable.com", "workablemail.com", "jobvite.com", "bamboohr.com", "taleo.net", "oracle.com",
+    "oraclecloud.com", "successfactors.com", "successfactors.eu", "sap.com", "linkedin.com",
+    "indeed.com", "indeedemail.com", "dice.com", "ziprecruiter.com", "glassdoor.com",
+    "ultipro.com", "ukg.com", "paylocity.com", "paycom.com", "adp.com", "jazzhr.com",
+    "applytojob.com", "breezy.hr", "recruitee.com", "teamtailor.com", "teamtailor-mail.com",
+    "pinpointhq.com", "rippling.com", "gem.com", "avature.net", "eightfold.ai",
+    "phenompeople.com", "hirevue.com", "codesignal.com", "hackerrank.com", "peoplematter.com",
+    "dayforcehcm.com", "ceridian.com", "freshteam.com", "personio.de", "comeet.co",
+    "hrmdirect.com", "gosnaphop.com", "wellfound.com", "joinhandshake.com", "builtin.com",
+    "careerbuilder.com", "monster.com", "simplyhired.com", "otta.com", "welcometothejungle.com",
+}
+
+URL_SHORTENERS = {"bit.ly", "tinyurl.com", "goo.gl", "ow.ly", "is.gd", "rebrand.ly", "cutt.ly", "shorturl.at", "rb.gy"}
+
+# (pattern, reason, points). Matching is case-insensitive over the whole email.
+RISK_PATTERNS = [
+    (r"\b(purchase|buy)\s+(the\s+|your\s+|a\s+|an\s+|some\s+|all\s+)?(necessary\s+|required\s+|needed\s+|office\s+|work\s+)?(equipment|laptops?|computers?|supplies)\b",
+     "Asks you to buy equipment or supplies", 3),
+    (r"\b(deposit|cash|mobile deposit of)\s+(the|a|this|your)\s+che(ck|que)\b|\b(send|mail)\s+you\s+a\s+che(ck|que)\b",
+     "Mentions depositing a check", 3),
+    (r"\b(gift ?cards?|bitcoin|crypto ?currency|western union|moneygram|zelle|cash ?app)\b",
+     "Mentions gift cards, crypto or money-transfer apps", 3),
+    (r"\b(training|registration|application|processing|onboarding) fees?\b|\b(pay|send)\b.{0,25}\bfee\b",
+     "Asks for a fee", 3),
+    (r"\b(social security( number)?|ssn|bank account (number|details|info)|routing number|copy of your (id|passport|driver'?s licen[cs]e))\b",
+     "Asks for SSN, bank details or ID", 2),
+    (r"\b(interview|chat|contact|message|reach|text|add|connect)\w*\b.{0,30}\b(on|via|through|using|over)\s+(telegram|whats ?app|signal|wickr|wire app|google hangouts|teams chat)\b"
+     r"|\b(telegram|whats ?app|signal|wickr)\s+(interview|chat|id|number|handle|username)\b|\b(interview|conducted|held)\s+(via|over|by)\s+(text|chat|instant messag)",
+     "Wants to talk or interview on a chat app", 2),
+]
+
+
+def _sender_address(sender: str) -> str:
+    m = re.search(r"[\w.+-]+@[\w-]+(\.[\w-]+)+", sender or "")
+    return m.group(0).lower() if m else ""
+
+
+def _base_domain(host: str) -> str:
+    """The registrable part of a host: careers.acme.co.uk -> acme.co.uk."""
+    parts = host.lower().strip(".").split(".")
+    if len(parts) >= 3 and parts[-2] in {"co", "com", "org", "net", "ac", "gov"} and len(parts[-1]) == 2:
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:])
+
+
+_COMPANY_FILLER = {
+    "inc", "llc", "ltd", "corp", "corporation", "co", "company", "the", "group", "plc", "lp", "llp",
+    "technologies", "technology", "tech", "solutions", "services", "consulting", "systems", "global",
+    "international", "holdings", "partners", "labs", "and",
+}
+
+
+def _domain_matches_company(domain: str, company: str) -> bool:
+    all_words = [w for w in re.findall(r"[a-z0-9]+", (company or "").lower())
+                 if w not in {"inc", "llc", "ltd", "corp", "corporation", "co", "company", "the", "plc", "lp", "llp", "and"}]
+    words = [w for w in all_words if w not in _COMPANY_FILLER]
+    if not words:
+        return False
+    label = _base_domain(domain).split(".")[0]
+    joined = "".join(words)
+    acronym = "".join(w[0] for w in all_words)
+    return (
+        joined in domain
+        or label in joined
+        or any(len(w) >= 4 and w in domain for w in words)
+        or (len(acronym) >= 3 and label.startswith(acronym))
+    )
+
+
+def _is_platform(domain: str) -> bool:
+    return _base_domain(domain) in HIRING_PLATFORM_DOMAINS
+
+
+def assess_risk(email: dict, company: str, model_signals=(), no_application_on_record=False) -> tuple[int, list[str]]:
+    """Score one email for signs of a fake job. Returns (points, reasons)."""
+    reasons: list[tuple[str, int]] = []
+    address = _sender_address(email.get("sender", ""))
+    domain = address.split("@")[-1] if address else ""
+    if domain in FREE_EMAIL_DOMAINS:
+        reasons.append((f"Sent from a personal email address ({address}), not a company one", 2))
+    elif domain and not _is_platform(domain) and company and not _domain_matches_company(domain, company):
+        reasons.append((f"Sender's domain ({domain}) doesn't match {company} or a known hiring system", 1))
+
+    text = f"{email.get('subject', '')}\n{email.get('full_text') or email.get('snippet', '')}"
+    # Phrases are matched on the visible words only, not HTML tags or link
+    # addresses (footers often link to WhatsApp and the like).
+    words = re.sub(r"https?://\S+", " ", re.sub(r"<style.*?</style>|<[^>]+>", " ", text, flags=re.DOTALL | re.IGNORECASE))
+    words = re.sub(r"&nbsp;|\s+", " ", words)
+    for pattern, reason, points in RISK_PATTERNS:
+        if re.search(pattern, words, re.IGNORECASE):
+            reasons.append((reason, points))
+
+    hosts = {_base_domain(h) for h in re.findall(r"https?://([^/\s\"'<>)]+)", text)}
+    if hosts & URL_SHORTENERS:
+        reasons.append(("Uses shortened links that hide where they go", 1))
+    if "forms.gle" in hosts or re.search(r"docs\.google\.com/forms", text):
+        reasons.append(("Asks you to fill in a Google Form", 1))
+    if no_application_on_record and domain and not _is_platform(domain):
+        reasons.append((f"You have no application on record with {company or 'this company'}", 1))
+
+    for signal in list(model_signals or [])[:2]:
+        if isinstance(signal, str) and signal.strip():
+            reasons.append((f"Gemini: {signal.strip()[:120]}", 2))
+
+    seen, unique = set(), []
+    for reason, points in reasons:
+        if reason.lower() not in seen:
+            seen.add(reason.lower())
+            unique.append((reason, points))
+    return sum(p for _, p in unique), [r for r, _ in unique]
+
+
+RISK_LEVELS = [(4, "High"), (2, "Medium"), (0, "Low")]
+_LEVEL_POINTS = {"High": 4, "Medium": 2, "Low": 0, "": -1}
+
+
+def apply_risk(row: dict, points: int, reasons: list[str], sender: str = ""):
+    """Record a check on a row, keeping the highest risk seen in any of its emails."""
+    if sender and not row["sender"]:
+        row["sender"] = sender
+    level = next(name for threshold, name in RISK_LEVELS if points >= threshold)
+    if _LEVEL_POINTS[level] >= _LEVEL_POINTS[row["risk_level"]]:
+        row["risk_level"] = level
+    old = [r for r in row["risk_reasons"].split("; ") if r]
+    row["risk_reasons"] = "; ".join(dict.fromkeys(old + reasons))[:600]
+
+
+# ---------------------------------------------------------------------------
+# Duplicate applications
+# ---------------------------------------------------------------------------
+
+def _company_key(company: str) -> str:
+    words = [w for w in re.findall(r"[a-z0-9]+", (company or "").lower())
+             if w not in {"inc", "llc", "ltd", "corp", "corporation", "co", "company", "the", "plc", "lp", "llp"}]
+    return " ".join(words)
+
+
+def _same_application(a: dict, b: dict) -> bool:
+    """Whether two rows look like applying twice to the same job: same
+    company, and the same job ID, or (when job IDs don't contradict) the same
+    role title give or take word order and abbreviations."""
+    if _company_key(a["company"]) != _company_key(b["company"]):
+        return False
+    ja, jb = a["job_id"].strip().lower(), b["job_id"].strip().lower()
+    if ja and jb:
+        return ja == jb
+    wa, wb = _role_words(a["role"]), _role_words(b["role"])
+    if not wa or not wb:
+        return False
+    return wa == wb or len(wa & wb) / len(wa | wb) >= 0.75
+
+
+def mark_duplicate_applications(rows: list[dict]) -> int:
+    """Set duplicate_group on rows that repeat an application (the earliest
+    row's message ID, shared by the group); clear it on the rest. Returns the
+    number of groups."""
+    by_company: dict[str, list[dict]] = {}
+    for r in rows:
+        r["duplicate_group"] = ""
+        key = _company_key(r["company"])
+        if key and key != "unknown company":
+            by_company.setdefault(key, []).append(r)
+    groups = 0
+    for rs in by_company.values():
+        rs = sorted(rs, key=lambda r: (r["date_applied"], r["gmail_message_id"]))
+        for i, a in enumerate(rs):
+            if a["duplicate_group"]:
+                continue
+            members = []
+            for b in rs[i + 1:]:
+                if b["duplicate_group"] or not _same_application(a, b):
+                    continue
+                # A group never mixes different job IDs (two postings).
+                ids = {r["job_id"].strip().lower() for r in [a, *members] if r["job_id"].strip()}
+                if b["job_id"].strip() and ids and b["job_id"].strip().lower() not in ids:
+                    continue
+                members.append(b)
+            if members:
+                groups += 1
+                for r in [a, *members]:
+                    r["duplicate_group"] = a["gmail_message_id"] or f"{a['company']}|{a['date_applied']}"
+    return groups
+
+
+def earlier_application(row: dict, rows: list[dict]) -> dict | None:
+    """The first application in this row's duplicate group, if it isn't this row."""
+    if not row["duplicate_group"]:
+        return None
+    first = min((r for r in rows if r["duplicate_group"] == row["duplicate_group"]),
+                key=lambda r: (r["date_applied"], r["gmail_message_id"]))
+    return None if first is row else first
+
+
 def write_grouped_summary():
     """Write applications_by_company.md: one section per company, listing each
     role/job_id/skills/status/date, for a quick human-readable grouped view."""
@@ -769,6 +1016,19 @@ def build_summary_email(updates: list[dict], rows: list[dict]) -> tuple[str, str
     """Return (subject, body) for the run's updates, grouped by status."""
     today = datetime.now(timezone.utc).strftime("%d %b %Y")
     lines = [f"Job tracker update - {today}", ""]
+
+    risky = [r for r in updates if r["risk_level"] in ("High", "Medium")]
+    if risky:
+        lines.append(f"Check before replying ({len(risky)}): these show signs of a fake job.")
+        for r in risky:
+            lines.append(f"  - [{r['risk_level']} risk] {r['company'] or 'Unknown company'} - {r['role'] or 'Unknown role'}")
+            lines.append(f"      Why: {r['risk_reasons']}")
+        lines += [
+            "  Verify the company yourself (its own website, or LinkedIn) before sharing",
+            "  personal details. Real employers never ask you to pay or buy equipment.",
+            "",
+        ]
+
     for status, heading in STATUS_HEADINGS:
         group = [r for r in updates if r["status"] == status]
         if not group:
@@ -776,6 +1036,10 @@ def build_summary_email(updates: list[dict], rows: list[dict]) -> tuple[str, str
         lines.append(f"{heading} ({len(group)}):")
         for r in group:
             lines.append(f"  - {r['company'] or 'Unknown company'} - {r['role'] or 'Unknown role'}")
+            first = earlier_application(r, rows) if status == STATUS_APPLIED else None
+            if first:
+                lines.append(f"      You already applied for this on {_pretty_date(first['date_applied'])}"
+                             + (f" via {first['platform']}" if first["platform"] else ""))
             if status == STATUS_NEXT_ROUND:
                 date_label = "interview" if r["next_step_type"] == "Interview" else "deadline"
                 due = _pretty_date(r["next_step_due"]) if r["next_step_due"] else "not stated"
@@ -789,6 +1053,9 @@ def build_summary_email(updates: list[dict], rows: list[dict]) -> tuple[str, str
         for status, heading in STATUS_HEADINGS
     )
     lines.append(f"All applications: {totals}")
+    dup_groups = len({r["duplicate_group"] for r in rows if r["duplicate_group"]})
+    if dup_groups:
+        lines.append(f"Possible duplicate applications: {dup_groups} job(s) you applied to more than once")
     url = dashboard_url()
     if url:
         lines.append(f"Dashboard: {url}")
@@ -813,14 +1080,26 @@ def _pretty_date(day: str) -> str:
         return day or "unknown"
 
 
+def _risk_warning(row: dict) -> list[str]:
+    if row["risk_level"] not in ("High", "Medium"):
+        return []
+    return [
+        f"WARNING - {row['risk_level']} risk this may be a fake job: {row['risk_reasons']}",
+        "Verify the company yourself before sharing personal details. Real employers",
+        "never ask you to pay, buy equipment or deposit a check.",
+        "",
+    ]
+
+
 def build_reminder_email(row: dict) -> tuple[str, str]:
     """Return (subject, body) for one application that moved to a next round
     or got an offer."""
     what = row["role"] or "an application"
     company = row["company"] or "a company"
     role_part = f" - {row['role']}" if row["role"] else ""
+    check = " [check: possible scam]" if row["risk_level"] == "High" else ""
     if row["status"] == STATUS_OFFER:
-        lines = [
+        lines = _risk_warning(row) + [
             f"{company} has made you an offer for {what}. Congratulations!",
             "",
             f"Received: {_pretty_date(row['status_updated'])}",
@@ -829,11 +1108,11 @@ def build_reminder_email(row: dict) -> tuple[str, str]:
         url = dashboard_url()
         if url:
             lines += ["", f"All your applications: {url}"]
-        return f"Offer from {company}{role_part}", "\n".join(lines)
+        return f"Offer from {company}{role_part}{check}", "\n".join(lines)
 
     is_interview = row["next_step_type"] == "Interview"
     date_label = "Interview date" if is_interview else "Deadline"
-    lines = [
+    lines = _risk_warning(row) + [
         f"{company} has moved your application for {what} to the next round.",
         "",
         f"Email received: {_pretty_date(row['status_updated'])}",
@@ -866,7 +1145,7 @@ def build_reminder_email(row: dict) -> tuple[str, str]:
     if url:
         lines += ["", f"All your applications: {url}"]
     due = f" (due {_pretty_date(row['next_step_due'])})" if row["next_step_due"] and not is_interview else ""
-    return f"Action needed: next round at {company}{role_part}{due}", "\n".join(lines)
+    return f"Action needed: next round at {company}{role_part}{due}{check}", "\n".join(lines)
 
 
 def send_email(sender: str, subject: str, body: str) -> str | None:
@@ -922,6 +1201,43 @@ def send_notifications(sender: str, updates: list[dict], rows: list[dict]):
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
+
+# Earlier applications are checked a batch per run (code checks only, no
+# Gemini quota used) until all are done; CHECK_ALL_EARLIER=true does them all.
+DEFAULT_EARLIER_CHECKS_PER_RUN = 300
+
+
+def check_earlier_applications(gmail, rows: list[dict], run_started: datetime, max_minutes: float, persist):
+    """Run the job-safety check on rows recorded before it existed, by
+    re-reading the email each row came from."""
+    todo = [r for r in rows if not r["risk_level"] and r["gmail_message_id"]]
+    if not todo:
+        return
+    limit = len(todo) if os.environ.get("CHECK_ALL_EARLIER", "").lower() == "true" else DEFAULT_EARLIER_CHECKS_PER_RUN
+    done = failed = 0
+    for row in todo[:limit]:
+        if (datetime.now(timezone.utc) - run_started).total_seconds() > max_minutes * 60:
+            break
+        try:
+            email = fetch_message_summary(gmail, row["gmail_message_id"])
+        except Exception as e:  # noqa: BLE001 - e.g. the email was deleted
+            row["risk_level"] = "Low"
+            row["risk_reasons"] = f"Original email unavailable ({type(e).__name__})"
+            failed += 1
+            continue
+        points, reasons = assess_risk(email, row["company"])
+        apply_risk(row, points, reasons, _sender_address(email["sender"]))
+        done += 1
+        if done % 50 == 0:
+            persist()
+    gh_annotation(
+        "notice",
+        "Checked earlier applications",
+        f"Ran the job-safety check on {done} earlier application(s)"
+        + (f"; {failed} original email(s) no longer available" if failed else "")
+        + f"; {len(todo) - done - failed} left for later runs.",
+    )
+
 
 def parse_start_date(value: str) -> datetime:
     try:
@@ -993,6 +1309,7 @@ def main():
     def persist():
         # Saved after every email so a crash mid-run keeps the work done so
         # far; the workflow commits these files even when this step fails.
+        mark_duplicate_applications(rows)
         save_rows(rows)
         write_grouped_summary()
         state["processed_ids"] = list(processed_ids)[-2000:]  # cap growth
@@ -1051,6 +1368,8 @@ def main():
             f"Could not process {len(skipped)} email(s); the rest were recorded. " + "; ".join(skipped)[:2000],
         )
 
+    check_earlier_applications(gmail, rows, run_started, max_minutes, persist)
+
     # On a Gemini outage keep the old window so skipped emails are retried;
     # processed_ids prevents the ones already handled from being re-logged.
     if not llm_failed:
@@ -1060,6 +1379,18 @@ def main():
 
     if updates:
         send_notifications(mailbox, updates, rows)
+
+    if rows:
+        dup_rows = [r for r in rows if r["duplicate_group"]]
+        gh_annotation(
+            "notice",
+            "Job safety and duplicates",
+            f"{sum(r['risk_level'] == 'High' for r in rows)} high-risk and "
+            f"{sum(r['risk_level'] == 'Medium' for r in rows)} medium-risk applications "
+            f"({sum(1 for r in rows if not r['risk_level'])} not checked yet); "
+            f"{len({r['duplicate_group'] for r in dup_rows})} groups of possible duplicate "
+            f"applications ({len(dup_rows)} applications). See the dashboard for details.",
+        )
 
     gh_annotation(
         "notice",
