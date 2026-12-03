@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       start_date:
-        description: "Optional: scan emails from this date (YYYY-MM-DD). Leave blank to continue from the last run."
+        description: "Optional: scan emails from this date (2026-10-01). Leave blank to continue from the last run."
         required: false
         default: ""
       reset:

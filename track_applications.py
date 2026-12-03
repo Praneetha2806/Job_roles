@@ -196,8 +196,10 @@ GMAIL_QUERIES = [
 # Promotions/Social and job-alert digests are mostly noise that would use up
 # the Gemini free-tier quota. (LinkedIn's "application sent" emails come from
 # jobs-noreply@, not jobalerts-noreply@, so they are kept.)
+# -from:me skips your own sent mail: replies to recruiters and the tracker's
+# own summary and reminder emails, which mention the same keywords.
 GMAIL_EXCLUDE = (
-    "-category:promotions -category:social "
+    "-from:me -category:promotions -category:social "
     "-from:jobalerts-noreply@linkedin.com -from:alert@indeed.com"
 )
 
@@ -694,6 +696,7 @@ def record_email(rows: list[dict], email: dict, extracted: dict) -> tuple[str, d
     points, reasons = assess_risk(
         email, row["company"] or _value(extracted, "company"),
         extracted.get("scam_signals") or [], no_application_on_record=no_application,
+        own_address=MAILBOX,
     )
     apply_risk(row, points, reasons, _sender_address(email.get("sender", "")))
     return action, row
@@ -784,6 +787,7 @@ HIRING_PLATFORM_DOMAINS = {
     "dayforcehcm.com", "ceridian.com", "freshteam.com", "personio.de", "comeet.co",
     "hrmdirect.com", "gosnaphop.com", "wellfound.com", "joinhandshake.com", "builtin.com",
     "careerbuilder.com", "monster.com", "simplyhired.com", "otta.com", "welcometothejungle.com",
+    "paradox.ai", "curately.ai", "pinpoint.email", "talent.com", "hiringthing.com", "clearcompany.com",
 }
 
 URL_SHORTENERS = {"bit.ly", "tinyurl.com", "goo.gl", "ow.ly", "is.gd", "rebrand.ly", "cutt.ly", "shorturl.at", "rb.gy"}
@@ -847,11 +851,20 @@ def _is_platform(domain: str) -> bool:
     return _base_domain(domain) in HIRING_PLATFORM_DOMAINS
 
 
-def assess_risk(email: dict, company: str, model_signals=(), no_application_on_record=False) -> tuple[int, list[str]]:
-    """Score one email for signs of a fake job. Returns (points, reasons)."""
+def assess_risk(email: dict, company: str, model_signals=(), no_application_on_record=False,
+                own_address: str = "") -> tuple[int, list[str]]:
+    """Score one email for signs of a fake job. Returns (points, reasons).
+    own_address is your mailbox: an email you sent yourself (a reply or
+    forward) says nothing about the sender."""
     reasons: list[tuple[str, int]] = []
     address = _sender_address(email.get("sender", ""))
+    if own_address and address == own_address.lower():
+        address = ""
     domain = address.split("@")[-1] if address else ""
+    # The company's own domain or a known hiring system: a phrase like "Cash
+    # App" or "SSN" there is usually legitimate (a fintech's name, a background
+    # check), so it is noted but scores less.
+    trusted = bool(domain) and (_is_platform(domain) or (bool(company) and _domain_matches_company(domain, company)))
     if domain in FREE_EMAIL_DOMAINS:
         reasons.append((f"Sent from a personal email address ({address}), not a company one", 2))
     elif domain and not _is_platform(domain) and company and not _domain_matches_company(domain, company):
@@ -864,7 +877,7 @@ def assess_risk(email: dict, company: str, model_signals=(), no_application_on_r
     words = re.sub(r"&nbsp;|\s+", " ", words)
     for pattern, reason, points in RISK_PATTERNS:
         if re.search(pattern, words, re.IGNORECASE):
-            reasons.append((reason, points))
+            reasons.append((reason, 1 if trusted else points))
 
     hosts = {_base_domain(h) for h in re.findall(r"https?://([^/\s\"'<>)]+)", text)}
     if hosts & URL_SHORTENERS:
@@ -887,6 +900,10 @@ def assess_risk(email: dict, company: str, model_signals=(), no_application_on_r
 
 
 RISK_LEVELS = [(4, "High"), (2, "Medium"), (0, "Low")]
+# The tracked mailbox, set in main(); emails sent from it are never flagged.
+MAILBOX = ""
+# Bump when the checks change, so earlier Medium/High results are re-checked once.
+RISK_CHECK_VERSION = 2
 _LEVEL_POINTS = {"High": 4, "Medium": 2, "Low": 0, "": -1}
 
 
@@ -1207,9 +1224,28 @@ def send_notifications(sender: str, updates: list[dict], rows: list[dict]):
 DEFAULT_EARLIER_CHECKS_PER_RUN = 300
 
 
-def check_earlier_applications(gmail, rows: list[dict], run_started: datetime, max_minutes: float, persist):
+# Subjects of the tracker's own emails; rows created from them before
+# -from:me was added are removed.
+OWN_EMAIL_SUBJECTS = ("Job tracker:", "Action needed:", "Offer from ")
+
+
+def remove_rows_from_own_notifications(rows: list[dict], mailbox: str) -> int:
+    junk = [r for r in rows if r["sender"] == mailbox.lower() and r["email_subject"].startswith(OWN_EMAIL_SUBJECTS)]
+    for r in junk:
+        rows.remove(r)
+    return len(junk)
+
+
+def check_earlier_applications(gmail, rows: list[dict], run_started: datetime, max_minutes: float, persist,
+                               state: dict | None = None):
     """Run the job-safety check on rows recorded before it existed, by
-    re-reading the email each row came from."""
+    re-reading the email each row came from. After the checks change
+    (RISK_CHECK_VERSION), Medium and High results are re-checked once."""
+    if state is not None and state.get("risk_check_version", 1) < RISK_CHECK_VERSION:
+        for r in rows:
+            if r["risk_level"] in ("Medium", "High"):
+                r["risk_level"] = r["risk_reasons"] = ""
+        state["risk_check_version"] = RISK_CHECK_VERSION
     todo = [r for r in rows if not r["risk_level"] and r["gmail_message_id"]]
     if not todo:
         return
@@ -1225,7 +1261,7 @@ def check_earlier_applications(gmail, rows: list[dict], run_started: datetime, m
             row["risk_reasons"] = f"Original email unavailable ({type(e).__name__})"
             failed += 1
             continue
-        points, reasons = assess_risk(email, row["company"])
+        points, reasons = assess_risk(email, row["company"], own_address=MAILBOX)
         apply_risk(row, points, reasons, _sender_address(email["sender"]))
         done += 1
         if done % 50 == 0:
@@ -1271,6 +1307,8 @@ def main():
 
     gmail = get_gmail_service()
     mailbox = gmail.users().getProfile(userId="me").execute()["emailAddress"]
+    global MAILBOX
+    MAILBOX = mailbox
     gh_annotation("notice", "Mailbox", f"Scanning {mailbox}")
     llm = genai.Client(
         api_key=os.environ["GEMINI_API_KEY"],
@@ -1293,6 +1331,10 @@ def main():
             continue
 
         email = fetch_message_summary(gmail, msg_id)
+        if _sender_address(email["sender"]) == mailbox.lower():
+            print(f"[debug] {msg_id}: skipped, sent by you")
+            processed_ids.add(msg_id)
+            continue
         if email["internal_date"] <= since:
             print(
                 f"[debug] {msg_id}: skipped, internal_date={email['internal_date'].isoformat()} "
@@ -1368,7 +1410,10 @@ def main():
             f"Could not process {len(skipped)} email(s); the rest were recorded. " + "; ".join(skipped)[:2000],
         )
 
-    check_earlier_applications(gmail, rows, run_started, max_minutes, persist)
+    removed = remove_rows_from_own_notifications(rows, mailbox)
+    if removed:
+        gh_annotation("notice", "Cleaned up", f"Removed {removed} row(s) created from the tracker's own emails.")
+    check_earlier_applications(gmail, rows, run_started, max_minutes, persist, state)
 
     # On a Gemini outage keep the old window so skipped emails are retried;
     # processed_ids prevents the ones already handled from being re-logged.

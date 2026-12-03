@@ -76,8 +76,9 @@ empty and every run is a commit you can look back through:
    It runs a few small searches: one for subjects containing "application" or
    "applied", and one per keyword group below, each requiring a job word
    (application, applied, applying, position, candidate, candidacy) as well.
-   It skips Gmail's Promotions and Social tabs and LinkedIn/Indeed job-alert
-   digests, which are mostly noise.
+   It skips Gmail's Promotions and Social tabs, LinkedIn/Indeed job-alert
+   digests, which are mostly noise, and your own sent mail (your replies and
+   the tracker's own summary emails).
 2. **Classify each email with Gemini.** Each email's sender, subject and body
    are sent to Google Gemini (free tier: `gemini-flash-latest`, falling back
    to `gemini-flash-lite-latest` when it is busy), along with which keywords
@@ -159,6 +160,12 @@ records is checked for them, and each application gets a **risk level**
 | The sender's domain matches neither the company nor a known hiring system (Workday, Greenhouse, LinkedIn, …) | 1 |
 | Shortened links or a Google Form | 1 |
 | An interview or offer for a company you have no application on record with | 1 |
+
+When the email comes from the company's own domain or a known hiring
+system, the content signs (money, SSN, …) still show as reasons but score 1
+point, since there they usually have an innocent explanation (a fintech
+company's product name, a background check). Emails you sent yourself are
+never flagged for their sender.
 
 4 or more points is **High**, 2–3 is **Medium**. Medium usually means
 "verify first" (for example a staffing recruiter writing from Gmail), not
