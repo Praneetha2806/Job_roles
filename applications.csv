@@ -116,14 +116,16 @@ company,role,job_id,skills_required,date_applied,platform,status,email_subject,g
 A Greater Hope,,,,2026-11-18,Paylocity,Applied,Thank you for applying!,1a1ef7ebdde3bca5,2026-11-18,,,,,,,,,do-not-reply@mail.paylocity.com,Low,,
 A Greater Hope,Compliance Analyst,,,2026-11-18,Paylocity,Applied,Thanks for your time,1a1f01ea178adda6,2026-11-18,,,,,,,,,do-not-reply@mail.paylocity.com,Low,,
 AAA,Data Scientist 1,,,2026-10-15,Workday,Rejected,From AAA - Your Application has been Received for Data Scientist 1,1a14001d966dfc02,2026-11-20,,,,2026-11-19,,,,,ace@myworkday.com,Low,,
-AARATECH,Data Analyst,,,2026-10-23,LinkedIn,Applied,"Praneetha, your application was sent to AARATECH",1a1694e288a3b7a8,2026-10-23,,,,,,,,,jobs-noreply@linkedin.com,Low,,1a1694e288a3b7a8
-AARATECH,Data Analyst,,,2026-10-30,LinkedIn,Rejected,"Praneetha, your application was sent to AARATECH",1a18ef9f6b540ca7,2026-11-02,,,,2026-11-02,,Detroit Metropolitan Area,,,jobs-noreply@linkedin.com,Low,,1a1694e288a3b7a8
-AARATECH,Data Analyst,4492615667,,2026-11-23,LinkedIn,Rejected,"Praneetha, your application was sent to AARATECH",1a209bb827fbc8b3,2026-11-26,,,,2026-11-26,,Los Angeles Metropolitan Area,,,jobs-noreply@linkedin.com,Low,,1a1694e288a3b7a8
+AARATECH,Data Analyst,4472317163,,2026-10-01,LinkedIn,Applied,"Praneetha, your application was sent to AARATECH",1a0f529372a3c8de,2026-10-01,,,,,,Greater Cleveland,,,jobs-noreply@linkedin.com,Low,,1a0f529372a3c8de
+AARATECH,Data Analyst,,,2026-10-23,LinkedIn,Applied,"Praneetha, your application was sent to AARATECH",1a1694e288a3b7a8,2026-10-23,,,,,,,,,jobs-noreply@linkedin.com,Low,,1a0f529372a3c8de
+AARATECH,Data Analyst,,,2026-10-30,LinkedIn,Rejected,"Praneetha, your application was sent to AARATECH",1a18ef9f6b540ca7,2026-11-02,,,,2026-11-02,,Detroit Metropolitan Area,,,jobs-noreply@linkedin.com,Low,,1a0f529372a3c8de
+AARATECH,Data Analyst,4492615667,,2026-11-23,LinkedIn,Rejected,"Praneetha, your application was sent to AARATECH",1a209bb827fbc8b3,2026-10-04,,,,2026-11-26,,Los Angeles Metropolitan Area,,,jobs-noreply@linkedin.com,Low,,
 AaraTechnologies Inc,DATA ANALYST,,,2026-10-12,Dice,Applied,Application for DATA ANALYST at AaraTechnologies Inc sent,1a130a88bc4be7f0,2026-10-12,,,,,,,,,applyonline@dice.com,Low,,1a130a88bc4be7f0
 AaraTechnologies Inc,DATA ANALYST,,,2026-10-13,Dice,Applied,Application for DATA ANALYST at AaraTechnologies Inc sent,1a1369158259b5e8,2026-10-13,,,,,,,,,applyonline@dice.com,Low,,1a130a88bc4be7f0
 AaraTechnologies Inc,DATA ANALYST,,,2026-10-15,Dice,Applied,Application for DATA ANALYST at AaraTechnologies Inc sent,1a1415ce924bfcb8,2026-10-15,,,,,,,,,applyonline@dice.com,Low,,1a130a88bc4be7f0
 AaraTechnologies Inc,DATA ANALYST,,,2026-10-16,Dice,Applied,Application for DATA ANALYST at AaraTechnologies Inc sent,1a145370a7e8caf1,2026-10-16,,,,,,,,,applyonline@dice.com,Low,,1a130a88bc4be7f0
 Aarista Technologies,Data Analyst,4479171484,,2026-10-16,LinkedIn,Applied,"Praneetha, your application was sent to Aarista Technologies",1a145425a7322585,2026-10-16,,,,,,,,,jobs-noreply@linkedin.com,Low,,
+ABACUS,Data Engineer,,,2026-10-01,,Rejected,Thank you for your interest!,1a0f7c49b76e77df,2026-10-01,,,,2026-10-01,,,,,deambre.zanders@abacustechnology.com,Low,You have no application on record with ABACUS,
 AbbVie,"Data Scientist, Risk Based Quality Management Analytics",R00152072,,2026-10-20,,Applied,AbbVie Application Received - Thank you!,1a15a6ee565ab0bb,2026-10-20,,,,,,,,,notification@talentacquisition.abbvie.com,Low,,
 AbbVie,Associate Data Engineer II,R00153795,,2026-11-18,Company Careers Page,Rejected,AbbVie Application Received - Thank you!,1a1efa8306be600a,2026-11-27,,,,2026-11-27,,,,,notification@talentacquisition.abbvie.com,Low,,
 AbbVie,Associate Data Scientist II – Early Discovery Science,R00154036,,2026-11-25,Company Careers Page,Applied,AbbVie Application Received - Thank you!,1a213c7024f50e53,2026-11-25,,,,,,,,,notification@talentacquisition.abbvie.com,Low,,
@@ -217,6 +219,7 @@ Applied Resource Group,Business Analyst,4491662088,,2026-11-20,LinkedIn,Applied,
 ApTask,Fixed Income Analyst,4485853661,,2026-11-06,LinkedIn,Applied,"Praneetha, your application was sent to ApTask",1a1b19a79997148e,2026-11-06,,,,,,"Baltimore, MD",,,jobs-noreply@linkedin.com,Low,,
 APTNEXUS,Business Data Analyst,,,2026-10-22,Rippling,Applied,Thank you for applying to APTNEXUS,1a1643f3a5f1826b,2026-10-22,,,,,,,,,no-reply@ats.rippling.com,Low,,
 AQR,"Data Scientist, Machine Learning",,,2026-10-27,Greenhouse,Rejected,Thank you for applying to AQR,1a17e348e85a675f,2026-11-24,,,,2026-11-24,,,,,no-reply@us.greenhouse-mail.io,Low,,
+Aquent,Data Analyst,,,2026-10-04,,Applied,Thank you for your application to Aquent | Skill,1a105b4c65baa532,2026-10-04,,,,,,,,,noreply-4viahuf3@aquent.com,Low,,
 Arbor Realty Trust,"Analyst I, Insurance Compliance",,,2026-11-04,Greenhouse,Rejected,Thank you for applying to Arbor Realty Trust,1a1a74ecbc7a9415,2026-11-04,,,,2026-11-04,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Argo Group and American National P&C,R2051497 P&C Data Analyst,R2051497,,2026-10-29,Workday,Applied,Thank You for Your Application,1a18868d208184b4,2026-10-29,,,,,,,,,brookfield@myworkday.com,Low,,
 Arizona State University,Systems Analyst,JR129344,,2026-11-18,Workday,Applied,Thank You For Applying to ASU!,1a1ef842b4e2ec3c,2026-11-18,,,,,,,,,asu@myworkday.com,Low,,
@@ -254,6 +257,8 @@ Bartholomew & Company,Business Solutions Analyst,,,2026-12-02,BambooHR,Applied,T
 Baseten,Base Labs Research Scientist - RL Environments,,,2026-11-25,Ashby,Applied,Thanks for applying to Baseten!,1a213b48e33b6f62,2026-11-25,,,,,,,,,no-reply@ashbyhq.com,Low,,
 Baseten,Data Engineer,,,2026-11-26,Ashby,Applied,Thanks for applying to Baseten!,1a219d5f946379fa,2026-11-26,,,,,,,,,no-reply@ashbyhq.com,Low,,
 Bask Health,GTM Data Analyst,6276058,,2026-12-02,Workable,Applied,Thanks for applying to Bask Health,1a238c3b8d5cecb7,2026-12-02,,,,,,,,,noreply@candidates.workablemail.com,Low,,
+BCforward,Data Analyst,,,2026-10-01,LinkedIn,Applied,"Praneetha, your application was sent to BCforward",1a0f53441c2cd226,2026-10-01,,,,,,"Hudson, NY",,,jobs-noreply@linkedin.com,Low,,
+BCG X,"Delivery AI Product Analyst, Merch AI",,,2026-10-09,,Applied,Your Recent BCG X Application,1a1219cf1fa0a336,2026-10-09,,,,,,United States - X Delivery,,,bcgcareers@talent.acquisition.bcg.com,Low,,
 "Beacon Hill Staffing Group, LLC",Data Analyst,,,2026-10-16,ZipRecruiter,Applied,"Your ""Data Analyst"" application is complete",1a145467ca4477ed,2026-10-16,,,,,,,,,phil@ziprecruiter.com,Low,,
 BeaconFire Inc.,Data Engineer,,,2026-10-12,LinkedIn,Applied,"Praneetha, your application was sent to BeaconFire Inc.",1a1309866bc28a85,2026-10-12,,,,,,,,,jobs-noreply@linkedin.com,Low,,1a1309866bc28a85
 BeaconFire Inc.,Junior Data Engineer,,,2026-10-13,LinkedIn,Applied,"Praneetha, your application was sent to BeaconFire Inc.",1a136d5e0e86d581,2026-10-13,,,,,,,,,jobs-noreply@linkedin.com,Low,,1a136d5e0e86d581
@@ -279,6 +284,7 @@ Blue Cross Blue Shield of Massachusetts,Data Scientist,,,2026-10-28,Workday,Appl
 Blue Cross Blue Shield of Michigan,Data Science Analyst I,15067,,2026-11-19,Workday,Applied,Thanks for applying to the Data Science Analyst I position at Blue Cross Blue Shield of Michigan,1a1f54c7b685c68d,2026-11-19,,,,,,,,,ejko.fa.sender.2@workflow.mail.us2.cloud.oracle.com,Low,,
 Blue Orange Digital,Senior Business Data Analyst,,,2026-11-27,TeamTailor,Applied,Application Received for Senior Business Data Analyst role at Blue Orange,1a21e816319d8b23,2026-11-27,,,,,,,,,paula.barcelos@blueorangedigital.na.teamtailor-mail.com,Low,,
 Blue Rose Research,,,,2026-10-28,Greenhouse,Applied,Thank you for applying to Blue Rose Research,1a1839c164819a26,2026-10-28,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
+Blue Water Thinking,Junior Data Analyst,,,2026-10-02,,Rejected,Blue Water Thinking - Application Update,1a0fcb2897654e2f,2026-10-02,,,,2026-10-02,,,,,no-reply@bw-thinking.com,Low,You have no application on record with Blue Water Thinking,
 "Blueera Technologies, Inc.",Data Engineer,,,2026-10-22,LinkedIn,Applied,"Praneetha, your application was sent to Blueera Technologies, Inc.",1a1643dcc9641858,2026-10-22,,,,,,,,,jobs-noreply@linkedin.com,Low,,
 Blueprint Manufacturing Co.,Unknown role,aa31bc4d-1e9b-417d-b7b8-b4f000047be4,,2026-10-27,PeopleMatter,Next Round,Next steps for your application to Blueprint Manufacturing Co.,1a17ddb495ddddcc,2026-11-03,Complete the application process by providing more information at https://my.peoplematter.com/mja/blueprint/JobApp/Identification?alias=blueprint&JobOpenings=aa31bc4d-1e9b-417d-b7b8-b4f000047be4&jappId=0ee0c7cf-4ee7-4875-b989-b4f000f5b2cd,Survey,,2026-10-27,,,,,donotreply@peoplematter.com,Low,,
 Bluesight,Data Analyst,,,2026-11-03,Lever,Rejected,Thank you for your application to Bluesight!,1a1a22458569d2b8,2026-11-17,,,,2026-11-17,,,,,no-reply@hire.lever.co,Low,,
@@ -306,6 +312,7 @@ Brooks Automation,Systems Engineer - Atmospheric Systems,,,2026-11-22,Workday,Ap
 Brooksource,Data Analyst,4477911764,,2026-11-02,LinkedIn,Applied,"Praneetha, your application was sent to Brooksource",1a19cdf2a4e78d39,2026-11-02,,,,,,"Indianapolis, IN",,,jobs-noreply@linkedin.com,Low,,
 Brooksource,Data Engineer II,,,2026-11-26,LinkedIn,Applied,"Praneetha, your application was sent to Brooksource",1a219e0ea58f35c3,2026-11-26,,,,,,"Miami, FL",,,jobs-noreply@linkedin.com,Low,,
 BrothersTech,Data Scientist,4476458035,,2026-10-13,LinkedIn,Applied,"Praneetha, your application was sent to BrothersTech",1a1361725e7b6d3f,2026-10-13,,,,,,,,,jobs-noreply@linkedin.com,Low,,
+"Brown & Brown, Inc",Data Quality Analyst,,,2026-10-02,Workday,Applied,Update on Your Application - Data Quality Analyst,1a0fad1f60459e45,2026-10-02,,,,,,,,,bbinsurance@myworkday.com,Low,,
 Brunswick Group,Perception Intelligence Analyst,,,2026-12-01,Greenhouse,Rejected,Important information about your Brunswick Group application,1a233a9bb29675da,2026-12-01,,,,2026-12-01,,,,,no-reply@us.greenhouse-mail.io,Low,,
 ButcherBox,Data Scientist I,,,2026-10-28,Greenhouse,Rejected,Important information about your application to ButcherBox,1a183cadddf6c3d0,2026-10-28,,,,2026-10-28,,,,,no-reply@us.greenhouse-mail.io,Low,,
 C&L Aviation Group,Data Analyst,4494922510,,2026-11-25,LinkedIn,Applied,"Praneetha, your application was sent to C&L Aviation Group",1a2143ba993d514c,2026-11-25,,,,,,"Bangor, ME",,,jobs-noreply@linkedin.com,Low,,
@@ -326,6 +333,7 @@ Career Soft Solutions Inc,Data Scientist,4480673140,,2026-10-23,LinkedIn,Applied
 CareSource,Data Scientist I,R13840,,2026-10-22,Workday,Rejected,Thank you for your interest in CareSource,1a1646c489d468d3,2026-11-16,,,,2026-11-16,,,,,caresource@myworkday.com,Low,,
 Carthage College,Data Reporting Specialist,,,2026-11-19,ZipRecruiter,Applied,Thank you for applying with Carthage College,1a1f548c8f02d296,2026-11-19,,,,,,,,,hello@send.applicantemails.com,Low,Sender's domain (send.applicantemails.com) doesn't match Carthage College or a known hiring system,1a1f548c8f02d296
 Carthage College,Data Reporting Specialist,,,2026-11-24,Obra,Applied,Track your Data Reporting Specialist application at Carthage College with Obra.,1a20daa8320416a4,2026-11-24,,,,,,,,,hello@obrajobs.com,Low,Sender's domain (obrajobs.com) doesn't match Carthage College or a known hiring system,1a1f548c8f02d296
+Catapult Solutions Group,Data Scientist,4472327312,,2026-10-01,LinkedIn,Applied,"Praneetha, your application was sent to Catapult Solutions Group",1a0f52a97c4d41ba,2026-10-01,,,,,Hybrid,San Diego Metropolitan Area,Contract,,jobs-noreply@linkedin.com,Low,,
 CATCH Intelligence,Junior Data Scientist-LOCAL CANDIDATE ONLY,,,2026-10-20,Arcoro,Applied,Thank you for applying to CATCH Intelligence,1a159bab3433f0d6,2026-10-20,,,,,,,,,donotreply@arcoro.com,Low,Sender's domain (arcoro.com) doesn't match CATCH Intelligence or a known hiring system,
 CBTS,Senior Associate – Financial Applications Analyst,4487342478,,2026-11-17,LinkedIn,Applied,"Praneetha, your application was sent to CBTS",1a1eb59b7c961c73,2026-11-17,,,,,,"Columbus, Ohio Metropolitan Area",,,jobs-noreply@linkedin.com,Low,,
 CDK Global,Associate Database Engineer,,,2026-11-12,Workday,Applied,Thank You for Applying!,1a1d0ee38d2d05c6,2026-11-12,,,,,,,,,cdk@myworkday.com,Low,,
@@ -346,6 +354,7 @@ CHAMP,Data Analyst,,,2026-11-19,LinkedIn,Applied,"Praneetha, your application wa
 Charlie Health,,,,2026-11-05,Greenhouse,Applied,Thank you for applying to Charlie Health,1a1ac114c4e03875,2026-11-05,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
 CharterUP,Data Analyst,,,2026-10-29,Greenhouse,Rejected,Thank you for applying to CharterUP,1a1882b2f019fc4e,2026-11-01,,,,2026-10-31,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Chartmetric,Data Engineer,,,2026-10-29,Rippling,Applied,Thank you for applying to Chartmetric,1a188570a1c517d1,2026-10-29,,,,,,,,,no-reply@ats.rippling.com,Low,,
+CheckedUp,Data Analyst,,,2026-10-02,LinkedIn,Applied,"Praneetha, your application was sent to CheckedUp",1a0fe8c23b7f4607,2026-10-02,,,,,,New York City Metropolitan Area,,,jobs-noreply@linkedin.com,Low,,
 Checkout.com,Senior Data Scientist - Payment Success,,,2026-11-02,Ashby,Rejected,Thank you for your application to join Checkout.com,1a19cc511b397225,2026-11-03,,,,2026-11-03,,,,,no-reply@ashbyhq.com,Low,,
 Checkout.com,Data Analyst - Payment Success,,,2026-11-17,Ashby,Rejected,Thank you for your application to join Checkout.com,1a1eb74f7c94d8d3,2026-11-18,,,,2026-11-18,,,,,no-reply@ashbyhq.com,Low,,
 Children's Hospital of Philadelphia,Data Analyst,1027903,,2026-10-12,Workday,Rejected,Thank you for applying to CHOP!,1a1308ed8b3c5861,2026-10-16,,,,,,,,,chop@myworkday.com,Low,,
@@ -359,7 +368,8 @@ CIL,Strategy Consultant,,,2026-11-12,,Next Round,CIL Strategy Consultants - onli
 Cimpress,Data Analyst,30831087,,2026-10-21,,Applied,It is a Success. Your Application for Data Analyst has been Submitted!,1a15eef11126a601,2026-10-21,,,,,,,,,talentconnect@cimpress.com,Low,,
 Cint,"Analyst, Measurement Success, US",,,2026-11-06,SmartRecruiters,Rejected,Thank you for applying to Cint!,1a1b1868b80ce632,2026-11-10,,,,2026-11-08,,,,,notification@smartrecruiters.com,Low,,
 Cisco,,,,2026-11-17,Company Careers Page,Applied,Your Cisco Journey Begins Here – Next Steps for Your Application ,1a1eb61a2fa79c77,2026-11-17,,,,,,,,,hiring@jobalerts.cisco.com,Low,,
-City Electric Supply,DATA ANALYST,,,2026-10-19,Paycom,Rejected,Application Status Change for DATA ANALYST,1a154ae14ec8e6f7,2026-10-19,,,,,,,,,donotreply@msg.paycomonline.com,Low,Sender's domain (msg.paycomonline.com) doesn't match City Electric Supply or a known hiring system,
+City Electric Supply,DATA ANALYST,,,2026-10-01,Paycom,Applied,City Electric Supply Password setup,1a0f51c457e028a2,2026-10-01,,,,,,,,,donotreply@msg.paycomonline.com,Low,Sender's domain (msg.paycomonline.com) doesn't match City Electric Supply or a known hiring system,1a0f51c457e028a2
+City Electric Supply,DATA ANALYST,,,2026-10-19,Paycom,Next Round,Application Status Change for DATA ANALYST,1a154ae14ec8e6f7,2026-10-03,You have not fully completed your application. You may continue,Survey,,2026-10-03,,,,,donotreply@msg.paycomonline.com,Low,Sender's domain (msg.paycomonline.com) doesn't match City Electric Supply or a known hiring system; Sender's domain (paycomonline.com) doesn't match City Electric Supply or a known hiring system,1a0f51c457e028a2
 City of New York,Data Scientist,806898,,2026-10-20,SmartRecruiters,Applied,The City of New York. We have received your application. Thank you!,1a15a64d0d89953d,2026-10-20,,,,,,,,,notification@cityjobsupport.nyc.gov,Low,,1a15a64d0d89953d
 City of New York,Data Scientist,806898,,2026-10-20,SmartRecruiters,Applied,The City of New York. We have received your application. Thank you!,1a15b9a4501c6f3c,2026-10-20,,,,,,,,,notification@cityjobsupport.nyc.gov,Low,,1a15a64d0d89953d
 City of New York,Data and Civic Innovation Analyst,810408,,2026-11-21,SmartRecruiters,Applied,The City of New York. We have received your application. Thank you!,1a1ffefad862d573,2026-11-21,,,,,,,,,notification@cityjobsupport.nyc.gov,Low,,
@@ -421,6 +431,7 @@ Daice Labs,Data Analyst,,,2026-10-21,LinkedIn,Applied,"Praneetha, your applicati
 Dale Workforce,,26-00713,,2026-10-23,,Applied,Application Received for Job #26-00713,1a169670820f31ba,2026-10-23,,,,,,,,,humanresources@daleworkforce.com,Low,,
 Dale Workforce Solutions,Data Analyst/Data Engineer,,,2026-10-28,ZipRecruiter,Applied,"Your ""Data Analyst/Data Engineer"" application is complete",1a183be4420a83ee,2026-10-28,,,,,,,,,phil@ziprecruiter.com,Low,,
 Damco Group,,22-00236,,2026-11-17,,Applied,Application Received for Job #22-00236,1a1eb53853cac304,2026-11-17,,,,,,,,,humanresources@damcogroup.com,Low,,
+Danone,Product Analyst – Customer Solutions – Revenue Growth Management,,,2026-10-02,iCIMS,Applied,Thank you for applying for Product Analyst – Customer Solutions – Revenue Growth Management at Danone,1a0fee6dcbbc3015,2026-10-02,,,,,,,,,danone+autoreply@talent.icims.eu,Low,Sender's domain (talent.icims.eu) doesn't match Danone or a known hiring system,
 Danta Technologies,,#26-01783,,2026-10-21,,Applied,Application Received for Job #26-01783,1a15f4dda01b3575,2026-10-21,,,,,,,,,humanresources@dantatechnologies.net,Low,,
 Danta Technologies,,#26-01786,,2026-10-21,,Applied,Application Received for Job #26-01786,1a1604089667ce08,2026-10-21,,,,,,,,,humanresources@dantatechnologies.net,Low,,
 Danta Technologies,,#26-01862,,2026-10-30,,Applied,Application Received for Job #26-01862,1a18daf69cef6322,2026-10-30,,,,,,,,,humanresources@dantatechnologies.net,Low,,
@@ -476,6 +487,7 @@ Eclaro,,26-01662,,2026-10-29,,Applied,Application Received for Job #26-01662,1a1
 Econosoft,Senior Data Analyst,,,2026-10-15,Dice,Applied,Application for Senior Data Analyst at Econosoft sent,1a1415ca0c4f5134,2026-10-15,,,,,,,,,applyonline@dice.com,Low,,
 "Edmunds GovTech, Inc.",,,,2026-10-28,Paylocity,Applied,Thank you for applying!,1a183cadc1bd0fb6,2026-10-28,,,,,,,,,do-not-reply@mail.paylocity.com,Low,,
 EDO,,,,2026-12-02,Greenhouse,Applied,Thank you for applying to EDO,1a2381b90e36fc24,2026-12-02,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
+Electronic Arts,Data Analyst (Ads & Sponsorships),216218,,2026-10-02,Company Careers Page,Rejected,Thanks for applying to Data Analyst (Ads & Sponsorships) (Req ID 216218) at Electronic Arts!,1a0fd34fd4929d7a,2026-10-06,,,,2026-10-06,,,,,eacareers@ea.com,Low,Sender's domain (ea.com) doesn't match Electronic Arts or a known hiring system,
 Element Fleet Management,Sr. Finance Process Excellence & Automation Analyst,,,2026-11-23,Workday,Applied,Thank you for applying to Element Fleet Management!,1a209a776caac703,2026-11-23,,,,,,,,,elementfleet@myworkday.com,Low,,
 Element Solutions,Junior Data Engineer,,,2026-11-03,Lever,Applied,Element Solutions-Application Received for the Junior Data Engineer Position,1a1a2063e2feb67d,2026-11-03,,,,,,,,,no-reply@hire.lever.co,Low,,
 Element Solutions,BI Tableau Developer,,,2026-11-03,Lever,Applied,Element Solutions-Application Received for the BI Tableau Developer Position,1a1a2085b5b54b0a,2026-11-03,,,,,,,,,no-reply@hire.lever.co,Low,,
@@ -620,6 +632,7 @@ Handshake,Machine Learning Engineer,,,2026-10-30,Ashby,Applied,Thank you for app
 HappyRobot,Data Scientist,,,2026-10-29,Ashby,Rejected,Thank you for applying to HappyRobot!,1a18838129267a28,2026-10-30,,,,2026-10-30,,,,,no-reply@ashbyhq.com,Low,,
 Hark,Deployment Engineer,,,2026-11-24,Greenhouse,Rejected,Thank you for applying to Hark,1a20ec400b372aae,2026-11-25,,,,2026-11-25,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Harmattan AI,Quality Engineer,,,2026-11-21,Ashby,Rejected,Application at Harmattan AI,1a1ffdbe90154d45,2026-11-23,,,,2026-11-23,,,,,no-reply@ashbyhq.com,Low,,
+Harnham,Analytics Engineer,4471697556,,2026-10-02,LinkedIn,Rejected,"Praneetha, your application was sent to Harnham",1a0ff059559653aa,2026-10-05,,,,2026-10-05,,United States,,,jobs-noreply@linkedin.com,Low,,
 Hasbro,Account Analyst,,,2026-11-06,,Applied,Hasbro - Thank You for Applying,1a1b1876fb9c7166,2026-11-06,,,,,,,,,noreply-recruiting@hasbro.com,Low,,
 HCA Healthcare,,5064453,,2026-10-22,,Applied,WOTC Survey - Job Requisition#5064453,1a1644e37177cab3,2026-10-22,,,,,,,,,do_not_reply@hcahealthcare.com,Low,,
 Headwater Science,Data Scientist,,,2026-10-16,LinkedIn,Applied,"Praneetha, your application was sent to Headwater Science",1a1453371c6c4cf2,2026-10-16,,,,,,,,,jobs-noreply@linkedin.com,Low,,
@@ -647,6 +660,7 @@ HTD Resources,Data Analyst,,,2026-10-30,LinkedIn,Applied,"Praneetha, your applic
 HUD,"Research Engineer, Simulation",,,2026-11-30,Ashby,Applied,Thanks for applying to HUD!,1a22e61c17caa015,2026-11-30,,,,,,,,,no-reply@ashbyhq.com,Low,,
 Humble Robotics,"Autonomy Engineer, Data",,,2026-11-26,Lever,Applied,Thank you for your application to Humble Robotics,1a219e26aebd0706,2026-11-26,,,,,,,,,no-reply@hire.lever.co,Low,,
 Hydrite,Data Integration Engineer,,,2026-11-21,Greenhouse,Applied,Thank you for applying!,1a1ffd83f01ed6df,2026-11-21,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
+Hydrogen Group,Business Data Analyst - Utility Operations,,,2026-10-02,LinkedIn,Applied,"Praneetha, your application was sent to Hydrogen Group",1a0ff0e389d329c8,2026-10-02,,,,,,"Los Angeles County, CA",,,jobs-noreply@linkedin.com,Low,,
 Hyve Solutions,Business Intelligence Data Analyst,R49569,,2026-10-15,Workday,Applied,Application Received for R49569 Business Intelligence Data Analyst with Hyve Solutions,1a14022c89a3034e,2026-10-15,,,,,,,,,synnex@myworkday.com,Low,,
 iAdeptive Technologies,ML Engineer,4475897205,,2026-11-04,LinkedIn,Applied,"Praneetha, your application was sent to iAdeptive Technologies",1a1a71cfe5ab3150,2026-11-04,,,,,,"Columbia, MD",,,jobs-noreply@linkedin.com,Low,,
 IBM,Data Engineer,127183,,2026-10-12,Avature,Rejected,You have successfully submitted your IBM job application - 127183 - Data Engineer,1a130abe1d493334,2026-11-04,Complete IBM's recorded competency interview using the link: http://ibmglobal.avature.net/ltrk/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MTU0OTk4ODY4LCJoYXNoIjoiYjFlZTNiNDAzZjM0MjQwZDY2NTg1OGNlZTFmMzVjNTljNjFlYWY4MjU3MWM1NDgzZWU4YzRlNTZiN2Y5OGFhYSJ9.,,,2026-11-04,,,,,talent@ibm.com,Low,,
@@ -654,6 +668,7 @@ IBM,Associate Data Scientist 2027 - AI & Data Analytics,129127,"AI & Data Analyt
 IBM,Data Specialist-Operations Specialist,144428,,2026-11-16,Company Careers Page,Rejected,You have successfully submitted your IBM job application - 144428 - Data Specialist-Operations Specialist,1a1e667b33387170,2026-11-20,,,,2026-11-18,,,,,talent@ibm.com,Low,,
 Ibotta,"Data Scientist, Strategic Partner Analytics",,,2026-10-27,Ashby,Rejected,"Application Received for Data Scientist, Strategic Partner Analytics",1a17e167d781c6bd,2026-11-06,,,,2026-11-06,,,,,no-reply@ashbyhq.com,Low,,
 IBS Software,Data Annotator,4480172164,,2026-10-16,LinkedIn,Applied,"Praneetha, your application was sent to IBS Software",1a1454472bd06a37,2026-10-16,,,,,,,,,jobs-noreply@linkedin.com,Low,,
+ICF,Data Analyst,,,2026-10-07,Workday,Applied,Your Application with ICF,1a11417cb6cdfa81,2026-10-07,,,,,Remote,,,,icf@myworkday.com,Low,,
 iConsultera,Data Scientist,4478102514,,2026-10-13,LinkedIn,Applied,"Praneetha, your application was sent to iConsultera",1a136187ab91c8ab,2026-10-13,,,,,,,,,jobs-noreply@linkedin.com,Low,,
 IDR,Resource Modeling Analyst,,,2026-11-19,,Rejected,Request for Screening | Resource Modeling Analyst | idr,1a1f54e2218fbb05,2026-11-20,Complete a two-step virtual screening process starting with pre-set basic questions followed by a phone call or text chat via the 'Start Chat' button.,Survey,,2026-11-19,,,,,idrrecruiting@idr-inc.com,Low,,
 "IDR, Inc.",Business Intelligence Program Manager (Microstrategy),,,2026-11-27,LinkedIn,Applied,"Praneetha, your application was sent to IDR, Inc.",1a21de822c73ad4b,2026-11-27,,,,,,"McLean, VA",,,jobs-noreply@linkedin.com,Low,,
@@ -742,6 +757,7 @@ Kelly,Technical Data Analyst – Oracle SQL & Python,4487293218,,2026-11-04,Link
 KellyMitchell Group,Data Analyst,4491738082,,2026-11-17,LinkedIn,Applied,"Praneetha, your application was sent to KellyMitchell Group",1a1eb032d971a2e0,2026-11-17,,,,,,"McLean, VA",,,jobs-noreply@linkedin.com,Low,,
 Kenco,,,,2026-11-26,Workday,Applied,Thank You For Applying!,1a219f4e5f889708,2026-11-26,,,,,,,,,kencogroup@myworkday.com,Low,,
 Kenway Consulting,"Data, Analytics & Cloud Engineering Consultant",,,2026-11-12,Pinpoint,Rejected,Application Received,1a1d05501848ab9f,2026-11-12,,,,2026-11-12,,,,,d51443f8-200e-4f10-822e-5bb50e2eb25d@pinpoint.email,Low,Sender's domain (pinpoint.email) doesn't match Kenway Consulting or a known hiring system,
+Keysight Technologies Inc,"Data Scientist, Intern",2026-54570,,2026-10-02,iCIMS,Applied,Thank you for applying at Keysight Technologies Inc,1a0fe34c55abfcc6,2026-10-02,,,,,,,Internship,,keysight+autoreply@talent.icims.com,Low,,
 Kforce Inc,Data Analyst,4479570012,,2026-10-15,LinkedIn,Applied,"Praneetha, your application was sent to Kforce Inc",1a1400ee7e73b81a,2026-10-15,,,,,,,,,jobs-noreply@linkedin.com,Low,,
 KGS Technology Group Inc,Data Analyst,,,2026-10-23,SmartRecruiters,Applied,Thank you for applying to KGS Technology Group Inc,1a1696ab46b5f2ff,2026-10-23,,,,,,,,,notification@smartrecruiters.com,Low,,
 Kiewit,Data Engineer,4486505846,,2026-11-27,LinkedIn,Applied,"Praneetha, your application was sent to Kiewit",1a21e0900f1a1e0d,2026-11-27,,,,,,"Lenexa, KS",,,jobs-noreply@linkedin.com,Low,,
@@ -752,6 +768,7 @@ Kobie,Decision Science Analyst,4478469140,,2026-10-15,LinkedIn,Applied,"Praneeth
 Koddi,Associate Technical Program Analyst,,,2026-11-24,,Rejected,Thank you for applying to Koddi for the Associate Technical Program Analyst!,1a20ec42f3c6e777,2026-12-02,,,,2026-12-02,,,,,no-reply@koddi.com,Low,,1a20ec42f3c6e777
 Koddi,Associate Program Analyst,,,2026-11-24,,Applied,Thank you for applying to Koddi for the Associate Program Analyst!,1a20ec4479a67bf9,2026-11-24,,,,,,,Internship,,no-reply@koddi.com,Low,,1a20ec42f3c6e777
 Koddi,Associate Digital Marketing Analyst,,,2026-11-30,,Rejected,Thank you for applying to Koddi for the Associate Digital Marketing Analyst!,1a22e5ceeca0278b,2026-12-02,,,,2026-12-02,,,Internship,,no-reply@koddi.com,Low,,
+KPG99 INC,Data Scientist,4473790410,,2026-10-01,LinkedIn,Rejected,"Praneetha, your application was sent to KPG99 INC",1a0f529a6d136d92,2026-10-02,,,,2026-10-02,,"Mountain View, CA",,,jobs-noreply@linkedin.com,Low,,
 Kpler,,,,2026-11-27,Lever,Applied,Thank you for your application to Kpler,1a21e4cd10e7e70f,2026-11-27,,,,,,,,,no-reply@hire.lever.co,Low,,
 Kreate,Junior Data Engineer,,,2026-11-05,Rippling,Rejected,Kreate Application Update,1a1ac20847df0eb6,2026-11-05,,,,2026-11-05,,,,,no-reply@ats.rippling.com,Low,,
 Labcorp,RCM Data Analyst I - Hybrid,2638586,,2026-11-18,Workday,Applied,Thank you for your interest in the RCM Data Analyst I - Hybrid position with Labcorp,1a1efa5664f63464,2026-11-18,,,,,Hybrid,,,,labcorp@myworkday.com,Low,,
@@ -798,9 +815,10 @@ Marsh McLennan Agency,Insurance Marketing Analyst,R_371219,,2026-11-06,Workday,R
 Mastech,Analyst,,,2026-10-14,LinkedIn,Applied,"Praneetha, your application was sent to Mastech",1a13b42cdcdc34cd,2026-10-14,,,,,,,,,jobs-noreply@linkedin.com,Low,,
 Mastech,Data Analyst,,,2026-10-23,LinkedIn,Applied,"Praneetha, your application was sent to Mastech",1a1697af79239e24,2026-10-23,,,,,,,,,jobs-noreply@linkedin.com,Low,,
 Mastercard,Data Engineer II,,,2026-11-26,Workday,Applied,Thank you for your application!,1a219d52a0d7b6d8,2026-11-26,,,,,,,,,mastercard@myworkday.com,Low,,
-Match Group,"Data Scientist, Marketing Analytics",,,2026-11-13,LinkedIn,Applied,"Praneetha, your application was sent to Match Group",1a1d6d4bc9db3a58,2026-11-13,,,,,,"New York, NY",,,jobs-noreply@linkedin.com,Low,,1a1d6d4bc9db3a58
+Match Group,"Data Scientist, Marketing Analytics",,,2026-10-02,LinkedIn,Applied,"Praneetha, your application was sent to Match Group",1a0ff0b5a8ab53cb,2026-10-02,,,,,,"Los Angeles, CA",,,jobs-noreply@linkedin.com,Low,,1a0ff0b5a8ab53cb
+Match Group,"Data Scientist, Marketing Analytics",,,2026-11-13,LinkedIn,Applied,"Praneetha, your application was sent to Match Group",1a1d6d4bc9db3a58,2026-11-13,,,,,,"New York, NY",,,jobs-noreply@linkedin.com,Low,,1a0ff0b5a8ab53cb
 Match Group,,,,2026-11-20,Lever,Applied,Thank you for your application to Match Group,1a1faae65ff6edd9,2026-11-20,,,,,,,,,no-reply@hire.lever.co,Low,,
-Match Group,"Data Scientist, Marketing Analytics",,,2026-11-20,Lever,Applied,"Thanks for applying to Data Scientist, Marketing Analytics",1a1faae6d2828433,2026-11-20,,,,,,,,,no-reply@hire.lever.co,Low,,1a1d6d4bc9db3a58
+Match Group,"Data Scientist, Marketing Analytics",,,2026-11-20,Lever,Applied,"Thanks for applying to Data Scientist, Marketing Analytics",1a1faae6d2828433,2026-11-20,,,,,,,,,no-reply@hire.lever.co,Low,,1a0ff0b5a8ab53cb
 Matricstek Inc.,Entry Level Data Analyst,,,2026-11-02,LinkedIn,Applied,"Praneetha, your application was sent to Matricstek Inc.",1a19cd066f2ba053,2026-11-02,,,,,,"Florida, United States",,,jobs-noreply@linkedin.com,Low,,1a19cd066f2ba053
 Matricstek Inc.,Entry Level Data Analyst,4490915985,,2026-11-16,LinkedIn,Applied,"Praneetha, your application was sent to Matricstek Inc.",1a1e6615e98a0571,2026-11-16,,,,,,"San Francisco, CA",,,jobs-noreply@linkedin.com,Low,,1a19cd066f2ba053
 Matricstek Inc.,Entry Level Data Analyst,4493781861,,2026-11-23,LinkedIn,Applied,"Praneetha, your application was sent to Matricstek Inc.",1a20ab0e0746e9b7,2026-11-23,,,,,,"Atlanta, GA",,,jobs-noreply@linkedin.com,Low,,
@@ -943,10 +961,12 @@ PEAK6,,,,2026-10-22,Workday,Applied,Thank You For Applying!,1a1646e3a9dba3f4,202
 Peerspace,Senior Data Scientist,,,2026-10-27,Lever,Rejected,Thank you for your application to Peerspace,1a17e17b87a7404e,2026-10-30,,,,2026-10-30,,,,,no-reply@hire.lever.co,Low,,
 Penta Group,Insights & Monitoring Analyst,,,2026-11-06,Lever,Rejected,Thank you for your application to Penta Group!,1a1b1773c841c1a0,2026-11-20,,,,2026-11-20,,,,,no-reply@hire.lever.co,Low,,
 Pentangle Tech Services | P5 Group,Data Analyst – AI/ML,4479084191,,2026-10-14,LinkedIn,Applied,"Praneetha, your application was sent to Pentangle Tech Services | P5 Group",1a13b366b2a5f278,2026-10-14,,,,,,,,,jobs-noreply@linkedin.com,Low,,
+PerfectServe,Data Engineer - US Remote,,,2026-10-02,,Rejected,Following up on your application to PerfectServe,1a0fcdca3f80789f,2026-10-02,,,,2026-10-02,Remote,,,,no-reply@perfectserve.com,Low,You have no application on record with PerfectServe,
 Perfict,Junior Business Analyst,,,2026-11-03,LinkedIn,Applied,"Praneetha, your application was sent to Perfict",1a1a1faf05180b4a,2026-11-03,,,,,,"California, United States",,,jobs-noreply@linkedin.com,Low,,
 Periodic Labs,Controls Engineer,,,2026-11-30,Ashby,Applied,Thanks for applying to Periodic Labs!,1a22e60c119ce70f,2026-11-30,,,,,,,,,no-reply@ashbyhq.com,Low,,
 Pfizer,,,,2026-11-16,Workday,Applied,Thanks for Applying to Pfizer,1a1e63154aac0d84,2026-11-16,,,,,,,,,pfizer@myworkday.com,Low,,
 Pfizer,Master Data Launch Analyst,4967908,,2026-11-18,Workday,Applied,Pfizer Recruitment Update,1a1eddd01bcefa3a,2026-11-18,,,,,,,,,pfizer@myworkday.com,Low,,
+PG&E,Data Platform Engineer,174343,,2026-10-02,Workday,Applied,Thank you for applying,1a0fd4b9fa6f8447,2026-10-02,,,,,,,,,systemmessage@successfactors.com,Low,,
 Phyton Talent Advisors,Entry Level Analyst - Seeking Recent Accounting Graduates!,,,2026-11-06,LinkedIn,Applied,"Praneetha, your application was sent to Phyton Talent Advisors",1a1b1883dcbc3d2b,2026-11-06,,,,,,"Boston, MA",,,jobs-noreply@linkedin.com,Low,,
 Pinnacle Group,Data Analyst - Sr,,,2026-10-13,Dice,Applied,Application for Data Analyst - Sr at Pinnacle Group sent,1a13691e357131df,2026-10-13,,,,,,,,,applyonline@dice.com,Low,,1a13691e357131df
 Pinnacle Group,Data Analyst - Sr,,,2026-10-16,Dice,Applied,Application for Data Analyst - Sr at Pinnacle Group sent,1a14537d994760fd,2026-10-16,,,,,,,,,applyonline@dice.com,Low,,1a13691e357131df
@@ -967,6 +987,7 @@ Primerica,,,,2026-11-19,Workday,Rejected,Update - Your Application with Primeric
 Prior Labs,Developer Relations Engineer,,,2026-11-25,Ashby,Rejected,Thanks for applying to Prior Labs!,1a213beb76f3027d,2026-11-30,,,,2026-11-30,,,,,no-reply@ashbyhq.com,Low,,
 Prominds Business Consulting Inc,Technical Data Analyst,,,2026-10-13,Dice,Applied,Application for Technical Data Analyst at Prominds Business Consulting Inc sent,1a13696b1020dcae,2026-10-13,,,,,,,,,applyonline@dice.com,Low,,
 Prominence Advisors,Data Engineer,5160745,,2026-11-04,Workable,Next Round,Thanks for applying to Prominence Advisors,1a1a71c411e8a4b2,2026-11-04,Fill in EEO form: https://prominence-advisors.workable.com/candidates/6TJqq-lUiuno5jWWOUK53fYKXl0Hg7TcFfg5l0-CtOY/eeoc_profile/new?lng=en,Survey,,2026-11-04,,,,,noreply@candidates.workablemail.com,Low,,
+Prompt.io,,,,2026-10-03,Greenhouse,Rejected,Important information about your application to Prompt.io,1a101deeb327e956,2026-10-03,,,,2026-10-03,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Proofpoint,,,,2026-11-26,Workday,Applied,Proofpoint - We have received your application.,1a219fd9a4442703,2026-11-26,,,,,,,,,donotreply@proofpoint.com,Low,,
 Prosper,"Data Scientist, Credit Risk Analytics",,,2026-10-30,Lever,Applied,Thank you for applying to Prosper!,1a18efdc3d9edd13,2026-10-30,,,,,,,,,no-reply@hire.lever.co,Low,,
 Proximate Technologies Inc.,Data science/Data engineer,,,2026-10-29,SmartRecruiters,Applied,We have received your application,1a188499270a0cf7,2026-10-29,,,,,,,,,notification@smartrecruiters.com,Low,,
@@ -995,7 +1016,8 @@ Quorum,RevOps Analyst,,,2026-12-02,Ashby,Applied,Quorum: Thank You for Your Inte
 Qventus,Senior Data Scientist,,,2026-10-27,Greenhouse,Rejected,Thank you for applying to Qventus,1a17e0aaf2b5102e,2026-11-17,,,,2026-11-17,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Radiant Digital,Data Entry Analyst- Junior,,,2026-11-05,LinkedIn,Rejected,"Praneetha, your application was sent to Radiant Digital",1a1ac07f7bd59a55,2026-11-09,,,,2026-11-09,,"Providence, RI",,,jobs-noreply@linkedin.com,Low,,
 Radiant Digital,Data and Applications Assistance,4486391570,,2026-11-05,LinkedIn,Applied,"Praneetha, your application was sent to Radiant Digital",1a1ac0dd34fb790e,2026-11-05,,,,,,"Providence, RI",,,jobs-noreply@linkedin.com,Low,,
-Railinc,Technical Business Analyst,,,2026-10-29,UKG,Rejected,Reg: Railinc job opportunity  -  Technical Business Analyst,1a1892cc4bc4fa0f,2026-10-29,,,,2026-10-29,,,,,no-reply@notifications.ukg.net,Low,Sender's domain (notifications.ukg.net) doesn't match Railinc or a known hiring system,
+Railinc,Technical Business Analyst,,,2026-10-02,,Applied,Technical Business Analyst - Application Received,1a0fe2cf48f41a5f,2026-10-02,,,,,,,,,no-reply@notifications.ukg.net,Low,Sender's domain (notifications.ukg.net) doesn't match Railinc or a known hiring system,1a0fe2cf48f41a5f
+Railinc,Technical Business Analyst,,,2026-10-29,UKG,Rejected,Reg: Railinc job opportunity  -  Technical Business Analyst,1a1892cc4bc4fa0f,2026-10-29,,,,2026-10-29,,,,,no-reply@notifications.ukg.net,Low,Sender's domain (notifications.ukg.net) doesn't match Railinc or a known hiring system,1a0fe2cf48f41a5f
 Ramp,"Research Engineer, Agentic Systems",,,2026-11-21,Ashby,Applied,Thank you for applying to Ramp!,1a1ffe530751a7e2,2026-11-21,,,,,,,,,no-reply@ashbyhq.com,Low,,
 Ramp,"Data Scientist, Finance",,,2026-11-26,Ashby,Applied,Thank you for applying to Ramp!,1a219eb71ffbbee4,2026-11-26,,,,,,,,,no-reply@ashbyhq.com,Low,,
 Randstad,,,,2026-10-21,,Applied,Welcome to Randstad!,1a16098b437afa69,2026-10-21,,,,,,,,,no-reply@randstadusa.com,Low,,
@@ -1021,9 +1043,12 @@ Reducto AI,Product Engineer,,,2026-11-21,Ashby,Rejected,Product Engineer applica
 Refocus LLC,Data Engineer,,,2026-10-13,LinkedIn,Applied,"Praneetha, your application was sent to Refocus LLC",1a1361b279491604,2026-10-13,,,,,,,,,jobs-noreply@linkedin.com,Low,,
 Regal Rexnord,Data Analyst II,,,2026-11-13,,Applied,Thank You for Your Application!,1a1d6c9c7fa856cb,2026-11-13,,,,,,,,,talenthub@regalrexnord.com,Low,,
 Regeneron,QC Data Analyst,,,2026-10-17,Workday,Rejected,Regeneron Careers: Job Application Update,1a14827817b5f4af,2026-10-17,,,,,,,,,workday@regeneron.com,Low,,
+Renaissance,Data Analyst I,,,2026-10-01,Greenhouse,Rejected,Thank you for applying to Renaissance,1a0f51bb9e61c704,2026-10-06,,,,2026-10-06,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Renewable Careers,Renewable Energy Analyst (Entry-Level),4487501404,,2026-11-05,LinkedIn,Applied,"Praneetha, your application was sent to Renewable Careers",1a1ac34d732abc7b,2026-11-05,,,,,,"Pittsburgh, PA",,,jobs-noreply@linkedin.com,Low,,
 Rent the Runway,Data Analytics Engineer,,,2026-11-25,,Applied,Thank you for applying to Rent the Runway,1a213ade41c5b637,2026-11-25,,,,,,,,,noreply@renttherunway.com,Low,,
 Reserv,Senior Data Scientist,,,2026-10-28,Rippling,Rejected,Thank you for applying to Reserv,1a183a6e37fd8240,2026-11-04,,,,2026-11-04,,,,,no-reply@ats.rippling.com,Low,,
+ResMed,,,,2026-10-01,Workday,Applied,Thank you for applying,1a0f4d68312323f6,2026-10-01,,,,,,,,,resmed@myworkday.com,Low,,
+ResMed,"Data Analyst, Supply Chain Performance & Insights",,,2026-10-03,Workday,Applied,"ResMed application update for Data Analyst, Supply Chain Performance & Insights",1a100c617e5b16f2,2026-10-03,,,,,,,,,resmed@myworkday.com,Low,,
 Resultant,Junior Data Engineer - Databricks,,,2026-12-01,SmartRecruiters,Applied,Thank you for applying to Resultant!,1a233bb2044662e2,2026-12-01,,,,,,,,,notification@resultant.com,Low,,
 Resurgent Capital Services,Data Scientist II,,,2026-10-30,LinkedIn,Rejected,"Praneetha, your application was sent to Resurgent Capital Services",1a18efa855b96d7d,2026-11-02,,,,2026-11-02,,"Greenville, SC",,,jobs-noreply@linkedin.com,Low,,
 Revere Health,Data Analyst II,,,2026-12-02,BambooHR,Applied,Thank you for applying at Revere Health,1a2385db79b4bf82,2026-12-02,,,,,,,,,notifications@app.bamboohr.com,Low,,
@@ -1115,6 +1140,7 @@ Spiralyze,Junior Analytics Specialist,,,2026-10-22,Pinpoint,Next Round,Junior An
 Splash Financial,Operations Data Analyst,,,2026-10-16,ZipRecruiter,Applied,"Your ""Operations Data Analyst"" application is complete",1a1454013221a7db,2026-10-16,,,,,,,,,phil@ziprecruiter.com,Low,,
 Splash Financial,,,,2026-10-16,Greenhouse,Applied,Thank you for applying to Splash Financial!,1a145409d4ae8d0e,2026-10-16,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Sprezzatura Management Consulting,,,,2026-12-01,ADP,Applied,"Thank you for your application, PRANEETHA",1a2339fe8c6b6351,2026-12-01,,,,,,,,,sprezzaturamanagementconsulting.hr@adp.com,Low,,
+Spring Health,"Data Analyst II, Customer Reporting",,,2026-10-02,Ashby,Rejected,Thank You for Applying to Spring Health,1a0fda73f7d9cbcb,2026-10-09,,,,2026-10-09,,,,,no-reply@ashbyhq.com,Low,,
 StackAdapt,Machine Learning Engineer,,,2026-10-28,Greenhouse,Rejected,Thank you for your interest in StackAdapt!,1a183cb04adc6ac7,2026-10-30,,,,2026-10-30,,,,,no-reply@stackadapt.com,Low,,
 Stanford Health Care,Data Scientist - AI/ML,,,2026-10-28,Workday,Applied,Thank you for applying!,1a183b871702a29a,2026-10-28,,,,,,,,,stanfordhealthcare@myworkday.com,Low,,1a183b871702a29a
 Stanford Health Care,Data Scientist - AI/ML,R2661402,,2026-11-18,Workday,Applied,Thank you for you interest,1a1edc4d4040027f,2026-11-18,,,,,,,,,stanfordhealthcare@myworkday.com,Low,,1a183b871702a29a
@@ -1126,7 +1152,8 @@ State Street,"Senior Associate, Data Analyst/Data Engineer",,,2026-10-19,Workday
 Steck Systems,Data Analyst,,,2026-10-16,Dice,Applied,Application for Data Analyst at Steck Systems sent,1a1453c8bc639062,2026-10-16,,,,,,,,,applyonline@dice.com,Low,,
 Stedi,,,,2026-11-25,Ashby,Applied,Thank you for your application to Stedi,1a213b6b5698e433,2026-11-25,,,,,,,,,no-reply@ashbyhq.com,Low,,
 Stedi,,,,2026-11-30,Ashby,Applied,Thank you for your application to Stedi,1a22e611674ba316,2026-11-30,,,,,,,,,no-reply@ashbyhq.com,Low,,
-SteerBridge,Data Analyst,,,2026-11-03,Lever,Applied,Thank you for your application to SteerBridge,1a1a2254dcb80175,2026-11-03,,,,,,,,,no-reply@hire.lever.co,Low,,
+SteerBridge,Data Analyst,,,2026-10-02,LinkedIn,Applied,"Praneetha, your application was sent to SteerBridge",1a0fed05700a99be,2026-10-02,,,,,,"Beaufort, SC",,,jobs-noreply@linkedin.com,Low,,1a0fed05700a99be
+SteerBridge,Data Analyst,,,2026-11-03,Lever,Applied,Thank you for your application to SteerBridge,1a1a2254dcb80175,2026-11-03,,,,,,,,,no-reply@hire.lever.co,Low,,1a0fed05700a99be
 SteerBridge,Data Engineer,,,2026-11-03,Lever,Applied,Thank you for your application to SteerBridge,1a1a226231154646,2026-11-03,,,,,,,,,no-reply@hire.lever.co,Low,,
 Stepstone,,,,2026-11-13,Greenhouse,Applied,Thank you for your application to Stepstone,1a1d6125d10e3bd2,2026-11-13,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
 StepStone Group,"Junior Analyst - AI Solutions, Learning & Development",,,2026-11-12,Greenhouse,Applied,Thank you for applying to StepStone Group,1a1d05dd22982d34,2026-11-12,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
@@ -1175,6 +1202,7 @@ Tekfortune,,26-03083,,2026-10-23,,Applied,Application Received for Job #26-03083
 Tempus,"Sr. Data Scientist, Outcomes Research",,,2026-10-27,Workday,Applied,Thank you for applying to Tempus!,1a17e19ab8753119,2026-10-27,,,,,,,,,tempus@myworkday.com,Low,,
 Temu,Data Engineer,,,2026-12-01,LinkedIn,Applied,"Praneetha, your application was sent to Temu",1a23353f912ae47d,2026-12-01,,,,,,United States,,,jobs-noreply@linkedin.com,Low,,
 Tenaska,Digital Infrastructure Analyst,,,2026-10-16,,Applied,Thank you for applying to Tenaska!,1a146ec0c427521e,2026-10-16,,,,,,,,,no-reply@tenaska.com,Low,,
+Tesla,"Data Collection Operator, Optimus",253975,,2026-10-07,Company Careers Page,Rejected,Thank you – we’ve received your Tesla application,1a1151798ae102ce,2026-10-09,,,,2026-10-09,,,,,noreply@tesla.com,Low,,
 "Tetra Tech, Inc.",Energy Analyst,,,2026-10-27,,Applied,"Job Application | Energy Analyst | Tetra Tech, Inc.",1a17ddea1dec924b,2026-10-27,,,,,,,,,tetratech@hr.tetratech.com,Low,,
 Texas State University,Systems Administrator III,,,2026-11-02,,Applied,Texas State University Application Received,1a19e2690df2b93a,2026-11-02,,,,,,,,,noreply@jobinfo.hr.txstate.edu,Low,,
 TexcelVision Inc.,Senior Data Analyst (only Local),,,2026-10-16,Dice,Applied,Application for Senior Data Analyst (only Local) at TexcelVision Inc. sent,1a14536c47657cbb,2026-10-16,,,,,,,,,applyonline@dice.com,Low,,
@@ -1240,6 +1268,7 @@ Uline,,,,2026-10-21,Workday,Applied,Thank you for applying at Uline!,1a15ee36392
 Uline,,,,2026-10-21,Workday,Applied,Thank you for applying at Uline!,1a15ee3640c12390,2026-10-21,,,,,,,,,workday@uline.com,Low,,
 Uline,,,,2026-10-23,,Applied,Thank you for your interest,1a1696c64f282b2a,2026-10-23,,,,,,,,,recruiting@uline.com,Low,,
 Uline,,,,2026-10-23,,Applied,Thank you for your interest,1a1696c6441ce502,2026-10-23,,,,,,,,,recruiting@uline.com,Low,,
+Underdog Sports,"Analytics Engineer II, Regulatory Reporting",,,2026-10-01,,Rejected,Thanks for your interest in Underdog Sports!,1a0f903d587f59b4,2026-10-01,,,,2026-10-01,,,,,no-reply@talent.underdogfantasy.com,Low,You have no application on record with Underdog Sports,
 Unite America,Data Analyst,6072391,,2026-11-16,Workable,Applied,Thanks for applying to Unite America,1a1e5f8281e2ed0e,2026-11-16,,,,,,,,,noreply@candidates.workablemail.com,Low,,
 Unite Us,Solutions Delivery Analyst I,,,2026-11-16,Greenhouse,Applied,Thank you for applying to Unite Us,1a1e650ade5ddf46,2026-11-16,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,1a1e650ade5ddf46
 Unite Us,Solutions Delivery Analyst I,,,2026-12-02,Greenhouse,Applied,Thank you for applying to Unite Us,1a2382158575ac61,2026-12-02,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,1a1e650ade5ddf46
@@ -1285,9 +1314,10 @@ Vitalant,Clinical Systems Analyst,,,2026-12-01,Workday,Applied,Update on your Ap
 VTechys LLC,Data Analyst,,,2026-10-13,Dice,Applied,Application for Data Analyst at VTechys LLC sent,1a13695161bca53f,2026-10-13,,,,,,,,,applyonline@dice.com,Low,,
 Vusion,Data Product Analyst,,,2026-11-25,SmartRecruiters,Applied,"Praneetha, thank you for applying to Vusion",1a213ca737bd7e59,2026-11-25,,,,,,,,,notification@recruiting.ses-imagotag.com,Low,Sender's domain (recruiting.ses-imagotag.com) doesn't match Vusion or a known hiring system,
 W&M,,,,2026-10-15,Workday,Applied,Thank You for Applying!,1a14005353ac3b1c,2026-10-15,,,,,,,,,notifications@workday.wm.edu,Low,,
+Walmart,,,,2026-10-04,,Applied,Thank you for Applying!,1a105ad649847977,2026-10-04,,,,,,,,,noreply@walmart.com,Low,,
 Walmart,,,,2026-10-21,,Applied,Thank you for your interest,1a15cfdff21a54ac,2026-10-21,,,,,,,,,noreply@walmart.com,Low,,
 Walmart,,,,2026-11-27,,Applied,Thank you for Applying!,1a21e85df80b1443,2026-11-27,,,,,,,,,noreply@walmart.com,Low,,
-Walmart,,,,2026-12-02,,Applied,Thank you for your interest,1a2359c42158a67b,2026-12-02,,,,,,,,,noreply@walmart.com,Low,,
+Walmart,,,,2026-12-02,Company Careers Page,Next Round,Thank you for your interest,1a2359c42158a67b,2026-10-04,Complete your application so we can get to know you better.,Survey,,2026-10-03,,,,,noreply@walmart.com,Low,,
 Wandata Tech,Data Analyst,,,2026-10-20,LinkedIn,Applied,"Praneetha, your application was sent to Wandata Tech",1a15a6d052835b64,2026-10-20,,,,,,,,,jobs-noreply@linkedin.com,Low,,
 Warner Music Group,Data Scientist,R-028038,,2026-10-21,Workday,Applied,Warner Music Group - Thanks for Applying - R-028038 Data Scientist,1a15f4cba79471e5,2026-10-21,,,,,,,,,wmg@myworkday.com,Low,,
 Wave,,,,2026-10-27,Greenhouse,Applied,Thank you for applying to Wave,1a17e0c7228f7ed0,2026-10-27,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
