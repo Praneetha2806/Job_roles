@@ -201,6 +201,11 @@
   - Applied: 2026-11-12 via LinkedIn — Status: Rejected (updated 2026-11-15)
   - Job: On-site, Detroit, MI
 
+## AgriCapture (1)
+- **Data Analyst** — Job ID: 4497544616
+  - Applied: 2026-12-04 via LinkedIn — Status: Applied
+  - Job: Nashville Metropolitan Area
+
 ## AHEAD (2)
 - **Unknown role**
   - Applied: 2026-10-20 via Lever — Status: Applied
@@ -333,9 +338,11 @@
 - **Unknown role**
   - Applied: 2026-11-24 via UltiPro — Status: Applied
 
-## Anduril (1)
+## Anduril (2)
 - **Software Engineer, AI**
   - Applied: 2026-12-03 — Status: Applied
+- **System Diagnostic Engineer**
+  - Applied: 2026-12-04 — Status: Applied
 
 ## Anteriad (1)
 - **Marketing Data Insights Lead**
@@ -420,6 +427,10 @@
 - **Data Analyst**
   - Applied: 2026-11-25 via Jobvite — Status: Rejected (updated 2026-11-30)
   - Job: Full-time, Arrow Senior Living-Home Office
+
+## Artefact (1)
+- **AI Applied Engineer**
+  - Applied: 2026-12-04 via LinkedIn — Status: Applied
 
 ## Artefact North America (1)
 - **Jr, AI and Data Consulting**
@@ -995,6 +1006,12 @@
 - **Data Engineer-Integration Specialist**
   - Applied: 2026-11-27 via SmartRecruiters — Status: Applied
 
+## Clara (1)
+- **Website Engineer (AI-Native)**
+  - Applied: 2026-12-04 via Company Careers Page — Status: Rejected (updated 2026-12-04)
+  - Job: Hybrid
+  - Skills: Random Forest, Gemini API, edge platforms, technical SEO
+
 ## CLEAR (1)
 - **Unknown role**
   - Applied: 2026-11-03 via Greenhouse — Status: Applied
@@ -1051,6 +1068,10 @@
 ## Compass Health Center (1)
 - **Unknown role**
   - Applied: 2026-11-25 via Greenhouse — Status: Applied
+
+## ComResource (1)
+- **JD Edwards Business Application Analyst**
+  - Applied: 2026-12-04 via ZipRecruiter — Status: Applied
 
 ## Comscore (1)
 - **Associate Analyst - Comscore Brand Health**
@@ -1248,9 +1269,11 @@
   - Applied: 2026-10-27 via Workable — Status: Next Round (updated 2026-11-03)
   - Next step: Fill in EEO form: https://datavisor-jobs.workable.com/candidates/yFFXy6m94loITPzxjJp0fN8w4huo0YkYmsOfM_Ft2J0/eeoc_profile/new?lng=en
 
-## DatologyAI (1)
+## DatologyAI (2)
 - **Software Engineer, Data Infrastructure**
   - Applied: 2026-12-03 via Ashby — Status: Applied
+- **Software Engineer, Machine Learning**
+  - Applied: 2026-12-04 via Ashby — Status: Applied
 
 ## David AI (2)
 - **Forward Deployed Engineer, Production**
@@ -1550,8 +1573,8 @@
   - Applied: 2026-11-21 via Ashby — Status: Applied
 
 ## Enova (1)
-- **Unknown role**
-  - Applied: 2026-12-02 — Status: Applied
+- **Business Compliance Sr. Analyst**
+  - Applied: 2026-12-02 — Status: Rejected (updated 2026-12-04)
 
 ## Entech Staffing Solutions (1)
 - **Junior Data Analyst - Hybrid**
@@ -1566,6 +1589,10 @@
   - Applied: 2026-10-14 via Workable — Status: Rejected (updated 2026-10-22)
 - **Technical Analyst** — Job ID: 6094604
   - Applied: 2026-10-14 via Workable — Status: Applied
+
+## EPIC Brokers (1)
+- **Actuarial Data Scientist – Insurance Analytics**
+  - Applied: 2026-12-04 — Status: Applied
 
 ## EPITEC (1)
 - **Data and Applications Assistant - Junior** — Job ID: 4479529552
@@ -1726,6 +1753,10 @@
 - **Data Analyst**
   - Applied: 2026-10-16 via ZipRecruiter — Status: Applied
 
+## FERMÀT (1)
+- **Forward Deployed Engineer**
+  - Applied: 2026-12-04 via Greenhouse — Status: Applied
+
 ## Figure (2)
 - **Unknown role**
   - Applied: 2026-11-21 via Greenhouse — Status: Applied
@@ -1740,6 +1771,10 @@
 ## FitMatch (1)
 - **Data Scientist**
   - Applied: 2026-10-26 via Teamtailor — Status: Rejected (updated 2026-10-27)
+
+## Flagship Pioneering, Inc. (1)
+- **Unknown role**
+  - Applied: 2026-12-04 via Greenhouse — Status: Applied
 
 ## FLATTER INC (1)
 - **Unknown role**
@@ -1756,6 +1791,10 @@
   - Applied: 2026-10-20 via Workday — Status: Applied
 - **Pricing Analyst ( 100 Store Support Center - GA )**
   - Applied: 2026-10-20 via Workday — Status: Applied
+
+## FloQast (1)
+- **Software Engineer, Core AI/ML**
+  - Applied: 2026-12-04 via Lever — Status: Applied
 
 ## Fluidstack (1)
 - **Test and Validation Engineer, High Voltage**
@@ -2002,6 +2041,11 @@
 - **Unknown role**
   - Applied: 2026-10-16 via Greenhouse — Status: Applied
 
+## Healthcentric Advisors (1)
+- **Healthcare Data and Evaluation Analyst**
+  - Applied: 2026-12-04 via ApplicantPro — Status: Next Round (updated 2026-12-04)
+  - Next step: Provide a bit more information through our online application portal: https://l.applicantpro.com/l/qhZYCSx1mZ
+
 ## HealthCheck360 (3)
 - **Unknown role**
   - Applied: 2026-11-20 via Greenhouse — Status: Applied
@@ -2063,9 +2107,11 @@
 - **Engineering Leader** — Job ID: 120528
   - Applied: 2026-12-02 via Company Careers Page — Status: Applied
 
-## HP (1)
+## HP (2)
 - **Senior Business Analyst**
   - Applied: 2026-11-23 via Indeed — Status: Applied
+- **Senior Business Analyst**
+  - Applied: 2026-12-04 via Indeed — Status: Applied
 
 ## HP Hood (1)
 - **Maintenance Engineer**
@@ -2224,7 +2270,7 @@
 
 ## Innovative Object Solutions, Inc. (1)
 - **Data Analyst** — Job ID: 4496240604
-  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Applied: 2026-12-01 via LinkedIn — Status: Rejected (updated 2026-12-04)
   - Job: Washington DC-Baltimore Area
 
 ## Insight Global (6)
@@ -2404,8 +2450,8 @@
 ## Judi Health (2)
 - **Unknown role**
   - Applied: 2026-11-16 via Greenhouse — Status: Applied
-- **Unknown role**
-  - Applied: 2026-11-21 via Greenhouse — Status: Applied
+- **Analyst, Data Exchange - Claim Ops (TPA)**
+  - Applied: 2026-11-21 via Greenhouse — Status: Rejected (updated 2026-12-04)
 
 ## K&A Power Group (1)
 - **Data Analyst III**
@@ -2424,12 +2470,14 @@
 - **Machine Learning Engineer**
   - Applied: 2026-10-27 via Greenhouse — Status: Applied
 
-## Katmai (2)
+## Katmai (3)
 - **Business Analyst** — Job ID: 6293250
   - Applied: 2026-11-24 via Workable — Status: Applied
 - **Test Engineer** — Job ID: 6293649
   - Applied: 2026-12-02 via Workable — Status: Next Round (updated 2026-12-02)
   - Next step: Fill in EEO form: https://katmai.workable.com/candidates/AxdNTfJjub8PA7Ofefg3xTI6Gp-bBIg0jMl5zmjakFo/eeoc_profile/new?lng=en
+- **Task Force (TF) 5 Assistant Analyst** — Job ID: 6313491
+  - Applied: 2026-12-04 via Workable — Status: Applied
 
 ## Kaygen Inc (1)
 - **Data Analyst**
@@ -2467,6 +2515,12 @@
 - **Data Scientist, Intern** — Job ID: 2026-54570
   - Applied: 2026-10-02 via iCIMS — Status: Applied
   - Job: Internship
+
+## Keywords Studios (1)
+- **Senior U.I. Programmer - Freelance Talent Pool (2027 Opportunities)** — Job ID: 6297771
+  - Applied: 2026-12-04 via Workable — Status: Next Round (updated 2026-12-04)
+  - Next step: Fill in EEO form: https://keywords-intl1.workable.com/candidates/Yxll7Q8OufsOTt_3xWgWlqmbM4s-j2CZ9l4fIwj1lzU/eeoc_profile/new?lng=en
+  - Job: Contract
 
 ## Kforce Inc (1)
 - **Data Analyst** — Job ID: 4479570012
@@ -2525,7 +2579,7 @@
 
 ## Lammers Media (1)
 - **Website Designer**
-  - Applied: 2026-12-01 via LinkedIn — Status: Applied
+  - Applied: 2026-12-01 via LinkedIn — Status: Rejected (updated 2026-12-04)
   - Job: Lincoln, NE
 
 ## Lantern (1)
@@ -2562,7 +2616,7 @@
 
 ## Legora (1)
 - **Legal Data Analyst**
-  - Applied: 2026-12-03 via Ashby — Status: Applied
+  - Applied: 2026-12-03 via Ashby — Status: Rejected (updated 2026-12-04)
   - Job: NYC
 
 ## Lendbuzz (1)
@@ -2745,6 +2799,10 @@
 - **Data Analytics Engineer**
   - Applied: 2026-10-20 via Workday — Status: Rejected (updated 2026-12-02)
 
+## Mecka (1)
+- **Machine Learning Engineer, Robotic Data Quality and Evals**
+  - Applied: 2026-12-04 via Ashby — Status: Applied
+
 ## MedeAnalytics (1)
 - **Business Analyst**
   - Applied: 2026-11-21 via Greenhouse — Status: Rejected (updated 2026-11-21)
@@ -2789,6 +2847,11 @@
   - Applied: 2026-12-03 via SmartRecruiters — Status: Next Round (updated 2026-12-03)
   - Next step: https://jobs.micro1.ai/post/32f53086-51ef-4e17-8865-0b8f0bf8a6fa?referralCode=2e73f974-d7ec-401a-aeab-1f504ee797b8&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral
 
+## Millennium Health (1)
+- **Clinical Laboratory Scientist** — Job ID: 6281354
+  - Applied: 2026-12-04 via Workable — Status: Next Round (updated 2026-12-04)
+  - Next step: Fill in Equal Employment Opportunity form: https://millennium-health.workable.com/candidates/OQXef3DMncKvVl7u8hw0aZ1f4cgOY7ZbbbdX3--3nXQ/eeoc_profile/new?lng=en
+
 ## Mindlance (5)
 - **Unknown role** — Job ID: 26-28685
   - Applied: 2026-10-15 — Status: Applied
@@ -2813,6 +2876,10 @@
 - **Data Analytics Engineer II**
   - Applied: 2026-10-26 via Newton Software — Status: Next Round (updated 2026-10-26)
   - Next step: Complete a Culture Index Survey: https://u1561185.ct.sendgrid.net/ls/click?upn=u001.frx4k0PyDGOyZxTrDXdta-2FdFznX1jOy7q4HNuyxTpoPJZNp-2BaEHNhE6sXSQ8sBJnoWATkKZsAU33pIrCldHlaA-3D-3D7s0q_9Ze9Ay0-2FwhS0YIYFnB6kbgW2n9x-2FV99KaIoHNcWPqy-2FaC1cYbY90ZwDaTNttWpaMwskRGQ7INsrVFt44JeconRUKh8trzA1F96wf-2Fd52f066P4syeGCEnzH05-2B9NB2wLJlY9T5FsajJ-2By8PYuPr6hkHQa5FS8C0sPF-2F-2FkKT4UG3gfd2ytmQtTUUR1dWw5DnqrqlRIdvRcVXwFtx39O-2FExg-3D-3D
+
+## Mistral (1)
+- **Applied Scientist - Frontier Post-Training**
+  - Applied: 2026-12-04 via Ashby — Status: Applied
 
 ## Mitchell Martin (2)
 - **Unknown role**
@@ -2853,6 +2920,10 @@
 - **Compliance Analyst** — Job ID: 4485009995
   - Applied: 2026-11-04 via LinkedIn — Status: Applied
   - Job: Hybrid, New York City Metropolitan Area, $200k+
+
+## Monster Energy (1)
+- **Analyst, Competitive & Market Intelligence**
+  - Applied: 2026-12-04 — Status: Applied
 
 ## Morgan & Morgan, P.A. (1)
 - **Data Scientist**
@@ -2930,8 +3001,8 @@
   - Applied: 2026-10-27 via Ashby — Status: Rejected (updated 2026-11-04)
 
 ## Nelnet (1)
-- **Unknown role**
-  - Applied: 2026-11-04 via Workday — Status: Applied
+- **Project Finance Analyst**
+  - Applied: 2026-11-04 via Workday — Status: Rejected (updated 2026-12-04)
 
 ## Nemetschek Group (1)
 - **Data Engineer III**
@@ -3181,7 +3252,7 @@
 
 ## Pall (1)
 - **Scientist**
-  - Applied: 2026-10-26 via Workday — Status: Applied
+  - Applied: 2026-10-26 via Workday — Status: Rejected (updated 2026-12-05)
 
 ## Palmer Group (1)
 - **Unknown role**
@@ -3332,6 +3403,10 @@
 - **Data Engineer** — Job ID: 4490686513
   - Applied: 2026-11-16 via LinkedIn — Status: Applied
   - Job: Durham, NC
+
+## Podium (1)
+- **Data Engineer**
+  - Applied: 2026-12-04 — Status: Applied
 
 ## Precision Technologies (1)
 - **Entry-Level Data Engineer- Return-to-Work Opportunity**
@@ -3579,9 +3654,11 @@
 - **Machine Learning Engineer**
   - Applied: 2026-10-30 via Y Combinator — Status: Applied
 
-## Reducto AI (1)
+## Reducto AI (2)
 - **Product Engineer**
   - Applied: 2026-11-21 via Ashby — Status: Rejected (updated 2026-11-26)
+- **Business Operations Associate**
+  - Applied: 2026-12-04 via Ashby — Status: Applied
 
 ## Reflector (1)
 - **Data Scientist** — Job ID: 1jbun9chc701
@@ -3598,6 +3675,11 @@
 ## Regeneron (1)
 - **QC Data Analyst**
   - Applied: 2026-10-17 via Workday — Status: Rejected (updated 2026-10-17)
+
+## RELI GROUP INC (1)
+- **Data Analyst**
+  - Applied: 2026-12-04 via Paycom — Status: Next Round (updated 2026-12-04)
+  - Next step: You may continue the application.
 
 ## Renaissance (1)
 - **Data Analyst I**
@@ -3921,7 +4003,7 @@
 - **Analyst - Community Intelligence**
   - Applied: 2026-11-21 via Greenhouse — Status: Applied
 
-## SpaceX (7)
+## SpaceX (8)
 - **Data Scientist (Starlink)**
   - Applied: 2026-11-03 via Company Careers Page — Status: Rejected (updated 2026-11-09)
 - **Data Engineer, Application Software**
@@ -3936,6 +4018,8 @@
   - Applied: 2026-12-02 — Status: Applied
 - **Data Engineer (Starship)**
   - Applied: 2026-12-02 — Status: Applied
+- **Business Operations Analyst (Human Data)**
+  - Applied: 2026-12-04 via Company Careers Page — Status: Applied
 
 ## SpaceXAI (1)
 - **Unknown role**
@@ -4188,6 +4272,11 @@
 - **Data Analyst Trainee**
   - Applied: 2026-11-03 via Workday — Status: Applied
 
+## Tebra (1)
+- **Data Engineer** — Job ID: 4446128599
+  - Applied: 2026-12-04 via LinkedIn — Status: Applied
+  - Job: Corona del Mar, CA
+
 ## Techgene Solutions (1)
 - **Data Analyst** — Job ID: 4491877648
   - Applied: 2026-11-19 via LinkedIn — Status: Applied
@@ -4366,6 +4455,10 @@
 - **Content and Data Analyst**
   - Applied: 2026-11-03 via Dayforce — Status: Rejected (updated 2026-11-03)
 
+## Trace3 (1)
+- **Cloud Engineer II**
+  - Applied: 2026-12-04 via Greenhouse — Status: Applied
+
 ## Trading Technologies (2)
 - **Data Engineer**
   - Applied: 2026-10-20 via Pinpoint — Status: Applied
@@ -4423,6 +4516,10 @@
 ## Tubi (1)
 - **Data Scientist**
   - Applied: 2026-10-23 via Greenhouse — Status: Rejected (updated 2026-10-26)
+
+## Turing (1)
+- **Associate Research Partner, Frontier AI**
+  - Applied: 2026-12-04 — Status: Applied
 
 ## Turn2Partners (2)
 - **Risk Analyst** — Job ID: 4485097678
@@ -4493,7 +4590,7 @@
 - **Solutions Delivery Analyst I**
   - Applied: 2026-11-16 via Greenhouse — Status: Applied
 - **Solutions Delivery Analyst I**
-  - Applied: 2026-12-02 via Greenhouse — Status: Applied
+  - Applied: 2026-12-02 via Greenhouse — Status: Rejected (updated 2026-12-04)
 
 ## United Premium Foods (1)
 - **Analyst**
@@ -4512,7 +4609,7 @@
 - **Data Analyst**
   - Applied: 2026-11-04 via Workday — Status: Rejected (updated 2026-11-27)
 
-## Unknown (113)
+## Unknown (117)
 - **Unknown role** — Job ID: 26-25953
   - Applied: 2026-10-12 — Status: Applied
 - **Jr Data Quality Engineer**
@@ -4767,6 +4864,14 @@
   - Applied: 2026-12-01 via Indeed — Status: Applied
 - **Business Intelligence Developer**
   - Applied: 2026-12-01 via Indeed — Status: Applied
+- **Analyst - Provider Data Analytics and Innovation** — Job ID: 15164
+  - Applied: 2026-12-04 via Workday — Status: Rejected (updated 2026-12-04)
+- **Healthcare Data and Evaluation Analyst**
+  - Applied: 2026-12-04 via Indeed — Status: Applied
+- **Unknown role**
+  - Applied: 2026-12-04 via Workday — Status: Applied
+- **Task Force (TF) 5 Assistant Analyst**
+  - Applied: 2026-12-04 via Indeed — Status: Applied
 
 ## Unlearn (1)
 - **Clinical Data Scientist**
@@ -4789,7 +4894,7 @@
 - **Information Management Analyst - Intermediate Level** — Job ID: R0121676
   - Applied: 2026-10-20 via Workday — Status: Applied
 - **Visualization Engineer - Mid Level** — Job ID: R0121678
-  - Applied: 2026-10-20 via Workday — Status: Applied
+  - Applied: 2026-10-20 via Workday — Status: Rejected (updated 2026-12-05)
 - **Unknown role**
   - Applied: 2026-10-21 — Status: Applied
 
