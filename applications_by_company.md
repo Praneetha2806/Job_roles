@@ -3918,7 +3918,7 @@
 
 ## SharpAtoms (1)
 - **Data Scientist** — Job ID: 4485769770
-  - Applied: 2026-11-02 via LinkedIn — Status: Applied
+  - Applied: 2026-11-02 via LinkedIn — Status: Rejected (updated 2026-12-05)
   - Job: United States
 
 ## ShotQuality (1)
@@ -4077,8 +4077,8 @@
   - Applied: 2026-10-02 via Ashby — Status: Rejected (updated 2026-10-09)
 
 ## SpyCloud (1)
-- **Unknown role**
-  - Applied: 2026-12-03 via Greenhouse — Status: Applied
+- **Revenue Operations Analyst**
+  - Applied: 2026-12-03 via Greenhouse — Status: Rejected (updated 2026-12-05)
 
 ## StackAdapt (1)
 - **Machine Learning Engineer**
