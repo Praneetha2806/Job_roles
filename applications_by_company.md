@@ -825,8 +825,8 @@
   - Applied: 2026-11-27 via Oracle Cloud — Status: Applied
 
 ## Capco (1)
-- **Unknown role**
-  - Applied: 2026-11-27 via Greenhouse — Status: Applied
+- **Technical Business Analyst**
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-12-07)
 
 ## Care.com (1)
 - **Financial Analyst - Enterprise**
@@ -1425,8 +1425,8 @@
   - Applied: 2026-11-21 — Status: Applied
 
 ## Dscout (1)
-- **Unknown role**
-  - Applied: 2026-12-03 — Status: Applied
+- **Analyst - Data & AI**
+  - Applied: 2026-12-03 — Status: Rejected (updated 2026-12-06)
 
 ## DTCC (1)
 - **Operational Risk Analyst** — Job ID: 215140
@@ -1763,6 +1763,10 @@
 - **Unknown role**
   - Applied: 2026-11-26 — Status: Applied
 
+## First Resonance (1)
+- **Data Engineer**
+  - Applied: 2026-12-07 — Status: Rejected (updated 2026-12-07)
+
 ## firstPRO US (1)
 - **Data Engineer**
   - Applied: 2026-11-16 via LinkedIn — Status: Applied
@@ -1798,7 +1802,7 @@
 
 ## Fluidstack (1)
 - **Test and Validation Engineer, High Voltage**
-  - Applied: 2026-12-02 via Ashby — Status: Applied
+  - Applied: 2026-12-02 via Ashby — Status: Rejected (updated 2026-12-07)
 
 ## FocusKPI (2)
 - **Junior AI/ML Engineer (Remote)**
@@ -2056,7 +2060,7 @@
 
 ## Hearst (1)
 - **AI Defense Engineer**
-  - Applied: 2026-12-03 via Company Careers Page — Status: Applied
+  - Applied: 2026-12-03 via Company Careers Page — Status: Rejected (updated 2026-12-07)
 
 ## Hearst Television (1)
 - **Regional Audience Insights Analyst**
@@ -2217,7 +2221,7 @@
 
 ## incident.io (1)
 - **Corporate Security Engineer**
-  - Applied: 2026-12-03 via Ashby — Status: Applied
+  - Applied: 2026-12-03 via Ashby — Status: Rejected (updated 2026-12-07)
 
 ## Industrial Electric Mfg. (1)
 - **Analytics Engineer**
@@ -2317,8 +2321,9 @@
   - Applied: 2026-10-16 via LinkedIn — Status: Applied
 
 ## Intellistack (1)
-- **Unknown role**
-  - Applied: 2026-12-03 via Ashby — Status: Applied
+- **Business Analyst - Denver**
+  - Applied: 2026-12-03 via Ashby — Status: Rejected (updated 2026-12-07)
+  - Job: Denver
 
 ## Intelliswift (2)
 - **Unknown role** — Job ID: 26-04838
@@ -3408,6 +3413,10 @@
 - **Data Engineer**
   - Applied: 2026-12-04 — Status: Applied
 
+## Point72 (1)
+- **Unknown role**
+  - Applied: 2026-12-07 via Company Careers Page — Status: Rejected (updated 2026-12-07)
+
 ## Precision Technologies (1)
 - **Entry-Level Data Engineer- Return-to-Work Opportunity**
   - Applied: 2026-10-12 via LinkedIn — Status: Applied
@@ -4043,7 +4052,7 @@
 
 ## Sparta (1)
 - **Pricing Analyst**
-  - Applied: 2026-11-30 via Ashby — Status: Applied
+  - Applied: 2026-11-30 via Ashby — Status: Rejected (updated 2026-12-07)
 
 ## Specialty Dental Brands (1)
 - **Unknown role**
@@ -4145,6 +4154,12 @@
 - **Data Analyst, SF**
   - Applied: 2026-11-27 — Status: Applied
   - Job: SF
+
+## Structure USA (1)
+- **Data Analyst**
+  - Applied: 2026-12-07 via LinkedIn — Status: Next Round (updated 2026-12-07)
+  - Next step: Book an interview slot in the calendar at https://jobs.structure-usa.com/calendar/hr-interview
+  - Job: Remote, Full-time, Orlando, Florida, $60,000 – $72,000 per year
 
 ## Stryker (2)
 - **Analyst, EDT Compliance** — Job ID: R574479
@@ -4274,7 +4289,7 @@
 
 ## Tebra (1)
 - **Data Engineer** — Job ID: 4446128599
-  - Applied: 2026-12-04 via LinkedIn — Status: Applied
+  - Applied: 2026-12-04 via LinkedIn — Status: Rejected (updated 2026-12-06)
   - Job: Corona del Mar, CA
 
 ## Techgene Solutions (1)
