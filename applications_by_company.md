@@ -1440,9 +1440,11 @@
 - **EMAA Data and Systems Analyst** — Job ID: 202
   - Applied: 2026-12-01 — Status: Applied
 
-## East Texas A&M University (1)
+## East Texas A&M University (2)
 - **Data & Assessment Analyst** — Job ID: R-098350
   - Applied: 2026-10-27 via Workday — Status: Applied
+- **Unknown role** — Job ID: R-098350
+  - Applied: 2026-12-08 via Workday — Status: Applied
 
 ## Eccalon LLC (1)
 - **Machine Learning Engineer**
@@ -1760,8 +1762,8 @@
 ## Figure (2)
 - **Unknown role**
   - Applied: 2026-11-21 via Greenhouse — Status: Applied
-- **Unknown role**
-  - Applied: 2026-11-26 — Status: Applied
+- **Senior Pricing Analyst**
+  - Applied: 2026-11-26 — Status: Rejected (updated 2026-12-08)
 
 ## First Resonance (1)
 - **Data Engineer**
@@ -1798,7 +1800,7 @@
 
 ## FloQast (1)
 - **Software Engineer, Core AI/ML**
-  - Applied: 2026-12-04 via Lever — Status: Applied
+  - Applied: 2026-12-04 via Lever — Status: Rejected (updated 2026-12-08)
 
 ## Fluidstack (1)
 - **Test and Validation Engineer, High Voltage**
@@ -2870,8 +2872,8 @@
   - Applied: 2026-11-16 — Status: Applied
 
 ## Minerva (1)
-- **Unknown role**
-  - Applied: 2026-11-25 via Ashby — Status: Applied
+- **Data Platform Engineer, Observability**
+  - Applied: 2026-11-25 via Ashby — Status: Rejected (updated 2026-12-08)
 
 ## Mirage (1)
 - **Data Scientist, Product**
@@ -3719,7 +3721,7 @@
 
 ## Resultant (1)
 - **Junior Data Engineer - Databricks**
-  - Applied: 2026-12-01 via SmartRecruiters — Status: Applied
+  - Applied: 2026-12-01 via SmartRecruiters — Status: Rejected (updated 2026-12-08)
 
 ## Resurgent Capital Services (1)
 - **Data Scientist II**
@@ -4503,7 +4505,7 @@
 - **Senior Data Scientist, Knowledge Layer**
   - Applied: 2026-10-27 via Ashby — Status: Rejected (updated 2026-10-28)
 - **Blockchain Intelligence Analyst, Transnational Crime Organizations**
-  - Applied: 2026-12-02 — Status: Applied
+  - Applied: 2026-12-02 — Status: Rejected (updated 2026-12-08)
 
 ## Troy Consulting LLC (1)
 - **Data Analyst** — Job ID: 4482736756
@@ -4624,7 +4626,7 @@
 - **Data Analyst**
   - Applied: 2026-11-04 via Workday — Status: Rejected (updated 2026-11-27)
 
-## Unknown (117)
+## Unknown (118)
 - **Unknown role** — Job ID: 26-25953
   - Applied: 2026-10-12 — Status: Applied
 - **Jr Data Quality Engineer**
@@ -4887,6 +4889,8 @@
   - Applied: 2026-12-04 via Workday — Status: Applied
 - **Task Force (TF) 5 Assistant Analyst**
   - Applied: 2026-12-04 via Indeed — Status: Applied
+- **Data Analyst - Enterprise Analytics**
+  - Applied: 2026-12-08 via Workday — Status: Rejected (updated 2026-12-08)
 
 ## Unlearn (1)
 - **Clinical Data Scientist**
