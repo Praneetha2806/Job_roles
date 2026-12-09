@@ -346,7 +346,7 @@
 
 ## Anteriad (1)
 - **Marketing Data Insights Lead**
-  - Applied: 2026-12-01 via Greenhouse — Status: Applied
+  - Applied: 2026-12-01 via Greenhouse — Status: Rejected (updated 2026-12-08)
 
 ## Anthropic (1)
 - **Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance**
@@ -412,7 +412,7 @@
 
 ## Arizona State University (1)
 - **Systems Analyst** — Job ID: JR129344
-  - Applied: 2026-11-18 via Workday — Status: Applied
+  - Applied: 2026-11-18 via Workday — Status: Rejected (updated 2026-12-09)
 
 ## Arkhya Tech Inc. (1)
 - **Data Scientist**
@@ -430,7 +430,7 @@
 
 ## Artefact (1)
 - **AI Applied Engineer**
-  - Applied: 2026-12-04 via LinkedIn — Status: Applied
+  - Applied: 2026-12-04 via LinkedIn — Status: Rejected (updated 2026-12-08)
 
 ## Artefact North America (1)
 - **Jr, AI and Data Consulting**
@@ -482,7 +482,7 @@
 
 ## Athletics (1)
 - **Business Operations**
-  - Applied: 2026-11-24 via Greenhouse — Status: Applied
+  - Applied: 2026-11-24 via Greenhouse — Status: Rejected (updated 2026-12-09)
 
 ## Atlas Air (1)
 - **Unknown role**
@@ -827,6 +827,11 @@
 ## Capco (1)
 - **Technical Business Analyst**
   - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-12-07)
+
+## Capital One (1)
+- **Data Engineer 4 - Nexus Products** — Job ID: R1001571
+  - Applied: 2026-12-08 — Status: Next Round (updated 2026-12-08)
+  - Next step: Complete a General Coding Assessment (GCA) on CodeSignal within 1 hour 10 minutes: https://app.codesignal.com/pre-screen/evaluation/mobokFmqazMsy3i6Y (due 2026-12-18)
 
 ## Care.com (1)
 - **Financial Analyst - Enterprise**
@@ -1740,7 +1745,7 @@
 - **Analytics Engineer**
   - Applied: 2026-11-17 via Gem — Status: Applied
 - **Data Scientist, Risk**
-  - Applied: 2026-11-18 via Company Careers Page — Status: Applied
+  - Applied: 2026-11-18 via Company Careers Page — Status: Rejected (updated 2026-12-09)
 
 ## FASHIONPHILE (1)
 - **Associate Data Scientist**
@@ -2144,7 +2149,7 @@
 
 ## Hydrite (1)
 - **Data Integration Engineer**
-  - Applied: 2026-11-21 via Greenhouse — Status: Applied
+  - Applied: 2026-11-21 via Greenhouse — Status: Rejected (updated 2026-12-08)
 
 ## Hydrogen Group (1)
 - **Business Data Analyst - Utility Operations**
@@ -2359,8 +2364,9 @@
 - **Data Scientist** — Job ID: JOB220152
   - Applied: 2026-10-28 via SmartRecruiters — Status: Rejected (updated 2026-11-18)
   - Job: Sunnyvale
-- **Data Engineer**
-  - Applied: 2026-11-25 via SmartRecruiters — Status: Applied
+- **Data Engineer** — Job ID: JOB220730
+  - Applied: 2026-11-25 via SmartRecruiters — Status: Rejected (updated 2026-12-08)
+  - Job: Sunnyvale
 
 ## Invenergy (1)
 - **Analyst, Geospatial (GIS)**
@@ -2475,7 +2481,8 @@
 
 ## Kargo (1)
 - **Machine Learning Engineer**
-  - Applied: 2026-10-27 via Greenhouse — Status: Applied
+  - Applied: 2026-10-27 via Greenhouse — Status: Next Round (updated 2026-12-09)
+  - Next step: Please fill out the following form: https://app7.greenhouse.io/application_form/6144dda1f86443ff31f31050c88711aa?utm_medium=email&utm_source=FormMailer%23form_email (due 2026-12-10)
 
 ## Katmai (3)
 - **Business Analyst** — Job ID: 6293250
@@ -3565,7 +3572,7 @@
 
 ## Quorum (1)
 - **RevOps Analyst**
-  - Applied: 2026-12-02 via Ashby — Status: Applied
+  - Applied: 2026-12-02 via Ashby — Status: Rejected (updated 2026-12-09)
 
 ## Qventus (1)
 - **Senior Data Scientist**
@@ -3673,7 +3680,7 @@
 
 ## Reflector (1)
 - **Data Scientist** — Job ID: 1jbun9chc701
-  - Applied: 2026-12-03 via Clera — Status: Rejected (updated 2026-12-03)
+  - Applied: 2026-12-03 via Clera — Status: Rejected (updated 2026-12-08)
 
 ## Refocus LLC (1)
 - **Data Engineer**
@@ -4018,7 +4025,7 @@
 - **Data Scientist (Starlink)**
   - Applied: 2026-11-03 via Company Careers Page — Status: Rejected (updated 2026-11-09)
 - **Data Engineer, Application Software**
-  - Applied: 2026-11-25 — Status: Applied
+  - Applied: 2026-11-25 — Status: Rejected (updated 2026-12-09)
 - **Database Administrator**
   - Applied: 2026-11-26 via Company Careers Page — Status: Rejected (updated 2026-12-01)
 - **Operations Engineer, Construction & Site Efficiency**
@@ -4058,7 +4065,7 @@
 
 ## Specialty Dental Brands (1)
 - **Unknown role**
-  - Applied: 2026-10-30 via Greenhouse — Status: Applied
+  - Applied: 2026-10-30 via Greenhouse — Status: Rejected (updated 2026-12-09)
 
 ## Speria (1)
 - **Machine Learning Engineer**
@@ -4536,7 +4543,7 @@
 
 ## Turing (1)
 - **Associate Research Partner, Frontier AI**
-  - Applied: 2026-12-04 — Status: Applied
+  - Applied: 2026-12-04 — Status: Rejected (updated 2026-12-09)
 
 ## Turn2Partners (2)
 - **Risk Analyst** — Job ID: 4485097678
