@@ -752,7 +752,7 @@
 
 ## Brooks Automation (1)
 - **Systems Engineer - Atmospheric Systems**
-  - Applied: 2026-11-22 via Workday — Status: Applied
+  - Applied: 2026-11-22 via Workday — Status: Rejected (updated 2026-12-10)
 
 ## Brooksource (2)
 - **Data Analyst** — Job ID: 4477911764
@@ -1404,7 +1404,7 @@
 - **Unknown role**
   - Applied: 2026-11-20 via Greenhouse — Status: Applied
 - **Data Analyst (R and/or Python) with Public Health Programmatic/Evaluation Data Experience** — Job ID: 1542
-  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-12-03)
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-12-10)
   - Skills: R, Python, Public Health Programmatic/Evaluation Data Experience
 
 ## DLR Group (1)
@@ -1867,7 +1867,7 @@
 
 ## Fullstory (1)
 - **Data Engineer**
-  - Applied: 2026-12-03 via Ashby — Status: Applied
+  - Applied: 2026-12-03 via Ashby — Status: Rejected (updated 2026-12-10)
 
 ## Further (1)
 - **Technical Analyst** — Job ID: 4494638850
@@ -2011,7 +2011,7 @@
 
 ## GXO Logistics (1)
 - **Senior Material Planning Analyst - 2nd Shift**
-  - Applied: 2026-11-19 via Workday — Status: Applied
+  - Applied: 2026-11-19 via Workday — Status: Rejected (updated 2026-12-10)
 
 ## Halcyon Carbon, Inc (1)
 - **Policy Analyst**
@@ -3785,7 +3785,7 @@
 
 ## Rivian and Volkswagen Group Technologies (3)
 - **Body Integration Engineer**
-  - Applied: 2026-11-21 via Ashby — Status: Applied
+  - Applied: 2026-11-21 via Ashby — Status: Rejected (updated 2026-12-10)
 - **Suspension Controls Engineer**
   - Applied: 2026-12-03 via Ashby — Status: Applied
 - **ADAS Vehicle Integration Test Engineer**
@@ -4363,8 +4363,8 @@
   - Applied: 2026-11-26 via Ashby — Status: Rejected (updated 2026-11-26)
 
 ## Thatch (1)
-- **Unknown role**
-  - Applied: 2026-10-29 — Status: Applied
+- **Data Scientist: Product**
+  - Applied: 2026-10-29 — Status: Rejected (updated 2026-12-10)
 
 ## The Aerospace Corporation (1)
 - **2026 Data Scientist**
