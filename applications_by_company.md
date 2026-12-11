@@ -2990,7 +2990,7 @@
 
 ## NASCAR (1)
 - **Data Engineer**
-  - Applied: 2026-10-30 via Workday — Status: Applied
+  - Applied: 2026-10-30 via Workday — Status: Rejected (updated 2026-12-11)
 
 ## Nava Software Solutions (1)
 - **Sr Data Analyst**
@@ -5221,7 +5221,8 @@
 
 ## Zema Global (1)
 - **Energy Analyst II (US)** — Job ID: RQ-0046
-  - Applied: 2026-11-03 — Status: Applied
+  - Applied: 2026-11-03 via Deel — Status: Rejected (updated 2026-12-11)
+  - Job: US
 
 ## Zeromatter (1)
 - **ML Applications Engineer**
