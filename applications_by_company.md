@@ -239,9 +239,11 @@
 - **Project Manager (Data Center)**
   - Applied: 2026-11-30 via Greenhouse — Status: Applied
 
-## Alignment Health (1)
+## Alignment Health (2)
 - **Data Analyst** — Job ID: R2793
   - Applied: 2026-11-21 via Workday — Status: Applied
+- **Data Analyst** — Job ID: R2793
+  - Applied: 2026-12-12 via Workday — Status: Applied
 
 ## Allegis Global Solutions (1)
 - **Business Analyst** — Job ID: 719fb0bb-b992-4486-9e2a-05cbdff9442a
@@ -4377,7 +4379,7 @@
 
 ## The Farmer's Dog (1)
 - **Data Engineer 2**
-  - Applied: 2026-11-27 via Greenhouse — Status: Applied
+  - Applied: 2026-11-27 via Greenhouse — Status: Rejected (updated 2026-12-12)
 
 ## The Ford Meter Box Company (1)
 - **Jr. Operations Analyst**
