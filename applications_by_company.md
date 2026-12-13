@@ -2640,8 +2640,8 @@
   - Applied: 2026-10-21 via Lever — Status: Rejected (updated 2026-10-23)
 
 ## Lendistry (1)
-- **Unknown role**
-  - Applied: 2026-11-16 via Workday — Status: Applied
+- **Sr AI/Agentic Engineer**
+  - Applied: 2026-11-16 via Workday — Status: Rejected (updated 2026-12-13)
 
 ## Lennar (1)
 - **Data Engineer | Talent Community**
