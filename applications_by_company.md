@@ -1483,9 +1483,9 @@
 
 ## Element Solutions (3)
 - **Junior Data Engineer**
-  - Applied: 2026-11-03 via Lever — Status: Applied
+  - Applied: 2026-11-03 via Lever — Status: Rejected (updated 2026-12-14)
 - **BI Tableau Developer**
-  - Applied: 2026-11-03 via Lever — Status: Applied
+  - Applied: 2026-11-03 via Lever — Status: Rejected (updated 2026-12-14)
 - **Junior QA Automation Engineer**
   - Applied: 2026-11-03 via Lever — Status: Applied
 
@@ -3828,9 +3828,13 @@
 - **Data Analyst**
   - Applied: 2026-11-17 via Greenhouse — Status: Rejected (updated 2026-12-03)
 
-## RWS (1)
+## RWS (2)
 - **TrainAI Community**
   - Applied: 2026-11-21 via Lever — Status: Applied
+- **AI Data Specialist**
+  - Applied: 2026-12-14 via Lever — Status: Next Round (updated 2026-12-14)
+  - Next step: Complete the TrainAI Survey accessible via this link: Link to the Survey
+  - Skills: collecting data, reviewing data, annotating data, pairwise comparisons, counting tasks, tagging, labeling
 
 ## RxSense (1)
 - **Business Pricing Analyst**
