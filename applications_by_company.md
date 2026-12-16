@@ -280,11 +280,13 @@
   - Applied: 2026-11-04 via LinkedIn — Status: Applied
   - Job: Alexandria, VA
 
-## American Express (2)
+## American Express (3)
 - **Analyst-Data Science** — Job ID: 26015250
   - Applied: 2026-10-26 — Status: Applied
 - **Senior Analyst - USCS Data Risk Management** — Job ID: 26016268
   - Applied: 2026-11-16 — Status: Applied
+- **Analyst-Data Science** — Job ID: 26015250
+  - Applied: 2026-12-16 — Status: Applied
 
 ## American Honda (1)
 - **Financial**
