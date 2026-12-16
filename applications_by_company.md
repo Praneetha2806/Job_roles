@@ -1755,7 +1755,7 @@
 
 ## FDM Group (1)
 - **Data & Analytics Practice**
-  - Applied: 2026-11-27 via Workday — Status: Next Round (updated 2026-12-01)
+  - Applied: 2026-11-27 via Workday — Status: Rejected (updated 2026-12-15)
   - Next step: virtual interview
 
 ## Federal Hearings And Appeals (1)
@@ -2000,12 +2000,14 @@
 - **Unknown role**
   - Applied: 2026-11-21 via Greenhouse — Status: Applied
 
-## Guidehouse (2)
+## Guidehouse (3)
 - **Data Scientist**
   - Applied: 2026-10-21 via Workday — Status: Applied
 - **Data Analyst** — Job ID: 45770
   - Applied: 2026-11-27 via Workday — Status: Applied
   - Job: Mechanicsburg, PA
+- **Data Scientist** — Job ID: 44617
+  - Applied: 2026-12-15 via Workday — Status: Applied
 
 ## Gupta Media (1)
 - **Data Analyst I**
@@ -2017,7 +2019,7 @@
 
 ## Halcyon Carbon, Inc (1)
 - **Policy Analyst**
-  - Applied: 2026-11-03 via Rippling — Status: Applied
+  - Applied: 2026-11-03 via Rippling — Status: Rejected (updated 2026-12-15)
 
 ## Handshake (1)
 - **Machine Learning Engineer**
@@ -2661,9 +2663,11 @@
 - **Junior Business Analyst**
   - Applied: 2026-12-03 — Status: Applied
 
-## Linktree (1)
+## Linktree (2)
 - **Senior Data Scientist**
   - Applied: 2026-10-28 — Status: Applied
+- **Senior Data Scientist**
+  - Applied: 2026-12-16 via Gem — Status: Applied
 
 ## Linq (1)
 - **Unknown role**
@@ -4037,7 +4041,7 @@
 - **Operations Engineer, Construction & Site Efficiency**
   - Applied: 2026-12-02 — Status: Applied
 - **Operations Engineer, Facilities & Physical Infrastructure**
-  - Applied: 2026-12-02 — Status: Applied
+  - Applied: 2026-12-02 — Status: Rejected (updated 2026-12-15)
 - **Analytics Engineer (X)**
   - Applied: 2026-12-02 — Status: Applied
 - **Data Engineer (Starship)**
