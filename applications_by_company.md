@@ -1271,7 +1271,7 @@
 
 ## DAP Health (1)
 - **Junior Data Analyst**
-  - Applied: 2026-10-14 via Paycom — Status: Applied
+  - Applied: 2026-10-14 via Paycom — Status: Rejected (updated 2026-12-16)
 
 ## DataVisor (1)
 - **Senior Data Scientist - Fraud Detection**
@@ -2634,9 +2634,12 @@
 - **Unknown role**
   - Applied: 2026-11-16 — Status: Applied
 
-## Legora (1)
+## Legora (2)
 - **Legal Data Analyst**
   - Applied: 2026-12-03 via Ashby — Status: Rejected (updated 2026-12-04)
+  - Job: NYC
+- **Legal Data Specialist - Tax**
+  - Applied: 2026-12-16 via Ashby — Status: Rejected (updated 2026-12-16)
   - Job: NYC
 
 ## Lendbuzz (1)
