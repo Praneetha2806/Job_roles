@@ -186,7 +186,7 @@
 
 ## AgileOne (1)
 - **Sr. Data Analyst, Business Intelligence** — Job ID: 101
-  - Applied: 2026-11-23 via Gr8People — Status: Applied
+  - Applied: 2026-11-23 via Gr8People — Status: Rejected (updated 2026-12-17)
 
 ## Agility Partners (1)
 - **Data Analyst** — Job ID: 4482027898
@@ -268,8 +268,8 @@
 ## ALTEN Technology USA (2)
 - **Unknown role**
   - Applied: 2026-11-21 via Greenhouse — Status: Applied
-- **Unknown role**
-  - Applied: 2026-12-03 via Greenhouse — Status: Applied
+- **Hardware Validation Engineer**
+  - Applied: 2026-12-03 via Greenhouse — Status: Rejected (updated 2026-12-17)
 
 ## Ambrook (1)
 - **Software Engineer, AI Platform**
@@ -714,7 +714,7 @@
 
 ## Box (1)
 - **Associate Value Engineer**
-  - Applied: 2026-11-30 — Status: Applied
+  - Applied: 2026-11-30 — Status: Rejected (updated 2026-12-17)
 
 ## Braintree Technology Solutions (1)
 - **Data Analyst**
@@ -2615,6 +2615,11 @@
 - **Machine Learning Engineer**
   - Applied: 2026-10-29 via Lever — Status: Applied
 
+## LeanTaaS (1)
+- **Senior Process Optimization Specialist, iQueue for Infusion Centers**
+  - Applied: 2026-12-18 via LinkedIn — Status: Applied
+  - Job: United States
+
 ## Learfield (1)
 - **Data Analyst - West Virginia University**
   - Applied: 2026-10-15 via Workday — Status: Applied
@@ -3077,6 +3082,14 @@
 ## NinjaOne (1)
 - **Sales Analytics Analyst**
   - Applied: 2026-11-19 — Status: Applied
+
+## Nitra (2)
+- **Strategy and Analytics Sr Associate - Card Product** — Job ID: 4481399046
+  - Applied: 2026-12-18 via LinkedIn — Status: Applied
+  - Job: New York, NY
+- **Forward Deployed Engineer, AI Solutions**
+  - Applied: 2026-12-18 via LinkedIn — Status: Applied
+  - Job: New York, NY
 
 ## NJ Compensation Rating & Inspection Bureau (1)
 - **Actuarial Data Quality Analyst**
@@ -3707,7 +3720,7 @@
 
 ## RELI GROUP INC (1)
 - **Data Analyst**
-  - Applied: 2026-12-04 via Paycom — Status: Next Round (updated 2026-12-04)
+  - Applied: 2026-12-04 via Paycom — Status: Rejected (updated 2026-12-17)
   - Next step: You may continue the application.
 
 ## Renaissance (1)
