@@ -606,7 +606,7 @@
 
 ## Benchling (1)
 - **Data Engineer**
-  - Applied: 2026-11-18 — Status: Applied
+  - Applied: 2026-11-18 via Ashby — Status: Rejected (updated 2026-12-19)
 
 ## BENEFITSCAPE (1)
 - **Data Analyst** — Job ID: 4478521038
@@ -3768,8 +3768,9 @@
   - Applied: 2026-11-21 via Ashby — Status: Rejected (updated 2026-11-26)
 
 ## Rewards Network (1)
-- **Unknown role**
-  - Applied: 2026-11-13 via Greenhouse — Status: Applied
+- **Data Analyst, Marketing**
+  - Applied: 2026-11-13 via Greenhouse — Status: Rejected (updated 2026-12-18)
+  - Job: Hybrid
 
 ## RGBSI (1)
 - **Unknown role** — Job ID: 26-01829
@@ -3813,7 +3814,7 @@
 - **Suspension Controls Engineer**
   - Applied: 2026-12-03 via Ashby — Status: Applied
 - **ADAS Vehicle Integration Test Engineer**
-  - Applied: 2026-12-03 via Ashby — Status: Applied
+  - Applied: 2026-12-03 via Ashby — Status: Rejected (updated 2026-12-18)
 
 ## RK Infotech LLC (1)
 - **Data Scientist** — Job ID: 4475410639
@@ -3978,7 +3979,7 @@
 
 ## Sierra (1)
 - **Marketing Operations Analyst**
-  - Applied: 2026-12-03 via Ashby — Status: Applied
+  - Applied: 2026-12-03 via Ashby — Status: Rejected (updated 2026-12-19)
 
 ## Sigil Partners (1)
 - **Data Scientist**
@@ -4591,7 +4592,7 @@
 - **ML/AI Data and Cloud Engineer**
   - Applied: 2026-11-04 via Company Careers Page — Status: Applied
 - **Business Analyst**
-  - Applied: 2026-11-24 via Company Careers Page — Status: Applied
+  - Applied: 2026-11-24 via Company Careers Page — Status: Rejected (updated 2026-12-18)
 
 ## Tyson Foods (1)
 - **Data Engineer I**
