@@ -2077,7 +2077,7 @@
 
 ## Hearst Television (1)
 - **Regional Audience Insights Analyst**
-  - Applied: 2026-12-03 — Status: Applied
+  - Applied: 2026-12-03 via Company Careers Page — Status: Rejected (updated 2026-12-19)
 
 ## Hidden (1)
 - **Unknown role**
