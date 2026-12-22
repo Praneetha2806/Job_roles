@@ -1134,7 +1134,7 @@
 
 ## Cook Children's (1)
 - **Unknown role**
-  - Applied: 2026-11-21 via Workday — Status: Applied
+  - Applied: 2026-11-21 via Workday — Status: Rejected (updated 2026-12-21)
 
 ## Cooper Standard (1)
 - **Sales Analyst**
@@ -3014,7 +3014,7 @@
 
 ## NBCUniversal (4)
 - **Analyst, Sports Inventory**
-  - Applied: 2026-11-04 via SmartRecruiters — Status: Applied
+  - Applied: 2026-11-04 via SmartRecruiters — Status: Rejected (updated 2026-12-22)
 - **Associate, Release Planning**
   - Applied: 2026-11-05 via SmartRecruiters — Status: Rejected (updated 2026-12-01)
 - **Analyst, Data Operations**
@@ -3417,6 +3417,10 @@
 - **Data Analyst - Sr**
   - Applied: 2026-10-16 via Dice — Status: Applied
 
+## Plaid (1)
+- **Data Scientist - Credit (Retros)**
+  - Applied: 2026-12-21 via Ashby — Status: Rejected (updated 2026-12-21)
+
 ## Planet (1)
 - **Data Analyst - Cloud Financial Operations**
   - Applied: 2026-11-17 via Greenhouse — Status: Applied
@@ -3777,8 +3781,8 @@
   - Applied: 2026-10-14 — Status: Applied
 
 ## Rheem (1)
-- **Product Data Analyst I**
-  - Applied: 2026-11-16 — Status: Applied
+- **Product Data Analyst I** — Job ID: 4581
+  - Applied: 2026-11-16 — Status: Rejected (updated 2026-12-21)
 
 ## Rho (1)
 - **Data Analyst**
@@ -4048,7 +4052,7 @@
 
 ## SoundCloud (1)
 - **Analyst - Community Intelligence**
-  - Applied: 2026-11-21 via Greenhouse — Status: Applied
+  - Applied: 2026-11-21 via Greenhouse — Status: Rejected (updated 2026-12-21)
 
 ## SpaceX (8)
 - **Data Scientist (Starlink)**
@@ -4058,7 +4062,7 @@
 - **Database Administrator**
   - Applied: 2026-11-26 via Company Careers Page — Status: Rejected (updated 2026-12-01)
 - **Operations Engineer, Construction & Site Efficiency**
-  - Applied: 2026-12-02 — Status: Applied
+  - Applied: 2026-12-02 — Status: Rejected (updated 2026-12-21)
 - **Operations Engineer, Facilities & Physical Infrastructure**
   - Applied: 2026-12-02 — Status: Rejected (updated 2026-12-15)
 - **Analytics Engineer (X)**
