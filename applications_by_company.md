@@ -2046,7 +2046,7 @@
 
 ## Hasbro (1)
 - **Account Analyst**
-  - Applied: 2026-11-06 — Status: Applied
+  - Applied: 2026-11-06 — Status: Rejected (updated 2026-12-22)
 
 ## HCA Healthcare (1)
 - **Unknown role** — Job ID: 5064453
