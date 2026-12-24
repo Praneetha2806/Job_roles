@@ -3738,7 +3738,7 @@
 
 ## Rent the Runway (1)
 - **Data Analytics Engineer**
-  - Applied: 2026-11-25 — Status: Applied
+  - Applied: 2026-11-25 — Status: Rejected (updated 2026-12-23)
 
 ## Reserv (1)
 - **Senior Data Scientist**
