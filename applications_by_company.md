@@ -245,6 +245,10 @@
 - **Data Analyst** — Job ID: R2793
   - Applied: 2026-12-12 via Workday — Status: Applied
 
+## All IT Solutions (1)
+- **Data Engineer** — Job ID: AIS-APP-20261229-98A38A9F
+  - Applied: 2026-12-29 — Status: Applied
+
 ## Allegis Global Solutions (1)
 - **Business Analyst** — Job ID: 719fb0bb-b992-4486-9e2a-05cbdff9442a
   - Applied: 2026-11-16 via SmartRecruiters — Status: Applied
@@ -787,6 +791,10 @@
   - Applied: 2026-11-25 via LinkedIn — Status: Applied
   - Job: Bangor, ME
 
+## CACI (1)
+- **Data Engineer**
+  - Applied: 2026-12-29 via Company Careers Page — Status: Applied
+
 ## Cahill Contractors (1)
 - **Data and Business Intelligence Analyst**
   - Applied: 2026-11-18 via Greenhouse — Status: Rejected (updated 2026-11-20)
@@ -1077,6 +1085,10 @@
 ## Compass Health Center (1)
 - **Unknown role**
   - Applied: 2026-11-25 via Greenhouse — Status: Applied
+
+## Compass Tech International (1)
+- **Data Engineer**
+  - Applied: 2026-12-28 via ZipRecruiter — Status: Applied
 
 ## ComResource (1)
 - **JD Edwards Business Application Analyst**
@@ -2761,6 +2773,10 @@
 - **Data Analyst**
   - Applied: 2026-11-24 via Ashby — Status: Applied
 
+## Marquette University (1)
+- **Systems Analyst**
+  - Applied: 2026-12-29 — Status: Applied
+
 ## Mars (2)
 - **Reliability Analyst**
   - Applied: 2026-10-21 via Workday — Status: Applied
@@ -4119,6 +4135,10 @@
 - **Unknown role**
   - Applied: 2026-10-16 via Greenhouse — Status: Applied
 
+## Spot Inc. (1)
+- **Unknown role**
+  - Applied: 2026-12-29 via Greenhouse — Status: Applied
+
 ## Sprezzatura Management Consulting (1)
 - **Unknown role**
   - Applied: 2026-12-01 via ADP — Status: Applied
@@ -4666,7 +4686,7 @@
 - **Data Analyst**
   - Applied: 2026-11-04 via Workday — Status: Rejected (updated 2026-11-27)
 
-## Unknown (118)
+## Unknown (123)
 - **Unknown role** — Job ID: 26-25953
   - Applied: 2026-10-12 — Status: Applied
 - **Jr Data Quality Engineer**
@@ -4931,6 +4951,16 @@
   - Applied: 2026-12-04 via Indeed — Status: Applied
 - **Data Analyst - Enterprise Analytics**
   - Applied: 2026-12-08 via Workday — Status: Rejected (updated 2026-12-08)
+- **Data Engineer**
+  - Applied: 2026-12-28 via Indeed — Status: Applied
+- **Data Analyst**
+  - Applied: 2026-12-28 via Indeed — Status: Applied
+- **SAP Data Analytics Consultant**
+  - Applied: 2026-12-29 via Indeed — Status: Applied
+- **Data Analyst**
+  - Applied: 2026-12-29 via Indeed — Status: Applied
+- **AI Prompt Engineer**
+  - Applied: 2026-12-29 via Indeed — Status: Applied
 
 ## Unlearn (1)
 - **Clinical Data Scientist**

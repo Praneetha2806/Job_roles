@@ -117,6 +117,11 @@ company,role,job_id,skills_required,date_applied,platform,status,email_subject,g
 ,,,,2026-12-04,Workday,Applied,Thank You For Applying!,1a242aef901fc3f4,2026-12-04,,,,,,,,,2020companies@myworkday.com,Low,,
 ,Task Force (TF) 5 Assistant Analyst,,,2026-12-04,Indeed,Applied,Indeed Application: Task Force (TF) 5 Assistant Analyst,1a242b2c81aa9bf8,2026-12-04,,,,,,,,,indeedapply@indeed.com,Low,,
 ,Data Analyst - Enterprise Analytics,,,2026-12-08,Workday,Rejected,Application Notification - Completed,1a2547ca64d283fa,2026-12-08,,,,2026-12-08,,,,,republic@myworkday.com,Low,,
+,Data Engineer,,,2026-12-28,Indeed,Applied,Indeed Application: Data Engineer,1a2bf14f4495ea86,2026-12-28,,,,,,,,,indeedapply@indeed.com,Low,,
+,Data Analyst,,,2026-12-28,Indeed,Applied,Indeed Application: Data Analyst,1a2bf15b52dbb228,2026-12-28,,,,,,,,,indeedapply@indeed.com,Low,,
+,SAP Data Analytics Consultant,,,2026-12-29,Indeed,Applied,Indeed Application: SAP Data Analytics Consultant,1a2bf3d676e34e52,2026-12-29,,,,,,,,,indeedapply@indeed.com,Low,,
+,Data Analyst,,,2026-12-29,Indeed,Applied,Indeed Application: Data Analyst,1a2bf3ec8b2cfd82,2026-12-29,,,,,,,,,indeedapply@indeed.com,Low,,
+,AI Prompt Engineer,,,2026-12-29,Indeed,Applied,Indeed Application: AI Prompt Engineer,1a2bf89815d91328,2026-12-29,,,,,,,,,indeedapply@indeed.com,Low,,
 2K Vegas,Data Test Analyst I,,,2026-10-21,Company Careers Page,Rejected,2K Vegas | Application received - Data Test Analyst I,1a15efb7b7ce56c1,2026-11-05,,,,2026-11-05,,2K Vegas,,,no-reply@2k.com,Low,,
 A Greater Hope,,,,2026-11-18,Paylocity,Applied,Thank you for applying!,1a1ef7ebdde3bca5,2026-11-18,,,,,,,,,do-not-reply@mail.paylocity.com,Low,,
 A Greater Hope,Compliance Analyst,,,2026-11-18,Paylocity,Applied,Thanks for your time,1a1f01ea178adda6,2026-11-18,,,,,,,,,do-not-reply@mail.paylocity.com,Low,,
@@ -190,6 +195,7 @@ Align Communications,Data Center Project Associate,,,2026-11-04,Greenhouse,Rejec
 Align Communications,Project Manager (Data Center),,,2026-11-30,Greenhouse,Applied,Align Communications - Thank you for applying to Project Manager (Data Center),1a22e5b1fcdb66d8,2026-11-30,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Alignment Health,Data Analyst,R2793,,2026-11-21,Workday,Applied,Thank You For Applying!,1a1fbe7da7d2eb13,2026-11-21,,,,,,,,,alignmenthealthcare@myworkday.com,Low,,1a1fbe7da7d2eb13
 Alignment Health,Data Analyst,R2793,,2026-12-12,Workday,Applied,Alignment Health: Thank you for your interest in the R2793 Data Analyst,1a2696500e06f5e6,2026-12-12,,,,,,,,,alignmenthealthcare@myworkday.com,Low,,1a1fbe7da7d2eb13
+All IT Solutions,Data Engineer,AIS-APP-20261229-98A38A9F,,2026-12-29,,Applied,Application received — Data Engineer (AIS-APP-20261229-98A38A9F),1a2bf42b9713c2e3,2026-12-29,,,,,,,,,aisrecruitingteam@allitsolutions.us,Low,,
 Allegis Global Solutions,Business Analyst,719fb0bb-b992-4486-9e2a-05cbdff9442a,,2026-11-16,SmartRecruiters,Applied,We received your application!,1a1e63c6228cb936,2026-11-16,,,,,,,,,notification@smartrecruiters.com,Low,,
 alliantgroup,,,,2026-10-29,Workday,Applied,Thank You For Applying!,1a1884a0720adb53,2026-10-29,,,,,,,,,alliantgroup@myworkday.com,Low,,
 alliantgroup,Data Scientist – NAICS Classification & Analytics,,,2026-11-05,Workday,Applied,alliant Follow Up,1a1aa6f1f6ed5ed8,2026-11-05,,,,,,,,,alliantgroup@myworkday.com,Low,,
@@ -333,6 +339,7 @@ BrothersTech,Data Scientist,4476458035,,2026-10-13,LinkedIn,Applied,"Praneetha, 
 Brunswick Group,Perception Intelligence Analyst,,,2026-12-01,Greenhouse,Rejected,Important information about your Brunswick Group application,1a233a9bb29675da,2026-12-01,,,,2026-12-01,,,,,no-reply@us.greenhouse-mail.io,Low,,
 ButcherBox,Data Scientist I,,,2026-10-28,Greenhouse,Rejected,Important information about your application to ButcherBox,1a183cadddf6c3d0,2026-10-28,,,,2026-10-28,,,,,no-reply@us.greenhouse-mail.io,Low,,
 C&L Aviation Group,Data Analyst,4494922510,,2026-11-25,LinkedIn,Applied,"Praneetha, your application was sent to C&L Aviation Group",1a2143ba993d514c,2026-11-25,,,,,,"Bangor, ME",,,jobs-noreply@linkedin.com,Low,,
+CACI,Data Engineer,,,2026-12-29,Company Careers Page,Applied,"Praneetha, we have received your application",1a2bf1daf02c6ecd,2026-12-29,,,,,,,,,careers@talent.caci.com,Low,,
 Cahill Contractors,Data and Business Intelligence Analyst,,,2026-11-18,Greenhouse,Rejected,Thank you for applying to Cahill Contractors!,1a1ef9a3456a7c34,2026-11-20,,,,2026-11-20,,,,,no-reply@us.greenhouse-mail.io,Low,,
 CAIS,Marketing Data Analyst,,,2026-11-20,Greenhouse,Applied,Thank you for applying to CAIS,1a1faae75a26e3f7,2026-11-20,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,1a1faae75a26e3f7
 CAIS,Marketing Data Analyst,,,2026-11-25,Greenhouse,Applied,Thank you for applying to CAIS,1a213b2baf9524f4,2026-11-25,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,1a1faae75a26e3f7
@@ -409,6 +416,7 @@ Collabera LLC,GIS Analyst,,,2026-10-13,Dice,Applied,Application for GIS Analyst 
 College Track,Technical Support Analyst,,,2026-11-16,Greenhouse,Applied,Thank you for applying to College Track,1a1e6467112408b2,2026-11-16,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
 CommerceIQ,,,,2026-11-26,Greenhouse,Applied,Thank You for Applying to CommerceIQ!,1a219f91eaf2a810,2026-11-26,,,,,,,,,no-reply@commerceiq.ai,Low,,
 Compass Health Center,,,,2026-11-25,Greenhouse,Applied,Thank you for applying to Compass Health Center,1a213b1b9039ee2f,2026-11-25,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
+Compass Tech International,Data Engineer,,,2026-12-28,ZipRecruiter,Applied,"Your ""Data Engineer"" application is complete",1a2bf00f563a6ee6,2026-12-28,,,,,,,,,phil@ziprecruiter.com,Low,,
 ComResource,JD Edwards Business Application Analyst,,,2026-12-04,ZipRecruiter,Applied,"Your ""JD Edwards Business Application Analyst"" application is complete",1a242a701579cbe6,2026-12-04,,,,,,,,,phil@ziprecruiter.com,Low,,
 Comscore,Associate Analyst - Comscore Brand Health,,,2026-11-06,Workday,Applied,Thank you for applying with Comscore for Associate Analyst - Comscore Brand Health,1a1b17c88e092e33,2026-11-06,,,,,,,,,comscore@myworkday.com,Low,,
 ComTec Information Systems,Sr Data Analyst,,,2026-10-16,Dice,Applied,Application for Sr Data Analyst at ComTec Information Systems sent,1a1453d3fd4c5cb3,2026-10-16,,,,,,,,,applyonline@dice.com,Low,,
@@ -858,6 +866,7 @@ Macy's,Data Quality Specialist,94728,,2026-11-16,,Applied,Thank You! We received
 Major Japanese Bank,Technical Analyst,1484,,2026-11-23,Indeed,Applied,Indeed Application: Technical Analyst at Major Japanese Bank 1484,1a209acf387eebb1,2026-11-23,,,,,,,,,indeedapply@indeed.com,Low,,
 Manulife,Operations Analyst,,,2026-10-20,Workday,Applied,Thanks for applying at Manulife/John Hancock - Candidate Home Account Pending Action,1a159ca1f06f54ed,2026-10-20,,,,,,,,,manulife@myworkday.com,Low,,
 Mariner,Data Analyst,,,2026-11-24,Ashby,Applied,We've received your application for Data Analyst,1a20ec8b1cf8fd67,2026-11-24,,,,,,,,,no-reply@ashbyhq.com,Low,,
+Marquette University,Systems Analyst,,,2026-12-29,,Applied,Application has been Submitted,1a2bf85dc0fc9c2a,2026-12-29,,,,,,,,,no-reply-employment@marquette.edu,Low,,
 Mars,Reliability Analyst,,,2026-10-21,Workday,Applied,Thank you for your application and your interest in Mars,1a15ee70dc95b626,2026-10-21,,,,,,,,,mars@myworkday.com,Low,,1a15ee70dc95b626
 Mars,Reliability Analyst,,,2026-10-23,Workday,Applied,Thank you for Applying at Mars!,1a1671760c502164,2026-10-23,,,,,,,,,mars@myworkday.com,Low,,1a15ee70dc95b626
 Marsh McLennan Agency,Insurance Marketing Analyst,R_371219,,2026-11-06,Workday,Rejected,Thank you for your application at Marsh McLennan Agency,1a1b18bec5579bd0,2026-11-13,,,,2026-11-13,,,,,mmc@myworkday.com,Low,,
@@ -1213,6 +1222,7 @@ Speria,Machine Learning Engineer,,,2026-10-29,TeamTailor,Applied,Thank You for A
 Spiralyze,Junior Analytics Specialist,,,2026-10-22,Pinpoint,Next Round,Junior Analytics Specialist Application Confirmation,1a16444153ace85f,2026-10-22,Take a cognitive assessment via https://spiralyze.xobin.com/wc/assessment/L3T9Q2URBA3 using a desktop or laptop in Chrome incognito mode.,,,,,,,,47735729-2f31-4d3d-ace0-410261537697@pinpoint.email,Low,Sender's domain (pinpoint.email) doesn't match Spiralyze or a known hiring system,
 Splash Financial,Operations Data Analyst,,,2026-10-16,ZipRecruiter,Applied,"Your ""Operations Data Analyst"" application is complete",1a1454013221a7db,2026-10-16,,,,,,,,,phil@ziprecruiter.com,Low,,
 Splash Financial,,,,2026-10-16,Greenhouse,Applied,Thank you for applying to Splash Financial!,1a145409d4ae8d0e,2026-10-16,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
+Spot Inc.,,,,2026-12-29,Greenhouse,Applied,Thank you for applying to Spot Inc.,1a2bf3bb46aaf2c7,2026-12-29,,,,,,,,,no-reply@us.greenhouse-mail.io,Low,,
 Sprezzatura Management Consulting,,,,2026-12-01,ADP,Applied,"Thank you for your application, PRANEETHA",1a2339fe8c6b6351,2026-12-01,,,,,,,,,sprezzaturamanagementconsulting.hr@adp.com,Low,,
 Spring Health,"Data Analyst II, Customer Reporting",,,2026-10-02,Ashby,Rejected,Thank You for Applying to Spring Health,1a0fda73f7d9cbcb,2026-10-09,,,,2026-10-09,,,,,no-reply@ashbyhq.com,Low,,
 SpyCloud,Revenue Operations Analyst,,,2026-12-03,Greenhouse,Rejected,Thank you for applying to SpyCloud!,1a23cf24ffcaf5cf,2026-12-05,,,,2026-12-05,,,,,no-reply@us.greenhouse-mail.io,Low,,
