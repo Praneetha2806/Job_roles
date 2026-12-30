@@ -792,8 +792,8 @@
   - Job: Bangor, ME
 
 ## CACI (1)
-- **Data Engineer**
-  - Applied: 2026-12-29 via Company Careers Page — Status: Applied
+- **Data Engineer** — Job ID: 336055
+  - Applied: 2026-12-29 via Company Careers Page — Status: Rejected (updated 2026-12-29)
 
 ## Cahill Contractors (1)
 - **Data and Business Intelligence Analyst**
@@ -2731,9 +2731,11 @@
 - **Unknown role**
   - Applied: 2026-11-26 via Ashby — Status: Applied
 
-## LPL Financial (1)
+## LPL Financial (2)
 - **New Grad 2027 - Data Engineer**
   - Applied: 2026-11-02 — Status: Applied
+- **New Grad 2027 - Data Engineer** — Job ID: R-052493
+  - Applied: 2026-12-30 — Status: Applied
 
 ## Lumenalta (1)
 - **Data Engineer - Senior Data Scientist**
@@ -2847,7 +2849,7 @@
 
 ## Mecka (1)
 - **Machine Learning Engineer, Robotic Data Quality and Evals**
-  - Applied: 2026-12-04 via Ashby — Status: Applied
+  - Applied: 2026-12-04 via Ashby — Status: Rejected (updated 2026-12-29)
 
 ## MedeAnalytics (1)
 - **Business Analyst**
