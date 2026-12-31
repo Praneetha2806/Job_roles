@@ -3942,7 +3942,7 @@
 
 ## Sentara Health (1)
 - **Data Engineer - Remote**
-  - Applied: 2026-10-30 via Workday — Status: Applied
+  - Applied: 2026-10-30 via Workday — Status: Rejected (updated 2026-12-31)
   - Job: Remote, Sentara Centre Pointe
 
 ## Sentra (1)
