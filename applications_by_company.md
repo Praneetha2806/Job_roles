@@ -2130,7 +2130,7 @@
 
 ## Hospital for Special Surgery (HSS) (1)
 - **Data Scientist**
-  - Applied: 2026-11-04 via Workday — Status: Applied
+  - Applied: 2026-11-04 via Workday — Status: Rejected (updated 2027-01-01)
 
 ## Howmet Aerospace (1)
 - **Engineering Leader** — Job ID: 120528
@@ -2536,8 +2536,8 @@
   - Job: McLean, VA
 
 ## Kenco (1)
-- **Unknown role**
-  - Applied: 2026-11-26 via Workday — Status: Applied
+- **Business Systems Analyst**
+  - Applied: 2026-11-26 via Workday — Status: Rejected (updated 2026-12-31)
 
 ## Kenway Consulting (1)
 - **Data, Analytics & Cloud Engineering Consultant**
