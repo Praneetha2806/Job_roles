@@ -383,7 +383,7 @@
 - **Business Intelligence Analyst** — Job ID: R2632190
   - Applied: 2026-11-21 via Workday — Status: Applied
 - **Sr. Data Scientist** — Job ID: R2633713
-  - Applied: 2026-12-02 via Workday — Status: Applied
+  - Applied: 2026-12-02 via Workday — Status: Rejected (updated 2027-01-02)
 
 ## Applied Resource Group (2)
 - **Electronic Data Interchange Analyst**
